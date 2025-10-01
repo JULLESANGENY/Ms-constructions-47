@@ -60,12 +60,33 @@ document.querySelectorAll('.mobile-menu-link').forEach(link => {
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
+        const targetId = this.getAttribute('href').substring(1);
+        const target = document.getElementById(targetId);
+        
         if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
+            // Si c'est le formulaire de devis, activer l'onglet correspondant
+            if (targetId === 'devis-tab') {
+                // Activer l'onglet devis
+                DOM.tabButtons.forEach(btn => btn.classList.remove('active'));
+                DOM.tabContents.forEach(content => content.classList.remove('active'));
+                
+                const devisBtn = document.querySelector('[data-tab="devis"]');
+                const devisContent = document.getElementById('devis-tab');
+                
+                if (devisBtn) devisBtn.classList.add('active');
+                if (devisContent) devisContent.classList.add('active');
+                
+                // Scroller vers le formulaire
+                devisContent.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            } else {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
         }
     });
 });
@@ -255,17 +276,20 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Tab system for Contact/RDV
-tabButtons.forEach(button => {
+DOM.tabButtons.forEach(button => {
     button.addEventListener('click', () => {
         const targetTab = button.getAttribute('data-tab');
         
         // Remove active class from all buttons and contents
-        tabButtons.forEach(btn => btn.classList.remove('active'));
-        tabContents.forEach(content => content.classList.remove('active'));
+        DOM.tabButtons.forEach(btn => btn.classList.remove('active'));
+        DOM.tabContents.forEach(content => content.classList.remove('active'));
         
         // Add active class to clicked button and corresponding content
         button.classList.add('active');
-        document.getElementById(targetTab + '-tab').classList.add('active');
+        const targetContent = document.getElementById(targetTab + '-tab');
+        if (targetContent) {
+            targetContent.classList.add('active');
+        }
     });
 });
 
