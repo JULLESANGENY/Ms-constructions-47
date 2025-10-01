@@ -18,6 +18,22 @@
     <meta name="revisit-after" content="7 days">
     <link rel="canonical" href="https://ms-construction-maconnerie.fr">
     
+    <!-- Performance Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://formspree.io">
+    
+    <!-- Critical CSS inline for faster rendering -->
+    <style>
+        :root{--primary-blue:#2B5C9E;--primary-red:#E74C3C;--white:#ffffff;--transition:all 0.3s ease}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;line-height:1.6;color:#2c3e50;overflow-x:hidden}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px}
+        .header{position:fixed;top:0;width:100%;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);z-index:1000;transition:var(--transition)}
+    </style>
+    
     <!-- Open Graph / Facebook optimisé -->
     <meta property="og:type" content="business.business">
     <meta property="og:url" content="https://ms-construction-maconnerie.fr">
@@ -56,11 +72,15 @@
     <meta name="google-site-verification" content="EMwBmckUTPAX-mX-N5NERXMyEcu4Dp6HKB-E1lg5Yr4">
     <link rel="me" href="https://share.google/mINsfdcfU4KFtOOBA">
     
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonts - Optimized loading -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
     
-    <!-- Styles -->
+    <!-- Font Awesome - Async loading -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <!-- Main Styles -->
     <link rel="stylesheet" href="styles.css">
     
     <!-- Schema.org LocalBusiness enrichi -->
@@ -186,7 +206,7 @@
             <div class="header-content">
                 <div class="logo">
                     <a href="#accueil">
-                        <img src="Logo Ms Constructions.png" alt="MS Construction Maçonnerie Logo" class="logo-img">
+                        <img src="Logo Ms Constructions.png" alt="MS Construction Maçonnerie Logo" class="logo-img" width="150" height="auto">
                     </a>
                 </div>
                 
@@ -382,7 +402,7 @@
                     </div>
                     
                     <div class="about-image">
-                        <img src="A Propos .png" alt="Silvano Monteiro gérant MS Construction Maçonnerie - 35 ans expérience maçon Marmande 47200" loading="lazy">
+                        <img src="A Propos .png" alt="Silvano Monteiro gérant MS Construction Maçonnerie - 35 ans expérience maçon Marmande 47200" loading="lazy" width="400" height="300">
                         <div class="about-overlay">
                             <div class="about-stats">
                                 <div class="stat-item">
@@ -837,7 +857,7 @@
             <div class="footer-content">
                 <div class="footer-column">
                     <div class="footer-logo">
-                        <img src="Logo Ms Constructions.png" alt="MS Construction Logo">
+                        <img src="Logo Ms Constructions.png" alt="MS Construction Logo" loading="lazy" width="120" height="auto">
                         <p class="footer-slogan">La qualité au service de vos projets</p>
                     </div>
                 </div>

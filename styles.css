@@ -1,5 +1,6 @@
-/* Variables CSS */
+/* Optimized Variables CSS with enhanced performance */
 :root {
+    /* Colors */
     --primary-blue: #2B5C9E;
     --primary-red: #E74C3C;
     --light-blue: #f8fbff;
@@ -8,14 +9,25 @@
     --light-gray: #ecf0f1;
     --text-gray: #7f8c8d;
     --white: #ffffff;
+    
+    /* Shadows */
     --shadow: 0 2px 20px rgba(0,0,0,0.1);
     --shadow-light: 0 2px 10px rgba(0,0,0,0.05);
+    --shadow-hover: 0 4px 25px rgba(0,0,0,0.15);
+    
+    /* Layout */
     --border-radius: 8px;
+    --container-max-width: 1200px;
+    --section-padding: 80px 0;
+    
+    /* Transitions */
     --transition: all 0.3s ease;
+    --transition-fast: all 0.2s ease;
+    --transition-slow: all 0.4s ease;
 }
 
-/* Reset et base */
-* {
+/* Optimized Reset with performance focus */
+*, *::before, *::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -23,43 +35,42 @@
 
 html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
     color: var(--dark-gray);
     overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
+/* Optimized Container and Typography */
 .container {
-    max-width: 1200px;
+    max-width: var(--container-max-width);
     margin: 0 auto;
     padding: 0 20px;
 }
 
-/* Typographie */
+/* Responsive Typography System */
 h1, h2, h3, h4, h5, h6 {
     font-weight: 600;
     line-height: 1.2;
     margin-bottom: 1rem;
 }
 
-h1 { font-size: 3rem; }
-h2 { font-size: 2.5rem; }
-h3 { font-size: 1.8rem; }
-h4 { font-size: 1.4rem; }
+h1 { font-size: clamp(2.2rem, 4vw, 3rem); }
+h2 { font-size: clamp(2rem, 3.5vw, 2.5rem); }
+h3 { font-size: clamp(1.5rem, 2.5vw, 1.8rem); }
+h4 { font-size: clamp(1.2rem, 2vw, 1.4rem); }
 
-@media (max-width: 768px) {
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 2rem; }
-    h3 { font-size: 1.5rem; }
-}
-
-/* Boutons */
+/* Unified Button System */
 .btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     padding: 12px 24px;
     border: none;
@@ -70,6 +81,7 @@ h4 { font-size: 1.4rem; }
     cursor: pointer;
     transition: var(--transition);
     text-align: center;
+    white-space: nowrap;
 }
 
 .btn-primary {
@@ -80,7 +92,7 @@ h4 { font-size: 1.4rem; }
 .btn-primary:hover {
     background: #c0392b;
     transform: translateY(-2px);
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow-hover);
 }
 
 .btn-secondary {
@@ -98,12 +110,10 @@ h4 { font-size: 1.4rem; }
 .btn-blue {
     background: var(--primary-blue);
     color: var(--white);
-    border: 2px solid var(--primary-blue);
 }
 
 .btn-blue:hover {
     background: #1e4a7a;
-    border-color: #1e4a7a;
     transform: translateY(-2px);
     box-shadow: var(--shadow);
 }

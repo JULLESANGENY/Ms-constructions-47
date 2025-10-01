@@ -1,45 +1,59 @@
-// DOM Elements
-const header = document.getElementById('header');
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
-const contactForm = document.getElementById('contactForm');
-const rdvForm = document.getElementById('rdvForm');
-const filterButtons = document.querySelectorAll('.filter-btn');
-const galleryItems = document.querySelectorAll('.gallery-item');
-const testimonialCarousel = document.querySelector('.testimonials-carousel');
-const carouselDots = document.querySelectorAll('.dot');
-const stats = document.querySelectorAll('.stat-number');
-const tabButtons = document.querySelectorAll('.tab-btn');
-const tabContents = document.querySelectorAll('.tab-content');
+// DOM Elements Cache
+const DOM = {
+    header: document.getElementById('header'),
+    mobileMenuBtn: document.getElementById('mobile-menu-btn'),
+    mobileMenuOverlay: document.getElementById('mobile-menu-overlay'),
+    contactForm: document.getElementById('contactForm'),
+    rdvForm: document.getElementById('rdvForm'),
+    filterButtons: document.querySelectorAll('.filter-btn'),
+    galleryItems: document.querySelectorAll('.gallery-item'),
+    testimonialCarousel: document.querySelector('.testimonials-carousel'),
+    carouselDots: document.querySelectorAll('.dot'),
+    stats: document.querySelectorAll('.stat-number'),
+    tabButtons: document.querySelectorAll('.tab-btn'),
+    tabContents: document.querySelectorAll('.tab-content'),
+    body: document.body
+};
 
-// Header scroll effect
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 100) {
-        header.classList.add('scrolled');
-    } else {
-        header.classList.remove('scrolled');
-    }
-});
+// Utility functions
+const debounce = (func, wait) => {
+    let timeout;
+    return function executedFunction(...args) {
+        const later = () => {
+            clearTimeout(timeout);
+            func(...args);
+        };
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+    };
+};
 
-// Mobile menu toggle
-mobileMenuBtn.addEventListener('click', () => {
-    mobileMenuOverlay.classList.toggle('active');
-    document.body.style.overflow = mobileMenuOverlay.classList.contains('active') ? 'hidden' : '';
-});
+// Optimized Header scroll effect with debouncing
+const handleScroll = debounce(() => {
+    const scrolled = window.scrollY > 100;
+    DOM.header.classList.toggle('scrolled', scrolled);
+}, 10);
 
-mobileMenuOverlay.addEventListener('click', (e) => {
-    if (e.target === mobileMenuOverlay) {
-        mobileMenuOverlay.classList.remove('active');
-        document.body.style.overflow = '';
+window.addEventListener('scroll', handleScroll, { passive: true });
+
+// Optimized Mobile menu toggle
+const toggleMobileMenu = (force = null) => {
+    const isActive = force !== null ? force : !DOM.mobileMenuOverlay.classList.contains('active');
+    DOM.mobileMenuOverlay.classList.toggle('active', isActive);
+    DOM.body.style.overflow = isActive ? 'hidden' : '';
+};
+
+DOM.mobileMenuBtn?.addEventListener('click', () => toggleMobileMenu());
+
+DOM.mobileMenuOverlay?.addEventListener('click', (e) => {
+    if (e.target === DOM.mobileMenuOverlay) {
+        toggleMobileMenu(false);
     }
 });
 
 // Close mobile menu when clicking on links
 document.querySelectorAll('.mobile-menu-link').forEach(link => {
-    link.addEventListener('click', () => {
-        mobileMenuOverlay.classList.remove('active');
-        document.body.style.overflow = '';
-    });
+    link.addEventListener('click', () => toggleMobileMenu(false));
 });
 
 // Smooth scrolling for navigation links
@@ -56,64 +70,101 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Gallery filter functionality
-filterButtons.forEach(button => {
-    button.addEventListener('click', () => {
-        // Remove active class from all buttons
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        // Add active class to clicked button
-        button.classList.add('active');
-        
-        const filter = button.getAttribute('data-filter');
-        
-        galleryItems.forEach(item => {
-            if (filter === 'all' || item.getAttribute('data-category') === filter) {
-                item.style.display = 'block';
-                setTimeout(() => {
-                    item.style.opacity = '1';
-                    item.style.transform = 'scale(1)';
-                }, 10);
-            } else {
-                item.style.opacity = '0';
-                item.style.transform = 'scale(0.8)';
-                setTimeout(() => {
-                    item.style.display = 'none';
-                }, 300);
-            }
+// Optimized Gallery filter functionality
+const initGalleryFilter = () => {
+    if (!DOM.filterButtons.length || !DOM.galleryItems.length) return;
+    
+    DOM.filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            // Remove active class from all buttons
+            DOM.filterButtons.forEach(btn => btn.classList.remove('active'));
+            // Add active class to clicked button
+            button.classList.add('active');
+            
+            const filter = button.getAttribute('data-filter');
+            
+            DOM.galleryItems.forEach(item => {
+                const shouldShow = filter === 'all' || item.getAttribute('data-category') === filter;
+                
+                if (shouldShow) {
+                    item.style.display = 'block';
+                    // Use requestAnimationFrame for smooth animation
+                    requestAnimationFrame(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    });
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.8)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
         });
     });
-});
+};
 
-// Testimonials carousel
-let currentTestimonial = 0;
-const testimonials = document.querySelectorAll('.testimonial');
+initGalleryFilter();
 
-function showTestimonial(index) {
-    testimonials.forEach((testimonial, i) => {
-        testimonial.classList.toggle('active', i === index);
-    });
+// Optimized Testimonials carousel
+class TestimonialCarousel {
+    constructor() {
+        this.currentTestimonial = 0;
+        this.testimonials = document.querySelectorAll('.testimonial');
+        this.carouselDots = document.querySelectorAll('.dot');
+        this.autoRotateInterval = null;
+        this.init();
+    }
     
-    carouselDots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === index);
-    });
+    init() {
+        if (!this.testimonials.length || !this.carouselDots.length) return;
+        
+        this.bindEvents();
+        this.startAutoRotate();
+    }
+    
+    showTestimonial(index) {
+        this.testimonials.forEach((testimonial, i) => {
+            testimonial.classList.toggle('active', i === index);
+        });
+        
+        this.carouselDots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+        });
+    }
+    
+    bindEvents() {
+        this.carouselDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                this.currentTestimonial = index;
+                this.showTestimonial(this.currentTestimonial);
+                this.resetAutoRotate();
+            });
+        });
+    }
+    
+    startAutoRotate() {
+        this.autoRotateInterval = setInterval(() => {
+            this.currentTestimonial = (this.currentTestimonial + 1) % this.testimonials.length;
+            this.showTestimonial(this.currentTestimonial);
+        }, 5000);
+    }
+    
+    resetAutoRotate() {
+        clearInterval(this.autoRotateInterval);
+        this.startAutoRotate();
+    }
 }
 
-carouselDots.forEach((dot, index) => {
-    dot.addEventListener('click', () => {
-        currentTestimonial = index;
-        showTestimonial(currentTestimonial);
-    });
-});
+// Initialize testimonials carousel
+new TestimonialCarousel();
 
-// Auto-rotate testimonials
-setInterval(() => {
-    currentTestimonial = (currentTestimonial + 1) % testimonials.length;
-    showTestimonial(currentTestimonial);
-}, 5000);
-
-// Stats counter animation
-function animateStats() {
-    stats.forEach(stat => {
+// Optimized Stats counter animation
+const animateStats = () => {
+    if (!DOM.stats.length) return;
+    
+    DOM.stats.forEach(stat => {
         const target = parseInt(stat.getAttribute('data-target'));
         const increment = target / 50;
         let current = 0;
@@ -125,19 +176,19 @@ function animateStats() {
                 clearInterval(timer);
             }
             
-            // Format display based on target value
-            if (target === 100) {
-                stat.textContent = Math.floor(current) + '%';
-            } else if (target === 2021) {
-                stat.textContent = Math.floor(current);
-            } else {
-                stat.textContent = Math.floor(current) + '+';
-            }
+            // Optimized formatting
+            const formatted = target === 100 ? 
+                Math.floor(current) + '%' : 
+                target === 2021 ? 
+                    Math.floor(current) : 
+                    Math.floor(current) + '+';
+            
+            stat.textContent = formatted;
         }, 40);
     });
-}
+};
 
-// Intersection Observer for scroll animations
+// Optimized Intersection Observer
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -148,10 +199,14 @@ const observer = new IntersectionObserver((entries) => {
         if (entry.isIntersecting) {
             entry.target.classList.add('visible');
             
-            // Trigger stats animation when why-us section is visible
-            if (entry.target.classList.contains('why-us')) {
-                animateStats();
+            // Trigger stats animation only once
+            if (entry.target.querySelector('.stat-number') && !entry.target.dataset.animated) {
+                entry.target.dataset.animated = 'true';
+                requestAnimationFrame(animateStats);
             }
+            
+            // Unobserve after animation to improve performance
+            observer.unobserve(entry.target);
         }
     });
 }, observerOptions);
