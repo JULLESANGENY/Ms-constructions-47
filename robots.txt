@@ -1,0 +1,37 @@
+# Robots.txt pour MS Construction Maçonnerie
+# Site web: https://ms-construction-maconnerie.fr
+
+# Autoriser tous les robots
+User-agent: *
+Allow: /
+
+# Interdire l'accès aux dossiers sensibles
+Disallow: /Photos chantier/
+Disallow: /*.md$
+
+# Sitemap
+Sitemap: https://ms-construction-maconnerie.fr/sitemap.xml
+
+# Règles spécifiques pour les principaux moteurs de recherche
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Interdire les robots indésirables
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Fréquence de visite suggérée
+# Page d'accueil: quotidienne
+# Services et réalisations: hebdomadaire
+# Mentions légales: mensuelle

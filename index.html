@@ -33,6 +33,10 @@
     <link rel="icon" type="image/png" sizes="16x16" href="Logo Ms Constructions.png">
     <link rel="apple-touch-icon" href="Logo Ms Constructions.png">
     
+    <!-- Google Business Profile -->
+    <meta name="google-site-verification" content="EMwBmckUTPAX-mX-N5NERXMyEcu4Dp6HKB-E1lg5Yr4">
+    <link rel="me" href="https://share.google/mINsfdcfU4KFtOOBA">
+    
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -872,8 +876,8 @@
         </div>
     </div>
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <!-- Google Analytics (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZP0V6ZF1W"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
@@ -881,9 +885,11 @@
         
         // Ne charger Google Analytics que si les cookies sont acceptés
         if (localStorage.getItem('cookieConsent') === 'accepted') {
-            gtag('config', 'GA_MEASUREMENT_ID', {
+            gtag('config', 'G-WZP0V6ZF1W', {
                 page_title: 'MS Construction Maçonnerie',
-                page_location: window.location.href
+                page_location: window.location.href,
+                anonymize_ip: true,
+                cookie_flags: 'SameSite=None;Secure'
             });
         }
     </script>

@@ -693,7 +693,24 @@ document.addEventListener("DOMContentLoaded", function() {
         localStorage.setItem("cookieConsentDate", new Date().toISOString());
         hideBanner();
         
-        // Ici vous pouvez activer Google Analytics ou autres trackers
+        // Activer Google Analytics si disponible
+        if (typeof gtag === 'function') {
+            gtag('config', 'G-WZP0V6ZF1W', {
+                page_title: 'MS Construction Maçonnerie',
+                page_location: window.location.href,
+                anonymize_ip: true,
+                cookie_flags: 'SameSite=None;Secure'
+            });
+            
+            // Envoyer un événement de consentement
+            gtag('event', 'cookie_consent_granted', {
+                event_category: 'Privacy',
+                event_label: 'User accepted cookies'
+            });
+            
+            console.log("Google Analytics activé avec consentement - ID: G-WZP0V6ZF1W");
+        }
+        
         console.log("Cookies acceptés - Trackers activés");
     }
     
