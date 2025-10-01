@@ -669,3 +669,61 @@ document.addEventListener('DOMContentLoaded', () => {
     
     console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
 });
+
+// Gestion du bandeau cookies
+document.addEventListener("DOMContentLoaded", function() {
+    const cookieBanner = document.getElementById("cookie-banner");
+    const acceptBtn = document.getElementById("cookie-accept");
+    const declineBtn = document.getElementById("cookie-decline");
+    
+    // Vérifier si l'utilisateur a déjà fait un choix
+    function checkCookieConsent() {
+        const consent = localStorage.getItem("cookieConsent");
+        if (!consent) {
+            // Afficher le bandeau après 1 seconde
+            setTimeout(() => {
+                cookieBanner.classList.add("show");
+            }, 1000);
+        }
+    }
+    
+    // Accepter les cookies
+    function acceptCookies() {
+        localStorage.setItem("cookieConsent", "accepted");
+        localStorage.setItem("cookieConsentDate", new Date().toISOString());
+        hideBanner();
+        
+        // Ici vous pouvez activer Google Analytics ou autres trackers
+        console.log("Cookies acceptés - Trackers activés");
+    }
+    
+    // Refuser les cookies
+    function declineCookies() {
+        localStorage.setItem("cookieConsent", "declined");
+        localStorage.setItem("cookieConsentDate", new Date().toISOString());
+        hideBanner();
+        
+        // Désactiver tous les trackers non essentiels
+        console.log("Cookies refusés - Seuls les cookies essentiels sont utilisés");
+    }
+    
+    // Masquer le bandeau
+    function hideBanner() {
+        cookieBanner.classList.remove("show");
+        setTimeout(() => {
+            cookieBanner.style.display = "none";
+        }, 300);
+    }
+    
+    // Event listeners
+    if (acceptBtn) {
+        acceptBtn.addEventListener("click", acceptCookies);
+    }
+    
+    if (declineBtn) {
+        declineBtn.addEventListener("click", declineCookies);
+    }
+    
+    // Vérifier le consentement au chargement
+    checkCookieConsent();
+});

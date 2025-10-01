@@ -1657,3 +1657,115 @@ input[type="date"]::-webkit-calendar-picker-indicator {
         max-width: none;
     }
 }
+
+/* Bandeau cookies */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-top: 3px solid var(--primary-blue);
+    box-shadow: 0 -2px 20px rgba(0,0,0,0.15);
+    z-index: 10000;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    padding: 20px 0;
+}
+
+.cookie-banner.show {
+    transform: translateY(0);
+}
+
+.cookie-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cookie-text {
+    flex: 1;
+}
+
+.cookie-text p {
+    margin: 0;
+    color: var(--dark-gray);
+    line-height: 1.5;
+}
+
+.cookie-text p:first-child {
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.cookie-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.cookie-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 14px;
+}
+
+.cookie-accept {
+    background: var(--primary-blue);
+    color: var(--white);
+}
+
+.cookie-accept:hover {
+    background: #1e4a7a;
+    transform: translateY(-2px);
+}
+
+.cookie-decline {
+    background: var(--light-gray);
+    color: var(--dark-gray);
+    border: 1px solid #ddd;
+}
+
+.cookie-decline:hover {
+    background: #d5d5d5;
+    transform: translateY(-2px);
+}
+
+.cookie-link {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cookie-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive cookies */
+@media (max-width: 768px) {
+    .cookie-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .cookie-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .cookie-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
