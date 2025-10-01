@@ -749,28 +749,67 @@ document.addEventListener('DOMContentLoaded', () => {
     console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
 });
 
-// Gestion du bandeau cookies
-document.addEventListener("DOMContentLoaded", function() {
-    const cookieBanner = document.getElementById("cookie-banner");
-    const acceptBtn = document.getElementById("cookie-accept");
-    const declineBtn = document.getElementById("cookie-decline");
-    
-    // Vérifier si l'utilisateur a déjà fait un choix
-    function checkCookieConsent() {
+// Gestion du bandeau cookies - Optimisée
+class CookieManager {
+    constructor() {
+        this.cookieBanner = null;
+        this.acceptBtn = null;
+        this.declineBtn = null;
+        this.init();
+    }
+
+    init() {
+        // Attendre que le DOM soit chargé
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => this.setupElements());
+        } else {
+            this.setupElements();
+        }
+    }
+
+    setupElements() {
+        this.cookieBanner = document.getElementById("cookie-banner");
+        this.acceptBtn = document.getElementById("cookie-accept");
+        this.declineBtn = document.getElementById("cookie-decline");
+
+        if (!this.cookieBanner || !this.acceptBtn || !this.declineBtn) {
+            console.warn('⚠️ Éléments cookies non trouvés:', {
+                banner: !!this.cookieBanner,
+                accept: !!this.acceptBtn,
+                decline: !!this.declineBtn
+            });
+            return;
+        }
+
+        // Ajouter les event listeners
+        this.acceptBtn.addEventListener("click", () => this.acceptCookies());
+        this.declineBtn.addEventListener("click", () => this.declineCookies());
+
+        // Vérifier le consentement
+        this.checkCookieConsent();
+
+        console.log('🍪 Gestionnaire de cookies initialisé');
+    }
+
+    checkCookieConsent() {
         const consent = localStorage.getItem("cookieConsent");
         if (!consent) {
             // Afficher le bandeau après 1 seconde
             setTimeout(() => {
-                cookieBanner.classList.add("show");
+                if (this.cookieBanner) {
+                    this.cookieBanner.classList.add("show");
+                    console.log('🍪 Bandeau cookies affiché');
+                }
             }, 1000);
+        } else {
+            console.log('🍪 Consentement existant:', consent);
         }
     }
-    
-    // Accepter les cookies
-    function acceptCookies() {
+
+    acceptCookies() {
         localStorage.setItem("cookieConsent", "accepted");
         localStorage.setItem("cookieConsentDate", new Date().toISOString());
-        hideBanner();
+        this.hideBanner();
         
         // Activer Google Analytics si disponible
         if (typeof gtag === 'function') {
@@ -787,39 +826,30 @@ document.addEventListener("DOMContentLoaded", function() {
                 event_label: 'User accepted cookies'
             });
             
-            console.log("Google Analytics activé avec consentement - ID: G-WZP0V6ZF1W");
+            console.log("✅ Google Analytics activé avec consentement");
         }
         
-        console.log("Cookies acceptés - Trackers activés");
+        console.log("✅ Cookies acceptés - Trackers activés");
     }
-    
-    // Refuser les cookies
-    function declineCookies() {
+
+    declineCookies() {
         localStorage.setItem("cookieConsent", "declined");
         localStorage.setItem("cookieConsentDate", new Date().toISOString());
-        hideBanner();
+        this.hideBanner();
         
         // Désactiver tous les trackers non essentiels
-        console.log("Cookies refusés - Seuls les cookies essentiels sont utilisés");
+        console.log("❌ Cookies refusés - Seuls les cookies essentiels sont utilisés");
     }
-    
-    // Masquer le bandeau
-    function hideBanner() {
-        cookieBanner.classList.remove("show");
-        setTimeout(() => {
-            cookieBanner.style.display = "none";
-        }, 300);
+
+    hideBanner() {
+        if (this.cookieBanner) {
+            this.cookieBanner.classList.remove("show");
+            setTimeout(() => {
+                this.cookieBanner.style.display = "none";
+            }, 300);
+        }
     }
-    
-    // Event listeners
-    if (acceptBtn) {
-        acceptBtn.addEventListener("click", acceptCookies);
-    }
-    
-    if (declineBtn) {
-        declineBtn.addEventListener("click", declineCookies);
-    }
-    
-    // Vérifier le consentement au chargement
-    checkCookieConsent();
-});
+}
+
+// Initialiser le gestionnaire de cookies
+new CookieManager();
