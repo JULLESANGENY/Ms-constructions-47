@@ -3,11 +3,14 @@ const header = document.getElementById('header');
 const mobileMenuBtn = document.getElementById('mobile-menu-btn');
 const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
 const contactForm = document.getElementById('contactForm');
+const rdvForm = document.getElementById('rdvForm');
 const filterButtons = document.querySelectorAll('.filter-btn');
 const galleryItems = document.querySelectorAll('.gallery-item');
 const testimonialCarousel = document.querySelector('.testimonials-carousel');
 const carouselDots = document.querySelectorAll('.dot');
 const stats = document.querySelectorAll('.stat-number');
+const tabButtons = document.querySelectorAll('.tab-btn');
+const tabContents = document.querySelectorAll('.tab-content');
 
 // Header scroll effect
 window.addEventListener('scroll', () => {
@@ -121,7 +124,15 @@ function animateStats() {
                 current = target;
                 clearInterval(timer);
             }
-            stat.textContent = Math.floor(current) + (target === 98 ? '%' : target === 20 ? '+' : '+');
+            
+            // Format display based on target value
+            if (target === 100) {
+                stat.textContent = Math.floor(current) + '%';
+            } else if (target === 2021) {
+                stat.textContent = Math.floor(current);
+            } else {
+                stat.textContent = Math.floor(current) + '+';
+            }
         }, 40);
     });
 }
@@ -161,8 +172,52 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Form validation and submission
-if (contactForm) {
+// Initialize page
+document.addEventListener('DOMContentLoaded', () => {
+    // Set current year in footer if needed
+    const currentYear = new Date().getFullYear();
+    const yearElement = document.querySelector('.footer-bottom p');
+    if (yearElement) {
+        yearElement.textContent = yearElement.textContent.replace('2025', currentYear);
+    }
+    
+    // Set minimum date for RDV (tomorrow)
+    const dateInput = document.getElementById('rdv-date');
+    if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        dateInput.min = tomorrow.toISOString().split('T')[0];
+    }
+    
+    // Add loading animation to page
+    document.body.style.opacity = '0';
+    setTimeout(() => {
+        document.body.style.transition = 'opacity 0.5s ease';
+        document.body.style.opacity = '1';
+    }, 100);
+    
+    console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
+});
+
+// Tab system for Contact/RDV
+tabButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const targetTab = button.getAttribute('data-tab');
+        
+        // Remove active class from all buttons and contents
+        tabButtons.forEach(btn => btn.classList.remove('active'));
+        tabContents.forEach(content => content.classList.remove('active'));
+        
+        // Add active class to clicked button and corresponding content
+        button.classList.add('active');
+        document.getElementById(targetTab + '-tab').classList.add('active');
+    });
+});
+
+// Form handling for both forms
+function handleFormSubmission(form) {
+    if (!form) return;
+    
     // Form field validation
     function validateField(field) {
         const value = field.value.trim();
@@ -202,6 +257,25 @@ if (contactForm) {
             }
         }
         
+        // Date validation (for RDV)
+        if (fieldType === 'date' && value) {
+            const selectedDate = new Date(value);
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            if (selectedDate < tomorrow) {
+                isValid = false;
+                errorMessage = 'Veuillez choisir une date à partir de demain';
+            }
+            
+            // Check if it's a weekend
+            const dayOfWeek = selectedDate.getDay();
+            if (dayOfWeek === 0) { // Sunday
+                isValid = false;
+                errorMessage = 'Nous ne travaillons pas le dimanche';
+            }
+        }
+        
         // Show error if not valid
         if (!isValid) {
             field.parentElement.classList.add('error');
@@ -215,7 +289,7 @@ if (contactForm) {
     }
     
     // Real-time validation
-    const formFields = contactForm.querySelectorAll('input, select, textarea');
+    const formFields = form.querySelectorAll('input, select, textarea');
     formFields.forEach(field => {
         field.addEventListener('blur', () => validateField(field));
         field.addEventListener('input', () => {
@@ -226,7 +300,7 @@ if (contactForm) {
     });
     
     // Form submission with Formspree
-    contactForm.addEventListener('submit', async (e) => {
+    form.addEventListener('submit', async (e) => {
         e.preventDefault();
         
         // Validate all fields
@@ -240,7 +314,7 @@ if (contactForm) {
         });
         
         // Check honeypot
-        const honeypot = contactForm.querySelector('input[name="_gotcha"]');
+        const honeypot = form.querySelector('input[name="_gotcha"]');
         if (honeypot && honeypot.value) {
             // Spam detected
             return;
@@ -248,7 +322,7 @@ if (contactForm) {
         
         if (!isFormValid) {
             // Scroll to first error
-            const firstError = contactForm.querySelector('.error');
+            const firstError = form.querySelector('.error');
             if (firstError) {
                 firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
@@ -256,15 +330,15 @@ if (contactForm) {
         }
         
         // Show loading state
-        const submitBtn = contactForm.querySelector('.btn-submit');
+        const submitBtn = form.querySelector('.btn-submit');
         const originalText = submitBtn.innerHTML;
         submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
         submitBtn.disabled = true;
         
         try {
             // Submit form to Formspree
-            const formData = new FormData(contactForm);
-            const response = await fetch(contactForm.action, {
+            const formData = new FormData(form);
+            const response = await fetch(form.action, {
                 method: 'POST',
                 body: formData,
                 headers: {
@@ -274,8 +348,20 @@ if (contactForm) {
             
             if (response.ok) {
                 // Show success message
-                showSuccessMessage('Votre demande a été envoyée avec succès ! Nous vous recontacterons dans les plus brefs délais.');
-                contactForm.reset();
+                const isRdv = form.id === 'rdvForm';
+                const message = isRdv ? 
+                    'Votre demande de rendez-vous a été envoyée ! Nous vous confirmerons rapidement la disponibilité.' :
+                    'Votre demande a été envoyée avec succès ! Nous vous recontacterons dans les plus brefs délais.';
+                showSuccessMessage(message);
+                form.reset();
+                
+                // Reset date minimum for next use
+                const dateInput = form.querySelector('#rdv-date');
+                if (dateInput) {
+                    const tomorrow = new Date();
+                    tomorrow.setDate(tomorrow.getDate() + 1);
+                    dateInput.min = tomorrow.toISOString().split('T')[0];
+                }
             } else {
                 throw new Error('Erreur du serveur');
             }
@@ -290,6 +376,10 @@ if (contactForm) {
         }
     });
 }
+
+// Initialize both forms
+handleFormSubmission(contactForm);
+handleFormSubmission(rdvForm);
 
 // Success/Error message functions
 function showSuccessMessage(message) {
@@ -560,6 +650,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const yearElement = document.querySelector('.footer-bottom p');
     if (yearElement) {
         yearElement.textContent = yearElement.textContent.replace('2025', currentYear);
+    }
+    
+    // Set minimum date for RDV (tomorrow)
+    const dateInput = document.getElementById('rdv-date');
+    if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        dateInput.min = tomorrow.toISOString().split('T')[0];
     }
     
     // Add loading animation to page
