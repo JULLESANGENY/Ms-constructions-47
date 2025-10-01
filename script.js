@@ -225,14 +225,14 @@ if (contactForm) {
         });
     });
     
-    // Form submission
+    // Form submission with Formspree
     contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         
         // Validate all fields
         let isFormValid = true;
         formFields.forEach(field => {
-            if (field.name !== 'website') { // Skip honeypot field
+            if (field.name !== '_gotcha') { // Skip Formspree honeypot field
                 if (!validateField(field)) {
                     isFormValid = false;
                 }
@@ -240,7 +240,7 @@ if (contactForm) {
         });
         
         // Check honeypot
-        const honeypot = contactForm.querySelector('input[name="website"]');
+        const honeypot = contactForm.querySelector('input[name="_gotcha"]');
         if (honeypot && honeypot.value) {
             // Spam detected
             return;
@@ -261,17 +261,28 @@ if (contactForm) {
         submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
         submitBtn.disabled = true;
         
-        // Simulate form submission (replace with actual endpoint)
         try {
-            await new Promise(resolve => setTimeout(resolve, 2000)); // Simulate network delay
+            // Submit form to Formspree
+            const formData = new FormData(contactForm);
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            });
             
-            // Show success message
-            showSuccessMessage('Votre demande a été envoyée avec succès ! Nous vous recontacterons dans les plus brefs délais.');
-            contactForm.reset();
+            if (response.ok) {
+                // Show success message
+                showSuccessMessage('Votre demande a été envoyée avec succès ! Nous vous recontacterons dans les plus brefs délais.');
+                contactForm.reset();
+            } else {
+                throw new Error('Erreur du serveur');
+            }
             
         } catch (error) {
             console.error('Erreur lors de l\'envoi:', error);
-            showErrorMessage('Une erreur est survenue. Veuillez réessayer ou nous contacter directement.');
+            showErrorMessage('Une erreur est survenue. Veuillez réessayer ou nous contacter directement au 06 19 52 97 92.');
         } finally {
             // Reset button
             submitBtn.innerHTML = originalText;

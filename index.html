@@ -16,14 +16,6 @@
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css">
     
-    <!-- EmailJS for form handling -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script type="text/javascript">
-        (function(){
-            emailjs.init("YOUR_PUBLIC_KEY"); // À remplacer par votre clé EmailJS
-        })();
-    </script>
-    
     <!-- Schema.org LocalBusiness -->
     <script type="application/ld+json">
     {
@@ -504,7 +496,7 @@
                     </div>
                 </div>
                 
-                <form class="contact-form" id="contactForm">
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrbykgjd" method="POST">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="name">Nom complet *</label>
@@ -525,7 +517,7 @@
                         
                         <div class="form-group">
                             <label for="project-type">Type de projet *</label>
-                            <select id="project-type" name="project-type" required>
+                            <select id="project-type" name="project_type" required>
                                 <option value="">Sélectionnez votre projet</option>
                                 <option value="construction">Construction neuve</option>
                                 <option value="extension">Extension</option>
@@ -553,7 +545,11 @@
                     </div>
                     
                     <!-- Honeypot pour anti-spam -->
-                    <input type="text" name="website" style="display: none;">
+                    <input type="text" name="_gotcha" style="display: none;">
+                    
+                    <!-- Formspree configuration -->
+                    <input type="hidden" name="_subject" value="Nouvelle demande de devis - MS Construction">
+                    <input type="text" name="_cc" value="msconstructionbatiment@gmail.com" style="display: none;">
                     
                     <button type="submit" class="btn btn-primary btn-submit">
                         <i class="fas fa-paper-plane"></i>
