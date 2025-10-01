@@ -211,7 +211,7 @@
     <!-- Hero Section -->
     <section class="hero" id="accueil">
         <div class="hero-bg">
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Chantier de maçonnerie" class="hero-image">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Chantier maçonnerie construction - MS Construction expert maçon Lot-et-Garonne 47" class="hero-image">
             <div class="hero-overlay"></div>
         </div>
         
@@ -285,7 +285,7 @@
             <div class="gallery-grid">
                 <!-- Photos réelles de nos chantiers -->
                 <div class="gallery-item" data-category="neuf">
-                    <img src="Photos chantier/img_20220327_105351-YrD6g1pbZMF81nzQ.avif" alt="Construction neuve - Chantier 2022" loading="lazy">
+                    <img src="Photos chantier/img_20220327_105351-YrD6g1pbZMF81nzQ.avif" alt="Construction neuve maçonnerie traditionnelle - Chantier MS Construction 2022 Lot-et-Garonne" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Construction neuve</h4>
                         <p>Maçonnerie traditionnelle - 2022</p>
@@ -293,7 +293,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="exterieur">
-                    <img src="Photos chantier/img_20220520_181431-mnl6gnp8ynTqg5le.avif" alt="Terrasse et dallage - Mai 2022" loading="lazy">
+                    <img src="Photos chantier/img_20220520_181431-mnl6gnp8ynTqg5le.avif" alt="Terrasse dallage maçonnerie - Pose dalles MS Construction Mai 2022 Marmande" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Terrasse et dallage</h4>
                         <p>Pose de dalles - Mai 2022</p>
@@ -301,7 +301,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="neuf">
-                    <img src="Photos chantier/img_20220620_100341-AzG8gjpM2OiWVVL4.avif" alt="Construction en cours - Juin 2022" loading="lazy">
+                    <img src="Photos chantier/img_20220620_100341-AzG8gjpM2OiWVVL4.avif" alt="Construction élévation murs - Chantier neuf MS Construction Juin 2022 47" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Construction en cours</h4>
                         <p>Élévation des murs - Juin 2022</p>
@@ -309,7 +309,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="renovation">
-                    <img src="Photos chantier/img_20220720_173545-m6LDQPW9ryUGOJPQ.avif" alt="Rénovation maçonnerie - Juillet 2022" loading="lazy">
+                    <img src="Photos chantier/img_20220720_173545-m6LDQPW9ryUGOJPQ.avif" alt="Rénovation maçonnerie réfection - Travaux MS Construction Juillet 2022 Lot-et-Garonne" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Rénovation maçonnerie</h4>
                         <p>Travaux de réfection - Juillet 2022</p>
@@ -317,7 +317,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="facade">
-                    <img src="Photos chantier/img_20220720_184609-YBg89lnZNZuxr9Rk.avif" alt="Travaux de façade - Juillet 2022" loading="lazy">
+                    <img src="Photos chantier/img_20220720_184609-YBg89lnZNZuxr9Rk.avif" alt="Travaux façade finitions extérieures - MS Construction Juillet 2022 Marmande maçon" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Travaux de façade</h4>
                         <p>Finitions extérieures - Juillet 2022</p>
@@ -325,7 +325,7 @@
                 </div>
                 
                 <div class="gallery-item" data-category="renovation">
-                    <img src="Photos chantier/img_20230823_140112-A1aQq1vxxzIoOJMX.avif" alt="Projet de rénovation - Août 2023" loading="lazy">
+                    <img src="Photos chantier/img_20230823_140112-A1aQq1vxxzIoOJMX.avif" alt="Projet rénovation réhabilitation complète - MS Construction Août 2023 47200 Marmande" loading="lazy">
                     <div class="gallery-overlay">
                         <h4>Projet de rénovation</h4>
                         <p>Réhabilitation complète - Août 2023</p>
@@ -358,7 +358,7 @@
                     </div>
                     
                     <div class="about-image">
-                        <img src="A Propos .png" alt="Silvano Monteiro - MS Construction Maçonnerie" loading="lazy">
+                        <img src="A Propos .png" alt="Silvano Monteiro gérant MS Construction Maçonnerie - 35 ans expérience maçon Marmande 47200" loading="lazy">
                         <div class="about-overlay">
                             <div class="about-stats">
                                 <div class="stat-item">
@@ -871,6 +871,22 @@
             </div>
         </div>
     </div>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        
+        // Ne charger Google Analytics que si les cookies sont acceptés
+        if (localStorage.getItem('cookieConsent') === 'accepted') {
+            gtag('config', 'GA_MEASUREMENT_ID', {
+                page_title: 'MS Construction Maçonnerie',
+                page_location: window.location.href
+            });
+        }
+    </script>
 
     <!-- Scripts -->
     <script src="script.js"></script>
