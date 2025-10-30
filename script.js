@@ -749,6 +749,22 @@ document.addEventListener('DOMContentLoaded', () => {
     console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
 });
 
+// Fonction FAQ Toggle
+function toggleFAQ(button) {
+    const faqItem = button.parentElement;
+    const isActive = faqItem.classList.contains('active');
+    
+    // Fermer toutes les autres FAQ
+    document.querySelectorAll('.faq-item').forEach(item => {
+        item.classList.remove('active');
+    });
+    
+    // Ouvrir celle cliquée si elle n'était pas active
+    if (!isActive) {
+        faqItem.classList.add('active');
+    }
+}
+
 // Gestion du bandeau cookies - Optimisée
 class CookieManager {
     constructor() {
