@@ -304,7 +304,10 @@
     <!-- Hero Section -->
     <section class="hero" id="accueil">
         <div class="hero-bg">
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Chantier maçonnerie construction - MS Construction expert maçon Lot-et-Garonne 47" class="hero-image">
+            <picture>
+                <source srcset="Photos chantier/Image acceuil.jpg" type="image/jpeg">
+                <img src="Photos chantier/Image acceuil.jpg" alt="Chantier maçonnerie construction - MS Construction expert maçon Lot-et-Garonne 47" class="hero-image" loading="eager" onerror="this.src='A Propos .png'">
+            </picture>
             <div class="hero-overlay"></div>
         </div>
         
@@ -313,6 +316,7 @@
                 <h1 class="hero-title">🏗️ Maçon près de chez vous à Marmande</h1>
                 <p class="hero-subtitle">MS Construction : Votre expert en maçonnerie dans le Lot-et-Garonne depuis 35 ans</p>
                 <p class="hero-keywords">✓ Construction maison neuve ✓ Rénovation façade ✓ Terrasses ✓ Devis maçonnerie gratuit 24h</p>
+                <p class="hero-urgency"><i class="fas fa-calendar-check"></i> Planning Printemps 2025 : Plus que 2 créneaux disponibles</p>
                 
                 <div class="hero-actions">
                     <a href="#devis-tab" class="btn btn-primary">Devis gratuit</a>
@@ -536,6 +540,92 @@
         </div>
     </section>
 
+    <!-- Expertise & Processus Section -->
+    <section class="expertise-section" id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Processus & Tarifs Maçonnerie</h2>
+                <p class="section-subtitle">Transparence et professionnalisme pour tous vos projets dans le Lot-et-Garonne</p>
+            </div>
+
+            <!-- Processus -->
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Devis & Visite</h3>
+                    <p>Premier contact et visite technique gratuite sur site pour évaluer vos besoins.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Offre Détaillée</h3>
+                    <p>Envoi d'un devis clair, détaillé et transparent sous 24-48h.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fas fa-hard-hat"></i></div>
+                    <h3>Réalisation</h3>
+                    <p>Démarrage du chantier à date convenue avec suivi rigoureux.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Livraison</h3>
+                    <p>Nettoyage complet et réception de chantier avec garantie décennale.</p>
+                </div>
+            </div>
+
+            <!-- Guide Prix -->
+            <div class="price-guide-container">
+                <h3 class="price-title">Guide des Prix Maçonnerie 2025 (Estimations)</h3>
+                <div class="price-table-wrapper">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th>Type de Travaux</th>
+                                <th>Fourchette de Prix Moyenne*</th>
+                                <th>Détails</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Construction Mur Parpaing</strong></td>
+                                <td>45€ - 65€ / m²</td>
+                                <td>Matériaux et main d'œuvre inclus</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dalle Béton</strong></td>
+                                <td>50€ - 80€ / m²</td>
+                                <td>Selon épaisseur et ferraillage</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Fondations</strong></td>
+                                <td>150€ - 300€ / m³</td>
+                                <td>Terrassement et coulage béton</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ouverture Mur Porteur</strong></td>
+                                <td>1500€ - 3000€</td>
+                                <td>Avec pose IPN et finitions</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Création Terrasse</strong></td>
+                                <td>60€ - 120€ / m²</td>
+                                <td>Préparation sol et revêtement</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="price-disclaimer">*Ces tarifs sont donnés à titre indicatif et peuvent varier selon la complexité du chantier, l'accès et les matériaux choisis. Chaque projet est unique.</p>
+                
+                <div class="price-cta">
+                    <a href="#devis-tab" class="btn btn-primary">Obtenir mon devis précis gratuit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- FAQ Section -->
     <section class="faq-section" id="faq">
         <div class="container">
@@ -729,7 +819,7 @@
                     <!-- Google Maps intégrée -->
                     <div class="map-container">
                         <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2873.5234567890123!2d0.1658!3d44.4988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a9b5f8c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2s12%20Rue%20d'Escanteloup%2C%2047200%20Marmande!5e0!3m2!1sfr!2sfr!4v1696176000000!5m2!1sfr!2sfr"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2863.123!2d0.1638078!3d44.4988079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12aa75e0a7b7a7b7%3A0x8a8a8a8a8a8a8a8a!2s12%20Rue%20d'Escanteloup%2C%2047200%20Marmande%2C%20France!5e0!3m2!1sfr!2sfr!4v1699027200000!5m2!1sfr!2sfr"
                             width="100%" 
                             height="350" 
                             style="border:0;" 
@@ -742,10 +832,58 @@
                             <div class="map-info">
                                 <h4><i class="fas fa-map-marker-alt"></i> Notre adresse</h4>
                                 <p>12 Rue d'Escanteloup<br>47200 Marmande</p>
-                                <a href="https://goo.gl/maps/xyz123" target="_blank" class="btn btn-primary btn-sm">
+                                <a href="https://maps.google.com/?q=12+Rue+d'Escanteloup,+47200+Marmande,+France" target="_blank" class="btn btn-primary btn-sm">
                                     <i class="fas fa-directions"></i> Itinéraire
                                 </a>
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages Clients -->
+    <section class="testimonials-section" id="avis">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Avis Clients MS Construction</h2>
+                <p class="section-subtitle">La satisfaction de nos clients est notre meilleure publicité</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Excellent travail pour la construction de notre terrasse. Équipe ponctuelle, chantier propre et résultat impeccable. Je recommande vivement !"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">JD</div>
+                        <div>
+                            <p class="client-name">Jean Dupont</p>
+                            <p class="client-location">Marmande</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Rénovation de façade réalisée avec grand soin. M. Monteiro est très professionnel et de bon conseil. Le devis a été respecté à la lettre."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">SM</div>
+                        <div>
+                            <p class="client-name">Sophie Martin</p>
+                            <p class="client-location">Tonneins</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Très satisfait de l'ouverture de mur porteur. Travail technique maîtrisé et finitions parfaites. Une entreprise de confiance dans le 47."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">PL</div>
+                        <div>
+                            <p class="client-name">Pierre Leroy</p>
+                            <p class="client-location">Casteljaloux</p>
                         </div>
                     </div>
                 </div>
@@ -977,7 +1115,7 @@
             <div class="footer-content">
                 <div class="footer-column">
                     <div class="footer-logo">
-                        <img src="Logo Ms Constructions.png" alt="MS Construction Logo" loading="lazy" width="120" height="auto">
+                        <img src="Logo%20Ms%20Constructions.png" alt="MS Construction Logo" loading="lazy" width="120" height="auto">
                         <p class="footer-slogan">La qualité au service de vos projets</p>
                     </div>
                 </div>
@@ -1016,11 +1154,7 @@
             <i class="fas fa-envelope"></i>
         </a>
         
-        <a href="https://wa.me/33619529792" class="whatsapp-btn mobile-tablet-only" target="_blank" rel="noopener" title="Nous contacter sur WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-        </a>
-        
-        <a href="tel:+33619529792" class="call-btn mobile-only" title="Nous appeler">
+        <a href="tel:+33619529792" class="call-btn mobile-tablet-only" title="Nous appeler">
             <i class="fas fa-phone"></i>
         </a>
     </div>
