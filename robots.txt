@@ -6,7 +6,6 @@ User-agent: *
 Allow: /
 
 # Interdire l'accès aux dossiers sensibles
-Disallow: /Photos chantier/
 Disallow: /*.md$
 
 # Sitemap

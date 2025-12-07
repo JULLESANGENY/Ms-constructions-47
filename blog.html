@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏗️ Blog Maçonnerie & Construction | Conseils d'Expert MS Construction 47</title>
+    <meta name="description" content="⭐ Conseils d'expert en maçonnerie, guides prix 2025, et astuces construction pour vos projets dans le Lot-et-Garonne. Blog officiel MS Construction Marmande.">
+    <meta name="keywords" content="blog maçonnerie, conseils construction, prix maçonnerie 2025, guide travaux 47, maçon marmande blog">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="MS Construction Maçonnerie - Silvano Monteiro">
+    <link rel="canonical" href="https://ms-construction-maconnerie.fr/blog.html">
+    
+    <!-- Performance Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Blog Specific Styles -->
+    <style>
+        .blog-hero {
+            background: linear-gradient(rgba(43, 92, 158, 0.9), rgba(43, 92, 158, 0.8)), url('Photos chantier/Image acceuil.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 60px 0;
+        }
+        
+        .blog-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-light);
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .blog-image {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+        
+        .blog-content {
+            padding: 25px;
+        }
+        
+        .blog-tag {
+            background: var(--light-blue);
+            color: var(--primary-blue);
+            padding: 5px 10px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .blog-title {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--dark-gray);
+            line-height: 1.4;
+        }
+        
+        .blog-excerpt {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        
+        .read-more {
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .read-more:hover {
+            color: var(--primary-red);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="Logo%20Ms%20Constructions.png" alt="MS Construction Maçonnerie Logo" class="logo-img" width="150" height="auto">
+                    </a>
+                </div>
+                
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
+                        <li class="nav-item"><a href="index.html#services" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="index.html#realisations" class="nav-link">Réalisations</a></li>
+                        <li class="nav-item"><a href="blog.html" class="nav-link active">Blog & Conseils</a></li>
+                        <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <a href="tel:+33619529792" class="phone-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>06 19 52 97 92</span>
+                    </a>
+                    <a href="index.html#devis-tab" class="cta-btn">Devis gratuit</a>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu">
+            <a href="index.html" class="mobile-menu-link">Accueil</a>
+            <a href="index.html#services" class="mobile-menu-link">Services</a>
+            <a href="index.html#realisations" class="mobile-menu-link">Réalisations</a>
+            <a href="blog.html" class="mobile-menu-link active">Blog & Conseils</a>
+            <a href="index.html#contact" class="mobile-menu-link">Contact</a>
+            <a href="tel:+33619529792" class="mobile-menu-phone">
+                <i class="fas fa-phone"></i> 06 19 52 97 92
+            </a>
+        </div>
+    </div>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Le Blog de la Maçonnerie</h1>
+            <p>Conseils d'experts, guides de prix et astuces pour vos travaux dans le Lot-et-Garonne</p>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card">
+                    <img src="Photos chantier/img_20220327_105351-YrD6g1pbZMF81nzQ.avif" alt="Comment choisir un bon maçon" class="blog-image" loading="lazy">
+                    <div class="blog-content">
+                        <span class="blog-tag">Conseils</span>
+                        <h2 class="blog-title">Comment choisir un bon maçon à Marmande ? Les 5 critères clés</h2>
+                        <p class="blog-excerpt">Ne confiez pas vos travaux au hasard. Découvrez les points essentiels pour vérifier le sérieux d'un artisan maçon dans le 47.</p>
+                        <a href="blog/choisir-macon-marmande.html" class="read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card">
+                    <img src="Photos chantier/img_20220620_100341-AzG8gjpM2OiWVVL4.avif" alt="Prix maçonnerie 2025" class="blog-image" loading="lazy">
+                    <div class="blog-content">
+                        <span class="blog-tag">Prix & Budget</span>
+                        <h2 class="blog-title">Prix Maçonnerie 2025 : Quel budget prévoir pour vos travaux ?</h2>
+                        <p class="blog-excerpt">Guide complet des tarifs au m² pour la construction de murs, dalles, fondations et terrasses. Estimez votre budget travaux.</p>
+                        <a href="blog/prix-maconnerie-2025.html" class="read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card">
+                    <img src="Photos chantier/img_20220520_181431-mnl6gnp8ynTqg5le.avif" alt="Étapes construction maison" class="blog-image" loading="lazy">
+                    <div class="blog-content">
+                        <span class="blog-tag">Construction</span>
+                        <h2 class="blog-title">Les étapes d'une construction de maison dans le Lot-et-Garonne</h2>
+                        <p class="blog-excerpt">Des fondations à la toiture, comprenez le déroulement de votre chantier de construction neuve étape par étape.</p>
+                        <a href="blog/etapes-construction-47.html" class="read-more">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="Logo%20Ms%20Constructions.png" alt="MS Construction Logo" loading="lazy" width="120" height="auto">
+                        <p class="footer-slogan">La qualité au service de vos projets</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Liens rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#realisations">Réalisations</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Coordonnées</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> <a href="https://maps.google.com/?q=12+Rue+d'Escanteloup,+47200+Marmande" target="_blank" rel="noopener">12 Rue d'Escanteloup, 47200 Marmande</a></p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+33619529792">06 19 52 97 92</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:msconstructionbatiment@gmail.com">msconstructionbatiment@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 MS Construction Maçonnerie. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
