@@ -20,16 +20,16 @@ class PerformanceOptimizer {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         const img = entry.target;
-                        
+
                         // Load the actual image
                         if (img.dataset.src) {
                             img.src = img.dataset.src;
                             img.removeAttribute('data-src');
                         }
-                        
+
                         // Add loaded class for animations
                         img.classList.add('loaded');
-                        
+
                         // Stop observing this image
                         observer.unobserve(img);
                     }
@@ -51,7 +51,7 @@ class PerformanceOptimizer {
         const criticalResources = [
             { href: 'styles.css', as: 'style' },
             { href: 'script.js', as: 'script' },
-            { href: 'Logo Ms Constructions.png', as: 'image' }
+            { href: 'logo-ms-construction.png', as: 'image' }
         ];
 
         criticalResources.forEach(resource => {
@@ -86,13 +86,13 @@ class PerformanceOptimizer {
             // Batch DOM reads and writes
             requestAnimationFrame(() => {
                 const scrollY = window.pageYOffset;
-                
+
                 // Update header state
                 const header = document.querySelector('.header');
                 if (header) {
                     header.classList.toggle('scrolled', scrollY > 100);
                 }
-                
+
                 ticking = false;
             });
         };
@@ -120,11 +120,11 @@ class ImageOptimizer {
 
     static async optimizeImages() {
         const supportsWebP = await this.supportsWebP();
-        
+
         document.querySelectorAll('img').forEach(img => {
             if (supportsWebP && img.src.includes('.jpg') || img.src.includes('.png')) {
                 const webpSrc = img.src.replace(/\.(jpg|png)$/, '.webp');
-                
+
                 // Create a new image to test if WebP version exists
                 const testImg = new Image();
                 testImg.onload = () => {
@@ -141,13 +141,13 @@ class FormOptimizer {
     static init() {
         // Debounce form validation
         const forms = document.querySelectorAll('form');
-        
+
         forms.forEach(form => {
             const inputs = form.querySelectorAll('input, textarea, select');
-            
+
             inputs.forEach(input => {
                 let timeout;
-                
+
                 input.addEventListener('input', () => {
                     clearTimeout(timeout);
                     timeout = setTimeout(() => {

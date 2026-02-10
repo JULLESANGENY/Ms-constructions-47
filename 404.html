@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page non trouvée - MS Construction Maçonnerie</title>
-    
+
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Page non trouvée. Naviguez vers nos services de maçonnerie, construction et rénovation dans le Lot-et-Garonne.">
+    <meta name="description"
+        content="Page non trouvée. Naviguez vers nos services de maçonnerie, construction et rénovation dans le Lot-et-Garonne.">
     <meta name="robots" content="noindex, follow">
-    
+
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="Logo Ms Constructions.png">
-    
+    <link rel="icon" type="image/png" href="logo-ms-construction.png">
+
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Styles -->
     <style>
         :root {
@@ -25,7 +27,7 @@
             --dark-gray: #2c3e50;
             --text-gray: #7f8c8d;
             --white: #ffffff;
-            --shadow: 0 2px 20px rgba(0,0,0,0.1);
+            --shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
             --border-radius: 8px;
         }
 
@@ -212,7 +214,7 @@
             text-decoration: none;
             color: var(--dark-gray);
             transition: all 0.3s ease;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
         }
 
         .quick-link:hover {
@@ -301,12 +303,15 @@
                 transform: translateY(100vh) rotate(0deg);
                 opacity: 0;
             }
+
             10% {
                 opacity: 1;
             }
+
             90% {
                 opacity: 1;
             }
+
             100% {
                 transform: translateY(-100px) rotate(360deg);
                 opacity: 0;
@@ -314,12 +319,19 @@
         }
 
         @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
                 transform: translateY(0);
             }
+
             40% {
                 transform: translateY(-20px);
             }
+
             60% {
                 transform: translateY(-10px);
             }
@@ -330,6 +342,7 @@
                 opacity: 0;
                 transform: translateY(30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -393,13 +406,14 @@
         }
     </style>
 </head>
+
 <body>
     <!-- Header simplifié -->
     <header class="header">
         <div class="container">
             <div class="header-content">
                 <a href="index.html">
-                    <img src="Logo Ms Constructions.png" alt="MS Construction Maçonnerie" class="logo-img">
+                    <img src="logo-ms-construction.png" alt="MS Construction Maçonnerie" class="logo-img">
                 </a>
                 <div class="header-contact">
                     <a href="tel:+33619529792" class="phone-btn">
@@ -421,7 +435,7 @@
                 <div class="error-number">404</div>
                 <h1 class="error-title">Page non trouvée</h1>
                 <p class="error-subtitle">
-                    Oups ! La page que vous cherchez semble avoir été déplacée ou n'existe plus. 
+                    Oups ! La page que vous cherchez semble avoir été déplacée ou n'existe plus.
                     Mais ne vous inquiétez pas, nous sommes là pour vous aider à trouver ce que vous cherchez.
                 </p>
 
@@ -469,7 +483,8 @@
 
                     <div class="contact-highlight">
                         <h3>Besoin d'aide immédiate ?</h3>
-                        <p>Notre équipe est disponible pour vous conseiller sur vos projets de construction et maçonnerie.</p>
+                        <p>Notre équipe est disponible pour vous conseiller sur vos projets de construction et
+                            maçonnerie.</p>
                         <div class="contact-info">
                             <div class="contact-item">
                                 <i class="fas fa-phone"></i>
@@ -500,13 +515,13 @@
             for (let i = 0; i < particleCount; i++) {
                 const particle = document.createElement('div');
                 particle.className = 'particle';
-                
+
                 // Position aléatoire
                 particle.style.left = Math.random() * 100 + '%';
-                
+
                 // Délai d'animation aléatoire
                 particle.style.animationDelay = Math.random() * 6 + 's';
-                
+
                 particlesContainer.appendChild(particle);
             }
         }
@@ -529,17 +544,17 @@
         }
 
         // Initialisation
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             createParticles();
             track404Error();
-            
+
             // Log pour debug
             console.log('🚨 Page 404 - URL:', window.location.href);
             console.log('📍 Référent:', document.referrer || 'Aucun');
         });
 
         // Améliorer l'accessibilité
-        document.addEventListener('keydown', function(e) {
+        document.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') {
                 window.location.href = 'index.html';
             }
@@ -550,7 +565,7 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZP0V6ZF1W"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-WZP0V6ZF1W', {
             page_title: '404 - Page non trouvée - MS Construction',
@@ -558,4 +573,5 @@
         });
     </script>
 </body>
+
 </html>

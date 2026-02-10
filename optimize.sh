@@ -93,13 +93,13 @@ optimize_images() {
     echo -e "${YELLOW}🖼️ Optimisation des images...${NC}"
     
     # Copier les images (en production, utilisez des outils comme imagemin)
-    if [ -f "Logo Ms Constructions.png" ]; then
-        cp "Logo Ms Constructions.png" dist/images/
+    if [ -f "logo-ms-construction.png" ]; then
+        cp "logo-ms-construction.png" dist/images/
         echo -e "${GREEN}✅ Logo copié${NC}"
     fi
     
-    if [ -f "A Propos .png" ]; then
-        cp "A Propos .png" dist/images/
+    if [ -f "a-propos.png" ]; then
+        cp "a-propos.png" dist/images/
         echo -e "${GREEN}✅ Image A Propos copiée${NC}"
     fi
     

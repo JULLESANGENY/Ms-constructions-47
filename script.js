@@ -62,20 +62,20 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         e.preventDefault();
         const targetId = this.getAttribute('href').substring(1);
         const target = document.getElementById(targetId);
-        
+
         if (target) {
             // Si c'est le formulaire de devis, activer l'onglet correspondant
             if (targetId === 'devis-tab') {
                 // Activer l'onglet devis
                 DOM.tabButtons.forEach(btn => btn.classList.remove('active'));
                 DOM.tabContents.forEach(content => content.classList.remove('active'));
-                
+
                 const devisBtn = document.querySelector('[data-tab="devis"]');
                 const devisContent = document.getElementById('devis-tab');
-                
+
                 if (devisBtn) devisBtn.classList.add('active');
                 if (devisContent) devisContent.classList.add('active');
-                
+
                 // Scroller vers le formulaire
                 devisContent.scrollIntoView({
                     behavior: 'smooth',
@@ -94,19 +94,19 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Optimized Gallery filter functionality
 const initGalleryFilter = () => {
     if (!DOM.filterButtons.length || !DOM.galleryItems.length) return;
-    
+
     DOM.filterButtons.forEach(button => {
         button.addEventListener('click', () => {
             // Remove active class from all buttons
             DOM.filterButtons.forEach(btn => btn.classList.remove('active'));
             // Add active class to clicked button
             button.classList.add('active');
-            
+
             const filter = button.getAttribute('data-filter');
-            
+
             DOM.galleryItems.forEach(item => {
                 const shouldShow = filter === 'all' || item.getAttribute('data-category') === filter;
-                
+
                 if (shouldShow) {
                     item.style.display = 'block';
                     // Use requestAnimationFrame for smooth animation
@@ -137,24 +137,24 @@ class TestimonialCarousel {
         this.autoRotateInterval = null;
         this.init();
     }
-    
+
     init() {
         if (!this.testimonials.length || !this.carouselDots.length) return;
-        
+
         this.bindEvents();
         this.startAutoRotate();
     }
-    
+
     showTestimonial(index) {
         this.testimonials.forEach((testimonial, i) => {
             testimonial.classList.toggle('active', i === index);
         });
-        
+
         this.carouselDots.forEach((dot, i) => {
             dot.classList.toggle('active', i === index);
         });
     }
-    
+
     bindEvents() {
         this.carouselDots.forEach((dot, index) => {
             dot.addEventListener('click', () => {
@@ -164,14 +164,14 @@ class TestimonialCarousel {
             });
         });
     }
-    
+
     startAutoRotate() {
         this.autoRotateInterval = setInterval(() => {
             this.currentTestimonial = (this.currentTestimonial + 1) % this.testimonials.length;
             this.showTestimonial(this.currentTestimonial);
         }, 5000);
     }
-    
+
     resetAutoRotate() {
         clearInterval(this.autoRotateInterval);
         this.startAutoRotate();
@@ -184,26 +184,26 @@ new TestimonialCarousel();
 // Optimized Stats counter animation
 const animateStats = () => {
     if (!DOM.stats.length) return;
-    
+
     DOM.stats.forEach(stat => {
         const target = parseInt(stat.getAttribute('data-target'));
         const increment = target / 50;
         let current = 0;
-        
+
         const timer = setInterval(() => {
             current += increment;
             if (current >= target) {
                 current = target;
                 clearInterval(timer);
             }
-            
+
             // Optimized formatting
-            const formatted = target === 100 ? 
-                Math.floor(current) + '%' : 
-                target === 2021 ? 
-                    Math.floor(current) : 
+            const formatted = target === 100 ?
+                Math.floor(current) + '%' :
+                target === 2021 ?
+                    Math.floor(current) :
                     Math.floor(current) + '+';
-            
+
             stat.textContent = formatted;
         }, 40);
     });
@@ -219,13 +219,13 @@ const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.classList.add('visible');
-            
+
             // Trigger stats animation only once
             if (entry.target.querySelector('.stat-number') && !entry.target.dataset.animated) {
                 entry.target.dataset.animated = 'true';
                 requestAnimationFrame(animateStats);
             }
-            
+
             // Unobserve after animation to improve performance
             observer.unobserve(entry.target);
         }
@@ -235,12 +235,12 @@ const observer = new IntersectionObserver((entries) => {
 // Add fade-in class to elements and observe them
 document.addEventListener('DOMContentLoaded', () => {
     const animatedElements = document.querySelectorAll('.service-card, .pillar, .gallery-item, .testimonial, .cert-item');
-    
+
     animatedElements.forEach(el => {
         el.classList.add('fade-in');
         observer.observe(el);
     });
-    
+
     // Observe sections for stats animation
     const whyUsSection = document.querySelector('.why-us');
     if (whyUsSection) {
@@ -256,7 +256,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (yearElement) {
         yearElement.textContent = yearElement.textContent.replace('2025', currentYear);
     }
-    
+
     // Set minimum date for RDV (tomorrow)
     const dateInput = document.getElementById('rdv-date');
     if (dateInput) {
@@ -264,14 +264,14 @@ document.addEventListener('DOMContentLoaded', () => {
         tomorrow.setDate(tomorrow.getDate() + 1);
         dateInput.min = tomorrow.toISOString().split('T')[0];
     }
-    
+
     // Add loading animation to page
     document.body.style.opacity = '0';
     setTimeout(() => {
         document.body.style.transition = 'opacity 0.5s ease';
         document.body.style.opacity = '1';
     }, 100);
-    
+
     console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
 });
 
@@ -279,11 +279,11 @@ document.addEventListener('DOMContentLoaded', () => {
 DOM.tabButtons.forEach(button => {
     button.addEventListener('click', () => {
         const targetTab = button.getAttribute('data-tab');
-        
+
         // Remove active class from all buttons and contents
         DOM.tabButtons.forEach(btn => btn.classList.remove('active'));
         DOM.tabContents.forEach(content => content.classList.remove('active'));
-        
+
         // Add active class to clicked button and corresponding content
         button.classList.add('active');
         const targetContent = document.getElementById(targetTab + '-tab');
@@ -296,7 +296,7 @@ DOM.tabButtons.forEach(button => {
 // Form handling for both forms
 function handleFormSubmission(form) {
     if (!form) return;
-    
+
     // Form field validation
     function validateField(field) {
         const value = field.value.trim();
@@ -304,20 +304,20 @@ function handleFormSubmission(form) {
         const fieldName = field.name;
         let isValid = true;
         let errorMessage = '';
-        
+
         // Remove previous error
         field.parentElement.classList.remove('error');
         const existingError = field.parentElement.querySelector('.error-message');
         if (existingError) {
             existingError.remove();
         }
-        
+
         // Required field validation
         if (field.hasAttribute('required') && !value) {
             isValid = false;
             errorMessage = 'Ce champ est obligatoire';
         }
-        
+
         // Email validation
         if (fieldType === 'email' && value) {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -326,7 +326,7 @@ function handleFormSubmission(form) {
                 errorMessage = 'Veuillez entrer une adresse email valide';
             }
         }
-        
+
         // Phone validation
         if (fieldType === 'tel' && value) {
             const phoneRegex = /^(?:(?:\+|00)33|0)\s*[1-9](?:[\s.-]*\d{2}){4}$/;
@@ -335,18 +335,18 @@ function handleFormSubmission(form) {
                 errorMessage = 'Veuillez entrer un numéro de téléphone valide';
             }
         }
-        
+
         // Date validation (for RDV)
         if (fieldType === 'date' && value) {
             const selectedDate = new Date(value);
             const tomorrow = new Date();
             tomorrow.setDate(tomorrow.getDate() + 1);
-            
+
             if (selectedDate < tomorrow) {
                 isValid = false;
                 errorMessage = 'Veuillez choisir une date à partir de demain';
             }
-            
+
             // Check if it's a weekend
             const dayOfWeek = selectedDate.getDay();
             if (dayOfWeek === 0) { // Sunday
@@ -354,7 +354,7 @@ function handleFormSubmission(form) {
                 errorMessage = 'Nous ne travaillons pas le dimanche';
             }
         }
-        
+
         // Show error if not valid
         if (!isValid) {
             field.parentElement.classList.add('error');
@@ -363,10 +363,10 @@ function handleFormSubmission(form) {
             errorDiv.textContent = errorMessage;
             field.parentElement.appendChild(errorDiv);
         }
-        
+
         return isValid;
     }
-    
+
     // Real-time validation
     const formFields = form.querySelectorAll('input, select, textarea');
     formFields.forEach(field => {
@@ -377,11 +377,11 @@ function handleFormSubmission(form) {
             }
         });
     });
-    
+
     // Form submission with Formspree
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        
+
         // Validate all fields
         let isFormValid = true;
         formFields.forEach(field => {
@@ -391,14 +391,14 @@ function handleFormSubmission(form) {
                 }
             }
         });
-        
+
         // Check honeypot
         const honeypot = form.querySelector('input[name="_gotcha"]');
         if (honeypot && honeypot.value) {
             // Spam detected
             return;
         }
-        
+
         if (!isFormValid) {
             // Scroll to first error
             const firstError = form.querySelector('.error');
@@ -407,13 +407,13 @@ function handleFormSubmission(form) {
             }
             return;
         }
-        
+
         // Show loading state
         const submitBtn = form.querySelector('.btn-submit');
         const originalText = submitBtn.innerHTML;
         submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
         submitBtn.disabled = true;
-        
+
         try {
             // Submit form to Formspree
             const formData = new FormData(form);
@@ -424,16 +424,16 @@ function handleFormSubmission(form) {
                     'Accept': 'application/json'
                 }
             });
-            
+
             if (response.ok) {
                 // Show success message
                 const isRdv = form.id === 'rdvForm';
-                const message = isRdv ? 
+                const message = isRdv ?
                     'Votre demande de rendez-vous a été envoyée ! Nous vous confirmerons rapidement la disponibilité.' :
                     'Votre demande a été envoyée avec succès ! Nous vous recontacterons dans les plus brefs délais.';
                 showSuccessMessage(message);
                 form.reset();
-                
+
                 // Reset date minimum for next use
                 const dateInput = form.querySelector('#rdv-date');
                 if (dateInput) {
@@ -444,7 +444,7 @@ function handleFormSubmission(form) {
             } else {
                 throw new Error('Erreur du serveur');
             }
-            
+
         } catch (error) {
             console.error('Erreur lors de l\'envoi:', error);
             showErrorMessage('Une erreur est survenue. Veuillez réessayer ou nous contacter directement au 06 19 52 97 92.');
@@ -466,16 +466,16 @@ function showSuccessMessage(message) {
     if (existingMessage) {
         existingMessage.remove();
     }
-    
+
     const successDiv = document.createElement('div');
     successDiv.className = 'success-message show';
     successDiv.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
-    
+
     contactForm.insertBefore(successDiv, contactForm.firstChild);
-    
+
     // Scroll to message
     successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    
+
     // Auto-hide after 5 seconds
     setTimeout(() => {
         successDiv.classList.remove('show');
@@ -488,7 +488,7 @@ function showErrorMessage(message) {
     if (existingMessage) {
         existingMessage.remove();
     }
-    
+
     const errorDiv = document.createElement('div');
     errorDiv.className = 'error-message-global';
     errorDiv.style.cssText = `
@@ -500,9 +500,9 @@ function showErrorMessage(message) {
         margin-bottom: 20px;
     `;
     errorDiv.innerHTML = `<i class="fas fa-exclamation-triangle"></i> ${message}`;
-    
+
     contactForm.insertBefore(errorDiv, contactForm.firstChild);
-    
+
     // Scroll to message
     errorDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
@@ -511,7 +511,7 @@ function showErrorMessage(message) {
 window.addEventListener('scroll', () => {
     const scrolled = window.pageYOffset;
     const heroImage = document.querySelector('.hero-image');
-    
+
     if (heroImage && scrolled < window.innerHeight) {
         heroImage.style.transform = `translateY(${scrolled * 0.5}px)`;
     }
@@ -520,7 +520,7 @@ window.addEventListener('scroll', () => {
 // Lazy loading for images
 document.addEventListener('DOMContentLoaded', () => {
     const images = document.querySelectorAll('img[loading="lazy"]');
-    
+
     if ('IntersectionObserver' in window) {
         const imageObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -532,7 +532,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
         });
-        
+
         images.forEach(img => {
             img.classList.add('lazy');
             imageObserver.observe(img);
@@ -546,7 +546,7 @@ galleryItems.forEach(item => {
         const img = item.querySelector('img');
         const title = item.querySelector('h4').textContent;
         const description = item.querySelector('p').textContent;
-        
+
         // Create lightbox
         const lightbox = document.createElement('div');
         lightbox.className = 'lightbox';
@@ -564,7 +564,7 @@ galleryItems.forEach(item => {
             opacity: 0;
             transition: opacity 0.3s ease;
         `;
-        
+
         const lightboxContent = document.createElement('div');
         lightboxContent.style.cssText = `
             max-width: 90%;
@@ -572,7 +572,7 @@ galleryItems.forEach(item => {
             text-align: center;
             color: white;
         `;
-        
+
         const lightboxImg = document.createElement('img');
         lightboxImg.src = img.src;
         lightboxImg.alt = img.alt;
@@ -582,21 +582,21 @@ galleryItems.forEach(item => {
             object-fit: contain;
             border-radius: 8px;
         `;
-        
+
         const lightboxTitle = document.createElement('h3');
         lightboxTitle.textContent = title;
         lightboxTitle.style.cssText = `
             margin: 20px 0 10px;
             color: white;
         `;
-        
+
         const lightboxDescription = document.createElement('p');
         lightboxDescription.textContent = description;
         lightboxDescription.style.cssText = `
             margin: 0;
             opacity: 0.8;
         `;
-        
+
         const closeBtn = document.createElement('button');
         closeBtn.innerHTML = '<i class="fas fa-times"></i>';
         closeBtn.style.cssText = `
@@ -612,29 +612,29 @@ galleryItems.forEach(item => {
             cursor: pointer;
             transition: background 0.3s ease;
         `;
-        
+
         closeBtn.addEventListener('mouseenter', () => {
             closeBtn.style.background = 'rgba(255, 255, 255, 0.3)';
         });
-        
+
         closeBtn.addEventListener('mouseleave', () => {
             closeBtn.style.background = 'rgba(255, 255, 255, 0.2)';
         });
-        
+
         lightboxContent.appendChild(lightboxImg);
         lightboxContent.appendChild(lightboxTitle);
         lightboxContent.appendChild(lightboxDescription);
         lightbox.appendChild(lightboxContent);
         lightbox.appendChild(closeBtn);
-        
+
         document.body.appendChild(lightbox);
         document.body.style.overflow = 'hidden';
-        
+
         // Fade in
         setTimeout(() => {
             lightbox.style.opacity = '1';
         }, 10);
-        
+
         // Close functionality
         const closeLightbox = () => {
             lightbox.style.opacity = '0';
@@ -643,14 +643,14 @@ galleryItems.forEach(item => {
                 document.body.style.overflow = '';
             }, 300);
         };
-        
+
         closeBtn.addEventListener('click', closeLightbox);
         lightbox.addEventListener('click', (e) => {
             if (e.target === lightbox) {
                 closeLightbox();
             }
         });
-        
+
         // Close with Escape key
         const handleEscape = (e) => {
             if (e.key === 'Escape') {
@@ -662,14 +662,7 @@ galleryItems.forEach(item => {
     });
 });
 
-// WhatsApp button with message
-document.querySelector('.whatsapp-btn').addEventListener('click', (e) => {
-    e.preventDefault();
-    const message = encodeURIComponent('Bonjour, je souhaite obtenir un devis pour mes travaux de maçonnerie.');
-    const phoneNumber = '33619529792'; // MS Construction number
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
-    window.open(whatsappUrl, '_blank');
-});
+
 
 // Scroll to top functionality
 let scrollToTopBtn;
@@ -696,14 +689,14 @@ function createScrollToTopButton() {
         visibility: hidden;
         z-index: 998;
     `;
-    
+
     scrollToTopBtn.addEventListener('click', () => {
         window.scrollTo({
             top: 0,
             behavior: 'smooth'
         });
     });
-    
+
     document.body.appendChild(scrollToTopBtn);
 }
 
@@ -712,7 +705,7 @@ window.addEventListener('scroll', () => {
     if (!scrollToTopBtn) {
         createScrollToTopButton();
     }
-    
+
     if (window.scrollY > 500) {
         scrollToTopBtn.style.opacity = '1';
         scrollToTopBtn.style.visibility = 'visible';
@@ -730,7 +723,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (yearElement) {
         yearElement.textContent = yearElement.textContent.replace('2025', currentYear);
     }
-    
+
     // Set minimum date for RDV (tomorrow)
     const dateInput = document.getElementById('rdv-date');
     if (dateInput) {
@@ -738,14 +731,14 @@ document.addEventListener('DOMContentLoaded', () => {
         tomorrow.setDate(tomorrow.getDate() + 1);
         dateInput.min = tomorrow.toISOString().split('T')[0];
     }
-    
+
     // Add loading animation to page
     document.body.style.opacity = '0';
     setTimeout(() => {
         document.body.style.transition = 'opacity 0.5s ease';
         document.body.style.opacity = '1';
     }, 100);
-    
+
     console.log('🏗️ MS Construction Maçonnerie - Site web chargé avec succès !');
 });
 
@@ -753,12 +746,12 @@ document.addEventListener('DOMContentLoaded', () => {
 function toggleFAQ(button) {
     const faqItem = button.parentElement;
     const isActive = faqItem.classList.contains('active');
-    
+
     // Fermer toutes les autres FAQ
     document.querySelectorAll('.faq-item').forEach(item => {
         item.classList.remove('active');
     });
-    
+
     // Ouvrir celle cliquée si elle n'était pas active
     if (!isActive) {
         faqItem.classList.add('active');
@@ -826,7 +819,7 @@ class CookieManager {
         localStorage.setItem("cookieConsent", "accepted");
         localStorage.setItem("cookieConsentDate", new Date().toISOString());
         this.hideBanner();
-        
+
         // Activer Google Analytics si disponible
         if (typeof gtag === 'function') {
             gtag('config', 'G-WZP0V6ZF1W', {
@@ -835,16 +828,16 @@ class CookieManager {
                 anonymize_ip: true,
                 cookie_flags: 'SameSite=None;Secure'
             });
-            
+
             // Envoyer un événement de consentement
             gtag('event', 'cookie_consent_granted', {
                 event_category: 'Privacy',
                 event_label: 'User accepted cookies'
             });
-            
+
             console.log("✅ Google Analytics activé avec consentement");
         }
-        
+
         console.log("✅ Cookies acceptés - Trackers activés");
     }
 
@@ -852,7 +845,7 @@ class CookieManager {
         localStorage.setItem("cookieConsent", "declined");
         localStorage.setItem("cookieConsentDate", new Date().toISOString());
         this.hideBanner();
-        
+
         // Désactiver tous les trackers non essentiels
         console.log("❌ Cookies refusés - Seuls les cookies essentiels sont utilisés");
     }

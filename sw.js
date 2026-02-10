@@ -12,8 +12,8 @@ const STATIC_FILES = [
     '/styles.css',
     '/script.js',
     '/performance-optimization.js',
-    '/Logo Ms Constructions.png',
-    '/A Propos .png',
+    '/logo-ms-construction.png',
+    '/a-propos.png',
     '/construction-neuve-marmande.html',
     '/renovation-maconnerie-47.html',
     '/terrasses-dallages-marmande.html',
@@ -32,7 +32,7 @@ const EXTERNAL_RESOURCES = [
 // Install event - Cache static files
 self.addEventListener('install', event => {
     console.log('[SW] Installing Service Worker');
-    
+
     event.waitUntil(
         Promise.all([
             // Cache static files
@@ -55,7 +55,7 @@ self.addEventListener('install', event => {
 // Activate event - Clean up old caches
 self.addEventListener('activate', event => {
     console.log('[SW] Activating Service Worker');
-    
+
     event.waitUntil(
         caches.keys().then(cacheNames => {
             return Promise.all(
@@ -85,8 +85,8 @@ self.addEventListener('fetch', event => {
     }
 
     // Skip external domains (except fonts and CDNs we cache)
-    if (url.origin !== location.origin && 
-        !url.hostname.includes('googleapis.com') && 
+    if (url.origin !== location.origin &&
+        !url.hostname.includes('googleapis.com') &&
         !url.hostname.includes('cdnjs.cloudflare.com') &&
         !url.hostname.includes('formspree.io')) {
         return;
@@ -110,31 +110,31 @@ async function cacheFirst(request) {
         // If not in cache, fetch from network
         console.log('[SW] Fetching from network:', request.url);
         const networkResponse = await fetch(request);
-        
+
         // Cache successful responses
         if (networkResponse.status === 200) {
             const cacheName = isStaticFile(request.url) ? STATIC_CACHE : DYNAMIC_CACHE;
             const cache = await caches.open(cacheName);
-            
+
             // Clone the response as it can only be consumed once
             cache.put(request, networkResponse.clone());
-            
+
             // Limit dynamic cache size
             if (cacheName === DYNAMIC_CACHE) {
                 limitCacheSize(DYNAMIC_CACHE, 50);
             }
         }
-        
+
         return networkResponse;
-        
+
     } catch (error) {
         console.log('[SW] Fetch failed:', error);
-        
+
         // Return offline fallback for HTML pages
         if (request.headers.get('accept').includes('text/html')) {
             return caches.match('/index.html');
         }
-        
+
         // For other resources, return a basic response
         return new Response('Offline', {
             status: 503,
@@ -151,22 +151,22 @@ async function networkFirst(request) {
     try {
         // Try network first
         const networkResponse = await fetch(request);
-        
+
         if (networkResponse.status === 200) {
             const cache = await caches.open(DYNAMIC_CACHE);
             cache.put(request, networkResponse.clone());
             limitCacheSize(DYNAMIC_CACHE, 50);
         }
-        
+
         return networkResponse;
-        
+
     } catch (error) {
         // Fallback to cache
         const cachedResponse = await caches.match(request);
         if (cachedResponse) {
             return cachedResponse;
         }
-        
+
         throw error;
     }
 }
@@ -181,7 +181,7 @@ function isStaticFile(url) {
 async function limitCacheSize(cacheName, maxItems) {
     const cache = await caches.open(cacheName);
     const keys = await cache.keys();
-    
+
     if (keys.length > maxItems) {
         // Remove oldest entries
         const itemsToDelete = keys.slice(0, keys.length - maxItems);
@@ -204,12 +204,12 @@ async function syncContactForm() {
     try {
         // Get stored form data from IndexedDB or localStorage
         const formData = getStoredFormData();
-        
+
         if (formData && formData.length > 0) {
             for (const data of formData) {
                 await submitFormData(data);
             }
-            
+
             // Clear stored data after successful sync
             clearStoredFormData();
             console.log('[SW] Form data synced successfully');
@@ -237,11 +237,11 @@ async function submitFormData(data) {
         },
         body: JSON.stringify(data)
     });
-    
+
     if (!response.ok) {
         throw new Error('Form submission failed');
     }
-    
+
     return response;
 }
 
@@ -251,11 +251,11 @@ self.addEventListener('push', event => {
         const data = event.data.json();
         const options = {
             body: data.body,
-            icon: '/Logo Ms Constructions.png',
-            badge: '/Logo Ms Constructions.png',
+            icon: '/logo-ms-construction.png',
+            badge: '/logo-ms-construction.png',
             data: data.url
         };
-        
+
         event.waitUntil(
             self.registration.showNotification(data.title, options)
         );
@@ -265,7 +265,7 @@ self.addEventListener('push', event => {
 // Handle notification clicks
 self.addEventListener('notificationclick', event => {
     event.notification.close();
-    
+
     if (event.notification.data) {
         event.waitUntil(
             clients.openWindow(event.notification.data)
