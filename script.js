@@ -51,8 +51,8 @@ DOM.mobileMenuOverlay?.addEventListener('click', (e) => {
     }
 });
 
-// Close mobile menu when clicking on links
-document.querySelectorAll('.mobile-menu-link').forEach(link => {
+// Close mobile menu when clicking on any menu link
+document.querySelectorAll('.mobile-menu-link, .mobile-menu-sublink, .mobile-menu-cta').forEach(link => {
     link.addEventListener('click', () => toggleMobileMenu(false));
 });
 

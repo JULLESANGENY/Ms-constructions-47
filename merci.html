@@ -333,12 +333,7 @@
             console.log('📧 Formulaire soumis avec succès - Type:', formType || 'devis');
         });
 
-        // Auto-redirect après 30 secondes (optionnel)
-        setTimeout(() => {
-            if (confirm('Souhaitez-vous retourner à la page d\'accueil ?')) {
-                window.location.href = 'index.html';
-            }
-        }, 30000);
+        // Pas de popup intrusif - l'utilisateur choisit quand partir
     </script>
 </body>
 
