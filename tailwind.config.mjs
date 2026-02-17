@@ -1,72 +1,77 @@
 /**
- * Configuration Tailwind CSS - MS Construction Maçonnerie
- * Palette de couleurs extraite du logo pour refléter l'identité de marque
- * Bleu Royal = Confiance et professionnalisme
- * Rouge = Action et urgence (CTA)
- * Blanc/Gris béton = Propreté et chantier soigné
+ * Tailwind CSS - MS Construction Maçonnerie
+ * Palette : Bleu Royal (confiance, headers) | Rouge (CTA) | Blanc + Gris béton (chantier propre)
  */
 export default {
-    content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
-    theme: {
-        extend: {
-            colors: {
-                // Couleurs primaires du logo
-                'royal-blue': {
-                    DEFAULT: '#1E3A8A',
-                    50: '#EFF6FF',
-                    100: '#DBEAFE',
-                    200: '#BFDBFE',
-                    300: '#93C5FD',
-                    400: '#60A5FA',
-                    500: '#3B82F6',
-                    600: '#2563EB',
-                    700: '#1E3A8A',
-                    800: '#1E40AF',
-                    900: '#1E3A8A',
-                },
-                'construction-red': {
-                    DEFAULT: '#DC2626',
-                    50: '#FEF2F2',
-                    100: '#FEE2E2',
-                    200: '#FECACA',
-                    300: '#FCA5A5',
-                    400: '#F87171',
-                    500: '#EF4444',
-                    600: '#DC2626',
-                    700: '#B91C1C',
-                    800: '#991B1B',
-                    900: '#7F1D1D',
-                },
-                'concrete-gray': {
-                    DEFAULT: '#F5F5F5',
-                    50: '#FAFAFA',
-                    100: '#F5F5F5',
-                    200: '#E5E5E5',
-                    300: '#D4D4D4',
-                    400: '#A3A3A3',
-                    500: '#737373',
-                    600: '#525252',
-                    700: '#404040',
-                    800: '#262626',
-                    900: '#171717',
-                },
-            },
-            fontFamily: {
-                // Serif pour les titres imposants (évoque la pierre)
-                serif: ['Playfair Display', 'Georgia', 'serif'],
-                // Sans-serif moderne pour le corps de texte
-                sans: ['Inter', 'system-ui', 'sans-serif'],
-            },
-            fontSize: {
-                // Typographie imposante pour le hero
-                'hero': ['3.5rem', { lineHeight: '1.1', fontWeight: '700' }],
-                'hero-mobile': ['2.25rem', { lineHeight: '1.2', fontWeight: '700' }],
-            },
-            boxShadow: {
-                'card': '0 2px 8px rgba(30, 58, 138, 0.08)',
-                'card-hover': '0 8px 24px rgba(30, 58, 138, 0.15)',
-            },
+  content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
+  theme: {
+    extend: {
+      colors: {
+        // Primaire : Bleu Royal (logo) - confiance, headers
+        'royal-blue': {
+          DEFAULT: '#2B5C9E',
+          50: '#E8EFF7',
+          100: '#D1E0EF',
+          200: '#A3C1DF',
+          300: '#75A2CF',
+          400: '#4783BF',
+          500: '#2B5C9E',
+          600: '#224A7E',
+          700: '#1A375F',
+          800: '#11253F',
+          900: '#091220',
         },
+        // Accent : Rouge (logo) - CTA et points importants
+        'construction-red': {
+          DEFAULT: '#E74C3C',
+          50: '#FDECEA',
+          100: '#FAD9D5',
+          200: '#F5B3AB',
+          300: '#F08D81',
+          400: '#EB6757',
+          500: '#E74C3C',
+          600: '#C0392B',
+          700: '#992D22',
+          800: '#72221A',
+          900: '#4B1611',
+        },
+        // Fond : Gris béton léger - aspect chantier propre
+        'concrete': {
+          DEFAULT: '#F4F4F4',
+          50: '#FAFAFA',
+          100: '#F4F4F4',
+          200: '#E8E8E8',
+          300: '#D6D6D6',
+          400: '#B0B0B0',
+          500: '#8C8C8C',
+        },
+        // Alias pour cohérence avec le reste du projet
+        'concrete-gray': {
+          DEFAULT: '#F4F4F4',
+          50: '#FAFAFA',
+          100: '#F4F4F4',
+          200: '#E8E8E8',
+        },
+      },
+      fontFamily: {
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        'hero': ['clamp(2.25rem, 5vw, 3.75rem)', { lineHeight: '1.15', fontWeight: '700' }],
+        'hero-mobile': ['2rem', { lineHeight: '1.2', fontWeight: '700' }],
+      },
+      boxShadow: {
+        'card': '0 1px 3px rgba(43, 92, 158, 0.06)',
+        'card-hover': '0 12px 40px rgba(43, 92, 158, 0.12)',
+        'cta': '0 4px 14px rgba(231, 76, 60, 0.35)',
+        'cta-hover': '0 6px 20px rgba(231, 76, 60, 0.4)',
+      },
+      borderRadius: {
+        'xl': '1rem',
+        '2xl': '1.25rem',
+      },
     },
-    plugins: [],
+  },
+  plugins: [],
 };

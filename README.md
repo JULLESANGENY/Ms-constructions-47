@@ -150,7 +150,7 @@ vercel --prod
 
 ### Configuration DNS
 
-Pointer `ms-construction-maconnerie.fr` vers :
+Pointer `msconstructions47.com` vers :
 - Vercel : Suivre les instructions Vercel
 - Netlify : Suivre les instructions Netlify
 

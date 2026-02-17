@@ -1,15 +1,18 @@
 ---
 /**
  * Layout principal - MS Construction Maçonnerie
- * Layout de base avec SEO et structure HTML
+ * SEO local optimisé pour attirer des clients (Marmande, 47)
  */
+import '../styles/global.css';
 
 interface Props {
   title: string;
   description: string;
+  noindex?: boolean;
+  keywords?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, noindex = false, keywords } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -20,13 +23,22 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
   <meta name="description" content={description}>
+  {keywords && <meta name="keywords" content={keywords} />}
   <link rel="canonical" href={canonicalURL}>
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   
-  <!-- Mobile Optimization -->
+  <!-- SEO local : géolocalisation -->
+  <meta name="geo.region" content="FR-47">
+  <meta name="geo.placename" content="Marmande, Lot-et-Garonne">
+  <meta name="geo.position" content="44.4988;0.1658">
+  <meta name="ICBM" content="44.4988, 0.1658">
+  <meta name="language" content="fr-FR">
+  
+  <!-- Mobile -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#1E3A8A">
+  <meta name="theme-color" content="#2B5C9E">
   
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -49,20 +61,19 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   <meta name="twitter:description" content={description}>
   <meta name="twitter:image" content={new URL('/logo-ms-construction.png', Astro.site)}>
   
-  <!-- Performance Optimization -->
+  <!-- LCP: preload hero image for 100 Performance -->
+  <link rel="preload" as="image" href="/Photos%20chantier/Image%20acceuil.jpg">
+  
+  <!-- Performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link rel="dns-prefetch" href="https://formspree.io">
   
-  <!-- Font Awesome -->
+  <!-- Font Awesome (deferred, non-blocking) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
 </head>
-<body class="antialiased">
-  <!-- Skip to content link for accessibility -->
-  <a href="#main-content" class="skip-to-content">
-    Aller au contenu principal
-  </a>
+<body class="antialiased bg-white">
+  <a href="#main-content" class="skip-to-content">Aller au contenu</a>
 
   <!-- Menu Mobile (en dehors du header pour éviter le clipping) -->
   <div id="mobile-menu" class="hidden lg:hidden fixed inset-0 z-50">
@@ -70,7 +81,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <div class="mobile-menu-overlay absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
     
     <!-- Panel du menu -->
-    <div class="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl z-10">
+        <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-white shadow-2xl z-10 border-l border-concrete-200">
       <div class="p-6 space-y-6 h-full overflow-y-auto">
         <!-- Close Button -->
         <button id="mobile-menu-close" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 z-20">
@@ -83,7 +94,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
         <div class="space-y-3 pt-8">
           <a 
             href="tel:+33619529792" 
-            class="flex items-center justify-center space-x-2 bg-royal-blue text-white font-semibold px-6 py-3 rounded-lg w-full hover:bg-royal-blue-700 transition-colors"
+            class="flex items-center justify-center gap-2 bg-royal-blue text-white font-semibold px-6 py-3 rounded-xl w-full hover:bg-royal-blue-600 transition-colors"
           >
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
               <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
@@ -92,7 +103,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
           </a>
           <a 
             href="#contact" 
-            class="block text-center bg-construction-red text-white font-semibold px-6 py-3 rounded-lg w-full hover:bg-construction-red-700 transition-colors mobile-menu-link"
+            class="block text-center bg-construction-red text-white font-semibold px-6 py-3 rounded-xl w-full hover:bg-construction-red-600 transition-colors shadow-cta mobile-menu-link"
           >
             Devis Gratuit
           </a>
@@ -100,11 +111,11 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
         <!-- Navigation Mobile -->
         <nav class="flex flex-col space-y-4 pt-4 border-t border-gray-200">
-          <a href="#accueil" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Accueil</a>
-          <a href="#services" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Services</a>
-          <a href="#realisations" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Réalisations</a>
-          <a href="#apropos" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">À propos</a>
-          <a href="#contact" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Contact</a>
+          <a href="/" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Accueil</a>
+          <a href="/#services" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Services</a>
+          <a href="/#realisations" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Réalisations</a>
+          <a href="/blog/" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Blog</a>
+          <a href="/#contact" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Contact</a>
         </nav>
       </div>
     </div>

@@ -1,5 +1,5 @@
 # Robots.txt pour MS Construction Maçonnerie
-# Site web: https://ms-construction-maconnerie.fr
+# Site web: https://msconstructions47.com
 
 # Autoriser tous les robots
 User-agent: *
@@ -9,7 +9,7 @@ Allow: /
 Disallow: /*.md$
 
 # Sitemap
-Sitemap: https://ms-construction-maconnerie.fr/sitemap.xml
+Sitemap: https://msconstructions47.com/sitemap.xml
 
 # Règles spécifiques pour les principaux moteurs de recherche
 User-agent: Googlebot

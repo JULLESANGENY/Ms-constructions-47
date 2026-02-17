@@ -7,7 +7,8 @@ import tailwind from '@astrojs/tailwind';
  */
 export default defineConfig({
     integrations: [tailwind()],
-    site: 'https://ms-construction-maconnerie.fr',
+    site: 'https://msconstructions47.com',
+    trailingSlash: 'always',
     compressHTML: true,
     build: {
         inlineStylesheets: 'auto',
