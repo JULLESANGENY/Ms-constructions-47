@@ -1,0 +1,87 @@
+---
+/**
+ * Composant Footer - MS Construction Maçonnerie
+ * Footer avec informations de contact et mentions légales
+ */
+---
+
+<footer class="bg-royal-blue-900 text-white">
+  <div class="container-custom section-padding">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <!-- Informations entreprise -->
+      <div>
+        <img 
+          src="/logo-ms-construction.png" 
+          alt="Logo MS Construction" 
+          class="h-16 w-auto mb-6"
+        />
+        <p class="text-gray-300 mb-4">
+          Maçonnerie générale et gros œuvre en Lot-et-Garonne depuis 35 ans.
+        </p>
+        <div class="flex items-center space-x-2 bg-white/10 px-4 py-3 rounded-lg">
+          <svg class="w-6 h-6 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+          </svg>
+          <span class="font-bold text-lg text-white">Garantie Décennale</span>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-xl font-bold mb-6">Contact</h3>
+        <div class="space-y-4 text-gray-300">
+          <div class="flex items-start space-x-3">
+            <svg class="w-5 h-5 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+              <p>12 Rue d'Escanteloup</p>
+              <p>47200 Marmande</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+            </svg>
+            <a href="tel:+33619529792" class="hover:text-white transition-colors py-2">06 19 52 97 92</a>
+          </div>
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+              <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+            </svg>
+            <a href="mailto:msconstructionbatiment@gmail.com" class="hover:text-white transition-colors break-all py-2">
+              msconstructionbatiment@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horaires et zone -->
+      <div>
+        <h3 class="text-xl font-bold mb-6">Horaires</h3>
+        <div class="space-y-2 text-gray-300 mb-6">
+          <p>Lundi - Vendredi : 8h - 18h</p>
+          <p>Samedi : 8h - 12h</p>
+          <p>Dimanche : Fermé</p>
+        </div>
+        <h4 class="font-semibold mb-3">Zone d'intervention</h4>
+        <p class="text-gray-300 text-sm">
+          Marmande, Agen, Villeneuve-sur-Lot, Tonneins, Nérac, Casteljaloux et tout le Lot-et-Garonne (47)
+        </p>
+      </div>
+    </div>
+
+    <!-- Séparateur -->
+    <div class="border-t border-royal-blue-700 my-8"></div>
+
+    <!-- Copyright et mentions légales -->
+    <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+      <p>&copy; 2026 MS Construction Maçonnerie. Tous droits réservés.</p>
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="/mentions-legales.html" class="hover:text-white transition-colors py-2 px-2">Mentions légales</a>
+        <a href="/politique-confidentialite.html" class="hover:text-white transition-colors py-2 px-2">Confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>

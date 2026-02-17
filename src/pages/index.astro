@@ -1,0 +1,522 @@
+---
+/**
+ * Page d'accueil - MS Construction Maçonnerie
+ * Refonte complète avec Astro et Tailwind CSS
+ * Identité visuelle : Bleu Royal, Rouge, Blanc
+ */
+
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import GalleryItem from '../components/GalleryItem.astro';
+import '../styles/global.css';
+---
+
+<Layout 
+  title="Maçon Marmande (47) | Devis Gratuit 24h | MS Construction - Expert Lot-et-Garonne"
+  description="Maçon à Marmande : 35 ans d'expérience. Devis gratuit sous 24h. Construction, rénovation, terrasses. Assurance décennale. Appelez le 06 19 52 97 92 - Intervention Agen, Tonneins, Villeneuve-sur-Lot"
+>
+  <Header />
+
+  <main class="pt-20">
+    <!-- Hero Section -->
+    <section id="accueil" class="relative h-[600px] md:h-[700px] flex items-center justify-center overflow-hidden">
+      <!-- Image de fond -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="/Photos chantier/Image acceuil.jpg"
+          alt="Chantier de construction MS Maçonnerie"
+          class="w-full h-full object-cover"
+          loading="eager"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-royal-blue-900/80 to-royal-blue-900/50"></div>
+      </div>
+
+      <!-- Contenu Hero -->
+      <div class="container-custom relative z-10 text-center text-white">
+        <h1 class="font-serif text-hero-mobile md:text-hero uppercase mb-6 tracking-tight">
+          Maçonnerie Générale<br>& Gros Œuvre
+        </h1>
+        <p class="text-xl md:text-2xl mb-8 font-light">
+          Maçonnerie générale & Gros œuvre en Lot-et-Garonne
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a 
+            href="#contact" 
+            class="bg-construction-red hover:bg-construction-red-700 text-white font-bold px-8 py-4 rounded-lg text-lg transition-all duration-300 shadow-2xl hover:shadow-construction-red/50 hover:scale-105"
+          >
+            Devis Gratuit 24h
+          </a>
+          <a 
+            href="tel:+33619529792" 
+            class="bg-white/10 backdrop-blur-md hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-all duration-300 border-2 border-white/30 flex items-center gap-2"
+          >
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+            </svg>
+            06 19 52 97 92
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Le Savoir-Faire -->
+    <section id="services" class="section-padding bg-concrete-gray-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Notre Savoir-Faire
+          </h2>
+          <div class="w-24 h-1 bg-construction-red mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <ServiceCard 
+            icon="fas fa-home"
+            title="Construction & Extension"
+            description="De la fondation à la finition, nous réalisons vos projets de construction neuve et d'extension. Maçonnerie traditionnelle, élévation des murs, gros œuvre complet. Expertise reconnue dans le Lot-et-Garonne."
+            link="#contact"
+          />
+
+          <ServiceCard 
+            icon="fas fa-tools"
+            title="Rénovation"
+            description="Rénovation complète de bâtiments anciens, ravalement de façades, réfection de murs en pierre. Nous redonnons vie à votre patrimoine avec respect des techniques traditionnelles et des matériaux d'origine."
+            link="#contact"
+          />
+
+          <ServiceCard 
+            icon="fas fa-layer-group"
+            title="Terrasses & Dallages"
+            description="Création d'espaces extérieurs en pierre, béton, pavés. Terrassement, préparation du sol, pose de dallages. Réalisation de terrasses durables et esthétiques pour sublimer vos extérieurs."
+            link="#contact"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Réalisations -->
+    <section id="realisations" class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Nos Réalisations
+          </h2>
+          <div class="w-24 h-1 bg-construction-red mx-auto mb-8"></div>
+          
+          <!-- Filtres -->
+          <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <button class="filter-btn active px-6 py-2 rounded-full font-semibold transition-all" data-filter="all">
+              Tous
+            </button>
+            <button class="filter-btn px-6 py-2 rounded-full font-semibold transition-all" data-filter="Neuf">
+              Construction Neuve
+            </button>
+            <button class="filter-btn px-6 py-2 rounded-full font-semibold transition-all" data-filter="Rénovation">
+              Rénovation
+            </button>
+            <button class="filter-btn px-6 py-2 rounded-full font-semibold transition-all" data-filter="Terrasse">
+              Terrasses
+            </button>
+            <button class="filter-btn px-6 py-2 rounded-full font-semibold transition-all" data-filter="Façade">
+              Façades
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery">
+          <GalleryItem 
+            image="/Photos chantier/img_20220327_105351-YrD6g1pbZMF81nzQ.avif"
+            alt="Construction neuve en brique rouge"
+            title="Construction neuve"
+            description="Maçonnerie traditionnelle - 2022"
+            category="Neuf"
+          />
+
+          <GalleryItem 
+            image="/Photos chantier/img_20220520_181431-mnl6gnp8ynTqg5le.avif"
+            alt="Pose de dalles pour terrasse extérieure"
+            title="Terrasse et dallage"
+            description="Pose de dalles - Mai 2022"
+            category="Terrasse"
+          />
+
+          <GalleryItem 
+            image="/Photos chantier/img_20220620_100341-AzG8gjpM2OiWVVL4.avif"
+            alt="Élévation des murs d'une maison en construction"
+            title="Construction en cours"
+            description="Élévation des murs - Juin 2022"
+            category="Neuf"
+          />
+
+          <GalleryItem 
+            image="/Photos chantier/img_20220720_173545-m6LDQPW9ryUGOJPQ.avif"
+            alt="Rénovation d'un mur en pierre ancienne"
+            title="Rénovation maçonnerie"
+            description="Travaux de réfection - Juillet 2022"
+            category="Rénovation"
+          />
+
+          <GalleryItem 
+            image="/Photos chantier/img_20220720_184609-YBg89lnZNZuxr9Rk.avif"
+            alt="Finitions extérieures de façade"
+            title="Travaux de façade"
+            description="Finitions extérieures - Juillet 2022"
+            category="Façade"
+          />
+
+          <GalleryItem 
+            image="/Photos chantier/img_20230823_140112-A1aQq1vxxzIoOJMX.avif"
+            alt="Réhabilitation complète d'une maison ancienne"
+            title="Projet de rénovation"
+            description="Réhabilitation complète - Août 2023"
+            category="Rénovation"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section-padding bg-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-6">À propos de MS Construction</h2>
+            <p class="text-lg text-gray-700 mb-4">
+              Forte d'une expérience de plus de <strong>35 ans</strong> dans le domaine du bâtiment, 
+              MS Construction Maçonnerie est votre partenaire de confiance pour tous vos projets 
+              de maçonnerie dans le Lot-et-Garonne.
+            </p>
+            <p class="text-lg text-gray-700 mb-4">
+              Artisan local basé à <strong>Marmande</strong>, nous intervenons sur Agen, Tonneins, 
+              Villeneuve-sur-Lot et l'ensemble du département 47. Notre expertise couvre tous les 
+              aspects de la maçonnerie : construction neuve, rénovation, terrasses et dallages.
+            </p>
+            <p class="text-lg text-gray-700 mb-6">
+              Nous mettons un point d'honneur à offrir un <strong>service de qualité</strong>, 
+              dans le respect des délais et avec une garantie décennale sur tous nos travaux.
+            </p>
+            
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700"><strong>35 ans d'expérience</strong> dans le bâtiment et la maçonnerie</span>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700"><strong>Garantie décennale</strong> sur tous nos travaux</span>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700"><strong>Devis gratuit sous 24h</strong> pour tous vos projets</span>
+              </li>
+              <li class="flex items-start space-x-3">
+                <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-gray-700"><strong>Artisan local</strong> intervenant dans tout le Lot-et-Garonne</span>
+              </li>
+            </ul>
+
+            <a 
+              href="#contact" 
+              class="inline-block bg-construction-red text-white font-semibold px-8 py-4 rounded-lg hover:bg-construction-red-700 transition-colors shadow-lg"
+            >
+              Demander un devis gratuit
+            </a>
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <img 
+              src="/a-propos.png" 
+              alt="MS Construction Maçonnerie - Artisan maçon à Marmande avec 35 ans d'expérience"
+              class="rounded-lg shadow-2xl w-full"
+              loading="lazy"
+              width="800"
+              height="600"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Réassurance -->
+    <section class="section-padding bg-royal-blue text-white">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-4">
+              <svg class="w-10 h-10 text-construction-red" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-2 text-construction-red">Garantie Décennale</h3>
+            <p class="text-gray-200">Tous nos travaux sont couverts</p>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-4">
+              <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-2">35 ans d'expérience</h3>
+            <p class="text-gray-200">Expertise reconnue dans le 47</p>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-4">
+              <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Artisan local</h3>
+            <p class="text-gray-200">Basé à Marmande</p>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-4">
+              <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.715-5.349L11 6.477V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.477L6.237 7.582l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Devis gratuit 24h</h3>
+            <p class="text-gray-200">Réponse rapide garantie</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section-padding bg-concrete-gray-50">
+      <div class="container-custom">
+        <div class="text-center mb-16">
+          <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Demander un Devis
+          </h2>
+          <div class="w-24 h-1 bg-construction-red mx-auto mb-4"></div>
+          <p class="text-gray-600 text-lg">Réponse sous 24h - Déplacement gratuit dans le Lot-et-Garonne</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <!-- Informations -->
+          <div class="space-y-8">
+            <div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-6">Pourquoi nous choisir</h3>
+              <ul class="space-y-4">
+                <li class="flex items-start space-x-3">
+                  <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                  </svg>
+                  <span class="text-gray-700">Devis gratuit sous 24h</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                  </svg>
+                  <span class="text-gray-700">Assurance décennale et RC Pro</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                  </svg>
+                  <span class="text-gray-700">35 ans d'expérience dans le Lot-et-Garonne</span>
+                </li>
+                <li class="flex items-start space-x-3">
+                  <svg class="w-6 h-6 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                  </svg>
+                  <span class="text-gray-700">Artisan local de confiance</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-white rounded-lg p-6 shadow-card">
+              <h4 class="font-bold text-lg mb-4">Coordonnées</h4>
+              <div class="space-y-3 text-gray-700">
+                <p class="flex items-center space-x-3">
+                  <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                  </svg>
+                  <a href="tel:+33619529792" class="hover:text-royal-blue">06 19 52 97 92</a>
+                </p>
+                <p class="flex items-center space-x-3">
+                  <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                  </svg>
+                  <span class="text-sm">msconstructionbatiment@gmail.com</span>
+                </p>
+                <p class="flex items-start space-x-3">
+                  <svg class="w-5 h-5 text-royal-blue mt-1" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                  </svg>
+                  <span>12 Rue d'Escanteloup<br>47200 Marmande</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulaire -->
+          <div class="bg-white rounded-lg p-8 shadow-card">
+            <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-6">
+              <input type="hidden" name="_next" value="https://ms-construction-maconnerie.fr/merci.html">
+              <input type="hidden" name="_subject" value="Nouvelle demande de devis - MS Construction">
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Nom complet *</label>
+                  <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-royal-blue focus:outline-none transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Email *</label>
+                  <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-royal-blue focus:outline-none transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-gray-700 mb-2">Téléphone *</label>
+                  <input 
+                    type="tel" 
+                    id="phone" 
+                    name="phone" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-royal-blue focus:outline-none transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="project-type" class="block text-sm font-semibold text-gray-700 mb-2">Type de projet *</label>
+                  <select 
+                    id="project-type" 
+                    name="project-type" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-royal-blue focus:outline-none transition-colors"
+                  >
+                    <option value="">Sélectionnez...</option>
+                    <option value="Construction neuve">Construction neuve</option>
+                    <option value="Extension">Extension</option>
+                    <option value="Rénovation">Rénovation</option>
+                    <option value="Terrasse/Dallage">Terrasse/Dallage</option>
+                    <option value="Autre">Autre</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">Décrivez votre projet *</label>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  rows="5" 
+                  required
+                  class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-royal-blue focus:outline-none transition-colors resize-none"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit"
+                class="w-full bg-construction-red hover:bg-construction-red-700 text-white font-bold py-4 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-[1.02]"
+              >
+                Envoyer ma demande
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+
+  <!-- Script pour le filtre de galerie -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+
+        // Mise à jour des boutons actifs
+        filterButtons.forEach(btn => {
+          btn.classList.remove('active', 'bg-royal-blue', 'text-white');
+          btn.classList.add('bg-gray-200', 'text-gray-700');
+        });
+        button.classList.add('active', 'bg-royal-blue', 'text-white');
+        button.classList.remove('bg-gray-200', 'text-gray-700');
+
+        // Filtrage des éléments
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = 'block';
+            item.classList.add('fade-in-up');
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Initialiser le premier bouton comme actif
+    filterButtons[0]?.classList.add('bg-royal-blue', 'text-white');
+    filterButtons[0]?.classList.remove('bg-gray-200', 'text-gray-700');
+  </script>
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MS Construction Maçonnerie",
+    "description": "Maçon expert à Marmande et dans tout le Lot-et-Garonne. Construction neuve, rénovation façade, terrasses, dallages. Devis gratuit sous 24h. Assurance décennale. 35 ans d'expérience.",
+    "url": "https://ms-construction-maconnerie.fr",
+    "telephone": "+33619529792",
+    "email": "msconstructionbatiment@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Rue d'Escanteloup",
+      "addressLocality": "Marmande",
+      "postalCode": "47200",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.4988,
+      "longitude": 0.1658
+    },
+    "priceRange": "€€",
+    "openingHours": "Mo-Fr 08:00-18:00, Sa 08:00-12:00"
+  }
+  </script>
+</Layout>
+
+<style>
+  .filter-btn {
+    @apply bg-gray-200 text-gray-700;
+  }
+  .filter-btn.active {
+    @apply bg-royal-blue text-white;
+  }
+</style>

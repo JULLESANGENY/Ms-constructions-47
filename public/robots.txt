@@ -1,0 +1,23 @@
+# robots.txt - MS Construction Maçonnerie
+# Optimisé pour le SEO local
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ms-construction-maconnerie.fr/sitemap.xml
+
+# Pages importantes pour le crawl
+Allow: /index.html
+Allow: /construction-neuve-marmande.html
+Allow: /renovation-maconnerie-47.html
+Allow: /terrasses-dallages-marmande.html
+
+# Bloquer les fichiers système
+Disallow: /sw.js
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Bloquer les pages utilitaires
+Disallow: /404.html
+Disallow: /merci.html

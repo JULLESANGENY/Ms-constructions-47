@@ -1,0 +1,46 @@
+---
+/**
+ * Composant ServiceCard - MS Construction Maçonnerie
+ * Carte de service réutilisable avec bordure bleue et effet hover
+ */
+
+interface Props {
+  icon: string;
+  title: string;
+  description: string;
+  link?: string;
+}
+
+const { icon, title, description, link } = Astro.props;
+const Tag = link ? 'a' : 'div';
+---
+
+<Tag 
+  href={link}
+  class="group bg-white border-2 border-royal-blue-200 rounded-lg p-8 card-hover transition-all duration-300 hover:border-royal-blue-500 block"
+>
+  <!-- Icône -->
+  <div class="w-16 h-16 bg-royal-blue-50 rounded-full flex items-center justify-center mb-6 group-hover:bg-royal-blue-100 transition-colors">
+    <i class={`${icon} text-3xl text-royal-blue`}></i>
+  </div>
+
+  <!-- Titre -->
+  <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-royal-blue transition-colors">
+    {title}
+  </h3>
+
+  <!-- Description -->
+  <p class="text-gray-600 leading-relaxed mb-4">
+    {description}
+  </p>
+
+  <!-- Lien "En savoir plus" si présent -->
+  {link && (
+    <span class="inline-flex items-center text-construction-red font-semibold group-hover:gap-2 transition-all">
+      En savoir plus
+      <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+    </span>
+  )}
+</Tag>
