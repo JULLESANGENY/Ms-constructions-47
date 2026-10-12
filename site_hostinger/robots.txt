@@ -1,0 +1,11 @@
+# robots.txt - MS Construction Maçonnerie
+# SEO local : attirer des clients (Marmande, 47)
+
+User-agent: *
+Allow: /
+
+# Sitemap (obligatoire pour un bon référencement)
+Sitemap: https://msconstructions47.com/sitemap.xml
+
+# Ne pas indexer la page de remerciement (contenu non utile pour la recherche)
+Disallow: /merci/
