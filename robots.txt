@@ -1,36 +1,11 @@
-# Robots.txt pour MS Construction Maçonnerie
-# Site web: https://msconstructions47.com
+# robots.txt - MS Construction Maçonnerie
+# SEO local : attirer des clients (Marmande, 47)
 
-# Autoriser tous les robots
 User-agent: *
 Allow: /
 
-# Interdire l'accès aux dossiers sensibles
-Disallow: /*.md$
-
-# Sitemap
+# Sitemap (obligatoire pour un bon référencement)
 Sitemap: https://msconstructions47.com/sitemap.xml
 
-# Règles spécifiques pour les principaux moteurs de recherche
-User-agent: Googlebot
-Allow: /
-Crawl-delay: 1
-
-User-agent: Bingbot
-Allow: /
-Crawl-delay: 1
-
-# Interdire les robots indésirables
-User-agent: AhrefsBot
-Disallow: /
-
-User-agent: MJ12bot
-Disallow: /
-
-User-agent: DotBot
-Disallow: /
-
-# Fréquence de visite suggérée
-# Page d'accueil: quotidienne
-# Services et réalisations: hebdomadaire
-# Mentions légales: mensuelle
+# Ne pas indexer la page de remerciement (contenu non utile pour la recherche)
+Disallow: /merci/

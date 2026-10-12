@@ -10,10 +10,12 @@ interface Props {
   description: string;
   noindex?: boolean;
   keywords?: string;
+  image?: string;
 }
 
-const { title, description, noindex = false, keywords } = Astro.props;
+const { title, description, noindex = false, keywords, image = '/images/chantier/hero-accueil.webp' } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const socialImageURL = new URL(image, Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -27,18 +29,19 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   <link rel="canonical" href={canonicalURL}>
   {noindex && <meta name="robots" content="noindex, nofollow" />}
   
-  <!-- SEO local : géolocalisation -->
+  <!-- SEO local : géolocalisation Marmande Lot-et-Garonne -->
   <meta name="geo.region" content="FR-47">
   <meta name="geo.placename" content="Marmande, Lot-et-Garonne">
   <meta name="geo.position" content="44.4988;0.1658">
   <meta name="ICBM" content="44.4988, 0.1658">
   <meta name="language" content="fr-FR">
+  <meta name="author" content="MS Construction Maçonnerie Marmande">
   
-  <!-- Mobile -->
+  <!-- Mobile & Web App -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#2B5C9E">
+  <meta name="theme-color" content="#1E3A8A">
   
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -49,28 +52,26 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="business.business">
+  <meta property="og:site_name" content="MS Construction Maçonnerie Marmande">
   <meta property="og:url" content={canonicalURL}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
-  <meta property="og:image" content={new URL('/logo-ms-construction.png', Astro.site)}>
+  <meta property="og:image" content={socialImageURL}>
   <meta property="og:locale" content="fr_FR">
   
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content={title}>
   <meta name="twitter:description" content={description}>
-  <meta name="twitter:image" content={new URL('/logo-ms-construction.png', Astro.site)}>
+  <meta name="twitter:image" content={socialImageURL}>
   
-  <!-- LCP: preload hero image for 100 Performance -->
-  <link rel="preload" as="image" href="/Photos%20chantier/Image%20acceuil.jpg">
+  <!-- LCP: Preload Hero Image WebP pour score PageSpeed 100 -->
+  <link rel="preload" as="image" href="/images/chantier/hero-accueil.webp" type="image/webp" fetchpriority="high">
   
-  <!-- Performance -->
+  <!-- Performance fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://formspree.io">
-  
-  <!-- Font Awesome (deferred, non-blocking) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
 </head>
 <body class="antialiased bg-white">
   <a href="#main-content" class="skip-to-content">Aller au contenu</a>

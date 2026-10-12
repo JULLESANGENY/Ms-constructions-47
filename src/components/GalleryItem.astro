@@ -15,27 +15,26 @@ interface Props {
 const { image, alt, title, description, category } = Astro.props;
 ---
 
-<div class="gallery-item group relative overflow-hidden rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-300" data-category={category}>
+<div class="gallery-item group relative overflow-hidden rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-300 bg-gray-100" data-category={category}>
   <!-- Image -->
   <img 
     src={image}
     alt={alt}
     class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
     loading="lazy"
-    width="400"
-    height="300"
+    decoding="async"
+    width="600"
+    height="400"
   />
 
-  <!-- Overlay -->
-  <div class="absolute inset-0 bg-gradient-to-t from-royal-blue-800/95 via-royal-blue-800/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-    <div class="absolute bottom-0 left-0 right-0 p-5 text-white transform translate-y-3 group-hover:translate-y-0 transition-transform duration-300">
-      <h4 class="font-serif text-lg font-bold mb-1">{title}</h4>
-      <p class="text-white/90 text-sm">{description}</p>
-    </div>
+  <!-- Overlay d'information toujours lisible sur mobile et desktop -->
+  <div class="absolute inset-0 bg-gradient-to-t from-royal-blue-950/85 via-royal-blue-900/20 to-transparent flex flex-col justify-end p-4 sm:p-5 text-white pointer-events-none">
+    <h4 class="font-serif text-base sm:text-lg font-bold text-white drop-shadow-sm">{title}</h4>
+    <p class="text-white/90 text-xs sm:text-sm font-medium drop-shadow-sm mt-0.5">{description}</p>
   </div>
 
-  <!-- Badge -->
-  <span class="absolute top-3 right-3 bg-construction-red text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-sm">
+  <!-- Badge de catégorie -->
+  <span class="absolute top-3 right-3 bg-construction-red text-white text-xs font-semibold px-2.5 py-1 rounded-lg shadow-md">
     {category}
   </span>
 </div>

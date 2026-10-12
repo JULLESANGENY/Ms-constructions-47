@@ -49,18 +49,32 @@
         </a>
       </div>
 
-      <!-- Menu Mobile Button -->
-      <button 
-        id="mobile-menu-btn"
-        class="lg:hidden flex flex-col space-y-1.5 p-2 focus:outline-none focus:ring-2 focus:ring-construction-red focus:ring-offset-2 rounded"
-        aria-label="Menu de navigation mobile"
-        aria-expanded="false"
-        aria-controls="mobile-menu"
-      >
-        <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
-        <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
-        <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
-      </button>
+      <!-- Actions Mobile Header -->
+      <div class="flex items-center gap-2 lg:hidden">
+        <a 
+          href="tel:+33619529792" 
+          class="flex items-center gap-1.5 bg-royal-blue hover:bg-royal-blue-600 text-white font-semibold text-xs px-3 py-2 rounded-xl shadow-sm active:scale-95 transition-all"
+          aria-label="Appeler le 06 19 52 97 92"
+        >
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+          </svg>
+          <span>Appeler</span>
+        </a>
+
+        <!-- Menu Mobile Button -->
+        <button 
+          id="mobile-menu-btn"
+          class="flex flex-col space-y-1.5 p-2 focus:outline-none focus:ring-2 focus:ring-construction-red focus:ring-offset-2 rounded-lg"
+          aria-label="Menu de navigation mobile"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
+          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
+          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
+        </button>
+      </div>
     </div>
   </div>
 </header>

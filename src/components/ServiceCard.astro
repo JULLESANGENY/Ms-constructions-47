@@ -5,7 +5,7 @@
  */
 
 interface Props {
-  icon: string;
+  icon?: string;
   title: string;
   description: string;
   link?: string;
@@ -17,22 +17,26 @@ const Tag = link ? 'a' : 'div';
 
 <Tag 
   href={link}
-  class="group bg-white rounded-2xl p-8 shadow-card card-hover block border border-concrete-200 hover:border-royal-blue-200"
+  class="group bg-white rounded-2xl p-8 shadow-card card-hover block border border-concrete-200 hover:border-royal-blue-200 h-full flex flex-col justify-between"
 >
-  <!-- Icône -->
-  <div class="w-14 h-14 bg-royal-blue-50 rounded-xl flex items-center justify-center mb-5 group-hover:bg-royal-blue-100 transition-colors">
-    <i class={`${icon} text-2xl text-royal-blue`}></i>
+  <div>
+    <!-- Icône -->
+    <div class="w-14 h-14 bg-royal-blue-50 rounded-xl flex items-center justify-center mb-5 group-hover:bg-royal-blue-100 transition-colors text-royal-blue">
+      <slot name="icon">
+        {icon && <i class={`${icon} text-2xl text-royal-blue`}></i>}
+      </slot>
+    </div>
+
+    <!-- Titre -->
+    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3 group-hover:text-royal-blue transition-colors">
+      {title}
+    </h3>
+
+    <!-- Description -->
+    <p class="text-gray-600 text-[0.95rem] leading-relaxed mb-4">
+      {description}
+    </p>
   </div>
-
-  <!-- Titre -->
-  <h3 class="font-serif text-xl font-bold text-gray-900 mb-3 group-hover:text-royal-blue transition-colors">
-    {title}
-  </h3>
-
-  <!-- Description -->
-  <p class="text-gray-600 text-[0.95rem] leading-relaxed mb-4">
-    {description}
-  </p>
 
   <!-- Lien -->
   {link && (
