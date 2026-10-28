@@ -22,7 +22,7 @@ const canonicalURL = new URL(`/blog/${entry.slug}/`, Astro.site);
 ---
 
 <Layout
-  title={`${entry.data.title} | MS Construction Maçonnerie Marmande`}
+  title={`${entry.data.title} | MS Construction 47`}
   description={entry.data.description}
   keywords="maçon Marmande, Lot-et-Garonne 47, devis maçonnerie"
 >
@@ -55,15 +55,47 @@ const canonicalURL = new URL(`/blog/${entry.slug}/`, Astro.site);
         <Content />
       </div>
       <footer class="mt-12 pt-8 border-t border-gray-200">
-        <p class="text-gray-600 text-sm">
-          Besoin d’un devis pour votre projet à Marmande ou dans le 47 ?
-          <a href="/#contact" class="text-construction-red font-semibold hover:underline">
-            Contactez MS Construction
-          </a>
-          — Devis gratuit sous 24 h.
-        </p>
+        <div class="bg-concrete-50 p-6 rounded-2xl border border-concrete-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <strong class="text-gray-900 block font-serif text-lg">Un projet de maçonnerie à Marmande ou dans le 47 ?</strong>
+            <p class="text-gray-600 text-sm mt-1">Déplacement et devis gratuit sous 24h avec garantie décennale.</p>
+          </div>
+          <div class="flex gap-2 w-full sm:w-auto">
+            <a href="tel:+33619529792" class="bg-royal-blue text-white font-semibold py-2.5 px-4 rounded-xl text-sm flex items-center justify-center gap-1.5 flex-1 sm:flex-initial">
+              <span>06 19 52 97 92</span>
+            </a>
+            <a href="/#contact" class="bg-construction-red text-white font-semibold py-2.5 px-4 rounded-xl text-sm flex items-center justify-center flex-1 sm:flex-initial">
+              Devis 24h
+            </a>
+          </div>
+        </div>
       </footer>
     </article>
   </main>
   <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": entry.data.title,
+    "description": entry.data.description,
+    "datePublished": entry.data.pubDate.toISOString(),
+    "author": {
+      "@type": "Organization",
+      "name": "MS Construction 47",
+      "url": "https://msconstructions47.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "MS Construction 47",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://msconstructions47.com/logo-ms-construction.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://msconstructions47.com/blog/${entry.slug}/`
+    }
+  })} />
 </Layout>

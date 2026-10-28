@@ -13,7 +13,7 @@ const articles = (await getCollection('blog', ({ data }) => !data.draft))
 ---
 
 <Layout
-  title="Blog Maçonnerie Marmande & Lot-et-Garonne | Conseils & Prix - MS Construction"
+  title="Blog Maçonnerie Marmande (47) | MS Construction"
   description="Conseils, ordres de prix et actualités maçonnerie à Marmande et dans le 47 : murs parpaing, terrasses, construction neuve, ravalement. MS Construction."
   keywords="blog maçonnerie Marmande, conseils maçon 47, prix construction Lot-et-Garonne, terrasse Marmande"
 >
@@ -66,4 +66,18 @@ const articles = (await getCollection('blog', ({ data }) => !data.draft))
     </section>
   </main>
   <Footer />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Blog Maçonnerie Marmande - Conseils & Tarifs",
+    "description": "Guides pratiques et conseils pour vos travaux de maçonnerie dans le 47",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MS Construction 47",
+      "url": "https://msconstructions47.com"
+    }
+  }
+  </script>
 </Layout>
