@@ -82,11 +82,33 @@ htmlFiles.forEach(file => {
     }
   }
 
-  // 5. Schema.org
-  if (!content.includes('application/ld+json')) {
+  // 5. Canonical URL
+  if (!content.includes('rel="canonical"')) {
+    issues.push("Balise <link rel=\"canonical\"> manquante");
+  }
+
+  // 6. Attributs alt sur toutes les images
+  const imgMatches = content.match(/<img[^>]*>/gi) || [];
+  imgMatches.forEach(img => {
+    if (!/alt="[^"]+"/i.test(img)) {
+      warnings.push(`Image sans attribut alt descriptif : ${img.slice(0, 60)}...`);
+    }
+  });
+
+  // 7. Schema.org & Validation JSON-LD stricte
+  const ldJsonMatches = [...content.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+  if (ldJsonMatches.length === 0) {
     if (!file.includes('404.html') && !file.includes('merci') && !file.includes('mentions') && !file.includes('politique')) {
       warnings.push("Données structurées JSON-LD Schema.org absentes");
     }
+  } else {
+    ldJsonMatches.forEach((m, idx) => {
+      try {
+        JSON.parse(m[1]);
+      } catch (e) {
+        issues.push(`JSON-LD Schema.org invalide (bloc #${idx + 1}) : ${e.message}`);
+      }
+    });
   }
 
   // Rapport page

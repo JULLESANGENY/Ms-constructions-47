@@ -1,6 +1,6 @@
 ---
-title: "Prix d'un mur en parpaing à Marmande et en Lot-et-Garonne (47)"
-description: "Quel budget prévoir pour un mur en parpaing ? Fourchette de prix au m², facteurs de coût et devis gratuit avec MS Construction à Marmande."
+title: "Prix Mur en Parpaing à Marmande & dans le 47"
+description: "Quel budget prévoir pour un mur en parpaing à Marmande ? Prix au m², fondations et devis gratuit sous 24h avec MS Construction au 06 19 52 97 92."
 pubDate: 2026-02-15
 ---
 
@@ -21,4 +21,4 @@ Un mur de clôture simple (parpaing 15 cm, enduit) se situe plutôt entre **50 �
 
 Faire appel à un **artisan maçon** local comme MS Construction garantit des fondations adaptées au sol (argile, risque de gel en 47), un ferraillage conforme et une pose durable. Un devis sur mesure permet d’ajuster le choix du parpaing et de la finition à votre budget.
 
-**Devis gratuit sous 24 h** pour votre mur en parpaing à Marmande, Agen, Villeneuve-sur-Lot et tout le Lot-et-Garonne : [contactez MS Construction](/).
+**Devis gratuit sous 24 h** pour votre mur en parpaing à Marmande, Agen, Villeneuve-sur-Lot et tout le Lot-et-Garonne : [découvrez notre prestation Mur de Clôture & Parpaing à Marmande](/mur-cloture-parpaing-marmande/).

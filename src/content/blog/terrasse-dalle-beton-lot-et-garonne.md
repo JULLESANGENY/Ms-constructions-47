@@ -1,6 +1,6 @@
 ---
-title: "Terrasse en dalles béton ou carrelage en Lot-et-Garonne : idées et prix"
-description: "Terrasse dalles béton, carrelage ou pavés : conseils et fourchettes de prix pour une terrasse dans le 47. Devis gratuit avec MS Construction."
+title: "Prix Terrasse & Dalle Béton Marmande (47)"
+description: "Terrasse dalle béton, carrelage ou pavés : conseils et tarifs au m² dans le Lot-et-Garonne (47). Devis gratuit sous 24h au 06 19 52 97 92."
 pubDate: 2026-02-14
 ---
 
@@ -22,4 +22,4 @@ Pour une terrasse **préparée et dallée** (hors démolition ou VRD lourdes), c
 
 MS Construction réalise terrasses et dallages à Marmande, Agen, Villeneuve-sur-Lot et dans tout le Lot-et-Garonne. Préparation du sol, pente d’évacuation, pose et joints : tout est pris en charge pour un résultat durable.
 
-[Demandez votre devis terrasse gratuit](/).
+[Demandez votre devis terrasse et dalle béton gratuit à Marmande](/terrasse-dalle-beton-marmande/).

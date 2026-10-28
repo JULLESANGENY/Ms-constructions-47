@@ -37,7 +37,9 @@ import Footer from '../components/Footer.astro';
           class="w-full h-full object-cover"
           width="1200"
           height="800"
+          fetchpriority="high"
           loading="eager"
+          decoding="async"
         />
       </div>
       <div class="container-custom relative z-10">
@@ -167,52 +169,82 @@ import Footer from '../components/Footer.astro';
       </div>
     </section>
 
-    <!-- Formulaire Contact -->
+    <!-- Section Contact Complète -->
     <section id="contact" class="section-padding bg-concrete-100">
-      <div class="container-custom max-w-3xl">
+      <div class="container-custom">
         <div class="text-center mb-10">
           <h2 class="font-serif text-3xl font-bold text-royal-blue mb-2">Estimer votre Projet de Terrasse / Dalle</h2>
           <p class="text-gray-600">Devis gratuit et visite sur place sous 24h dans tout le Lot-et-Garonne</p>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
-          <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-4">
-            <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
-            <input type="hidden" name="_subject" value="Devis Terrasse Dalle Béton - Marmande">
-            <input type="hidden" name="prestation" value="Terrasse Dalle Béton">
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Nom complet *</label>
-                <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Jean Dupont">
-              </div>
-              <div>
-                <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Téléphone *</label>
-                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 06 12 34 56 78">
-              </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+          <div class="space-y-6">
+            <div class="bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl p-6 text-white shadow-card">
+              <h3 class="font-bold text-xl font-serif mb-2">📸 Envoyez une photo de votre terrain par WhatsApp</h3>
+              <p class="text-sm text-white/95 mb-4 leading-relaxed">
+                Envoyez-nous 2 photos de l'emplacement prévu et les dimensions approximatives. Notre maçon vous répond sous quelques heures avec une première estimation !
+              </p>
+              <a 
+                href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20pour%20une%20terrasse%20/%20dalle%20b%C3%A9ton%20:%20"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 w-full bg-white text-emerald-800 font-bold py-3.5 px-4 rounded-xl shadow hover:bg-emerald-50 transition-all text-sm"
+              >
+                <span>Envoyer mes photos sur WhatsApp (06 19 52 97 92)</span>
+              </a>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="surface" class="block text-sm font-semibold text-gray-700 mb-1">Surface approximative (m²)</label>
-                <input type="text" id="surface" name="surface" class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 35 m²">
-              </div>
-              <div>
-                <label for="city" class="block text-sm font-semibold text-gray-700 mb-1">Commune du chantier *</label>
-                <input type="text" id="city" name="city" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Marmande, Tonneins, Sainte-Bazeille...">
-              </div>
+            <div class="bg-white rounded-2xl p-6 shadow-card border border-concrete-200 space-y-3">
+              <h3 class="font-bold text-lg font-serif text-royal-blue">Contact Direct Artisan</h3>
+              <p class="text-sm text-gray-600">35 ans d'expérience · Béton armé fibré / Treillis ST25C · Garantie Décennale</p>
+              <p class="pt-2">
+                <a href="tel:+33619529792" class="inline-flex items-center gap-2 text-royal-blue font-bold text-lg hover:underline">
+                  📞 06 19 52 97 92
+                </a>
+              </p>
+              <p class="text-xs text-gray-500">12 Rue d'Escanteloup, 47200 Marmande</p>
             </div>
+          </div>
 
-            <div>
-              <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Précisions sur votre projet *</label>
-              <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none resize-none" placeholder="Ex: Terrasse autour de la maison d'environ 40m², terrain déjà plat, accès facile pour camion toupie."></textarea>
-            </div>
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
+            <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-4">
+              <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
+              <input type="hidden" name="_subject" value="Devis Terrasse Dalle Béton - Marmande">
+              <input type="hidden" name="prestation" value="Terrasse Dalle Béton">
 
-            <button type="submit" class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl shadow-cta transition-all text-base">
-              Recevoir mon estimation gratuite sous 24h
-            </button>
-            <p class="text-xs text-gray-500 text-center">Déplacement gratuit pour métrage sur place. Garantie Décennale.</p>
-          </form>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Nom complet *</label>
+                  <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Jean Dupont">
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Téléphone *</label>
+                  <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 06 12 34 56 78">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="surface" class="block text-sm font-semibold text-gray-700 mb-1">Surface approximative (m²)</label>
+                  <input type="text" id="surface" name="surface" class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 35 m²">
+                </div>
+                <div>
+                  <label for="city" class="block text-sm font-semibold text-gray-700 mb-1">Commune du chantier *</label>
+                  <input type="text" id="city" name="city" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Marmande, Tonneins, Sainte-Bazeille...">
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Précisions sur votre projet *</label>
+                <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none resize-none" placeholder="Ex: Terrasse autour de la maison d'environ 40m², terrain déjà plat, accès facile pour camion toupie."></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl shadow-cta transition-all text-base">
+                Recevoir mon estimation gratuite sous 24h
+              </button>
+              <p class="text-xs text-gray-500 text-center">Déplacement gratuit pour métrage sur place. Garantie Décennale.</p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -221,7 +253,7 @@ import Footer from '../components/Footer.astro';
   <!-- Quick Action Bar Mobile -->
   <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
     <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>📞 06 19 52 97 92</span>
+      <span>📞 Appeler</span>
     </a>
     <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20pour%20une%20terrasse%20b%C3%A9ton%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
       <span>💬 WhatsApp</span>
@@ -236,22 +268,55 @@ import Footer from '../components/Footer.astro';
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Création de terrasse et coulage de dalle béton à Marmande",
-    "provider": {
-      "@type": "MasonryContractor",
-      "name": "MS Construction 47",
-      "telephone": "+33619529792",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "12 Rue d'Escanteloup",
-        "addressLocality": "Marmande",
-        "postalCode": "47200",
-        "addressCountry": "FR"
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msconstructions47.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Terrasse & Dalle Béton Marmande", "item": "https://msconstructions47.com/terrasse-dalle-beton-marmande/"}
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Création de terrasse et coulage de dalle béton à Marmande",
+        "provider": {
+          "@type": "MasonryContractor",
+          "@id": "https://msconstructions47.com/#localbusiness",
+          "name": "MS Construction 47",
+          "telephone": "+33619529792",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "12 Rue d'Escanteloup",
+            "addressLocality": "Marmande",
+            "postalCode": "47200",
+            "addressCountry": "FR"
+          }
+        },
+        "areaServed": "Marmande et Lot-et-Garonne",
+        "description": "Coulage de dalle béton armé pour terrasse, allée carrossable, abri et plage de piscine à Marmande et alentours."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le prix moyen au m² pour une dalle béton à Marmande ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le prix d'une dalle béton armé pour terrasse se situe généralement entre 50 € et 90 € le m² (fourniture du béton par toupie, ferraillage, coffrage et main-d'œuvre)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle épaisseur minimale pour une terrasse extérieure ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pour une terrasse piétonne, une épaisseur de 12 cm de béton armé C25/30 est recommandée, et 15 cm pour une allée carrossable."
+            }
+          }
+        ]
       }
-    },
-    "areaServed": "Marmande et Lot-et-Garonne",
-    "description": "Coulage de dalle béton armé pour terrasse, allée carrossable, abri et plage de piscine à Marmande et alentours."
+    ]
   }
   </script>
 </Layout>

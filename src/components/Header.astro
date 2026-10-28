@@ -10,31 +10,46 @@
     <div class="flex items-center justify-between py-3 md:py-4">
       <!-- Logo -->
       <div class="flex-shrink-0">
-        <a href="#accueil" class="block">
+        <a href="/" class="block" aria-label="MS Construction Maçonnerie Marmande - Accueil">
           <img 
             src="/logo-ms-construction.png" 
-            alt="Logo MS Construction Maçonnerie" 
+            alt="Logo MS Construction Maçonnerie Marmande (47)" 
             class="h-12 md:h-16 w-auto"
             width="150"
-            height="auto"
+            height="64"
           />
         </a>
       </div>
 
       <!-- Navigation Desktop -->
-      <nav class="hidden lg:flex items-center space-x-8">
-        <a href="/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors">Accueil</a>
-        <a href="/#services" class="text-gray-700 hover:text-royal-blue font-medium transition-colors">Services</a>
-        <a href="/#realisations" class="text-gray-700 hover:text-royal-blue font-medium transition-colors">Réalisations</a>
-        <a href="/blog/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors">Blog</a>
-        <a href="/#contact" class="text-gray-700 hover:text-royal-blue font-medium transition-colors">Contact</a>
+      <nav class="hidden lg:flex items-center space-x-7" aria-label="Navigation principale">
+        <a href="/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Accueil</a>
+        <div class="relative group">
+          <a href="/#services" class="text-gray-700 hover:text-royal-blue font-medium transition-colors inline-flex items-center gap-1 text-sm xl:text-base py-2">
+            <span>Prestations</span>
+            <svg class="w-4 h-4 text-gray-400 group-hover:text-royal-blue transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </a>
+          <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-64">
+            <div class="bg-white rounded-xl shadow-xl border border-concrete-200 py-2 px-1">
+              <a href="/ouverture-mur-porteur-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Ouverture mur porteur & IPN</a>
+              <a href="/terrasse-dalle-beton-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Terrasse & Dalle béton</a>
+              <a href="/renovation-pierre-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Rénovation mur en pierre</a>
+              <a href="/mur-cloture-parpaing-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Mur de clôture & Parpaing</a>
+            </div>
+          </div>
+        </div>
+        <a href="/#realisations" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Réalisations</a>
+        <a href="/blog/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Blog & Tarifs</a>
+        <a href="/#contact" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Contact</a>
       </nav>
 
       <!-- Actions Desktop -->
-      <div class="hidden lg:flex items-center space-x-4">
+      <div class="hidden lg:flex items-center space-x-3">
         <a 
           href="tel:+33619529792" 
-          class="flex items-center space-x-2 text-royal-blue font-semibold hover:text-royal-blue-800 transition-colors"
+          class="flex items-center space-x-2 text-royal-blue font-bold hover:text-royal-blue-800 transition-colors px-3 py-2 rounded-lg hover:bg-royal-blue-50"
         >
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
@@ -42,10 +57,10 @@
           <span>06 19 52 97 92</span>
         </a>
         <a 
-          href="#contact" 
-          class="bg-construction-red hover:bg-construction-red-600 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300 shadow-cta hover:shadow-cta-hover"
+          href="/#contact" 
+          class="bg-construction-red hover:bg-construction-red-600 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300 shadow-cta hover:shadow-cta-hover text-sm xl:text-base"
         >
-          Devis Gratuit
+          Devis Gratuit 24h
         </a>
       </div>
 

@@ -65,12 +65,17 @@ const socialImageURL = new URL(image, Astro.site);
   <meta name="twitter:description" content={description}>
   <meta name="twitter:image" content={socialImageURL}>
   
-  <!-- LCP: Preload Hero Image WebP pour score PageSpeed 100 -->
-  <link rel="preload" as="image" href="/images/chantier/hero-accueil.webp" type="image/webp" fetchpriority="high">
+  <!-- LCP: Preload Hero Image WebP dynamique pour score PageSpeed 100 -->
+  <link rel="preload" as="image" href={image} type="image/webp" fetchpriority="high">
   
-  <!-- Performance fonts -->
+  <!-- Performance fonts (chargement asynchrone non-bloquant) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+  </noscript>
   <link rel="dns-prefetch" href="https://formspree.io">
 </head>
 <body class="antialiased bg-white">
@@ -82,41 +87,60 @@ const socialImageURL = new URL(image, Astro.site);
     <div class="mobile-menu-overlay absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
     
     <!-- Panel du menu -->
-        <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-white shadow-2xl z-10 border-l border-concrete-200">
-      <div class="p-6 space-y-6 h-full overflow-y-auto">
+    <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-white shadow-2xl z-10 border-l border-concrete-200">
+      <div class="p-6 space-y-6 h-full overflow-y-auto pb-24">
         <!-- Close Button -->
-        <button id="mobile-menu-close" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 z-20">
+        <button id="mobile-menu-close" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 z-20 p-2" aria-label="Fermer le menu">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
           </svg>
         </button>
 
         <!-- CTA Mobile -->
-        <div class="space-y-3 pt-8">
+        <div class="space-y-2.5 pt-8">
           <a 
             href="tel:+33619529792" 
-            class="flex items-center justify-center gap-2 bg-royal-blue text-white font-semibold px-6 py-3 rounded-xl w-full hover:bg-royal-blue-600 transition-colors"
+            class="flex items-center justify-center gap-2 bg-royal-blue text-white font-semibold px-5 py-3 rounded-xl w-full hover:bg-royal-blue-600 transition-colors text-sm"
           >
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
               <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
             </svg>
             <span>06 19 52 97 92</span>
           </a>
           <a 
-            href="#contact" 
-            class="block text-center bg-construction-red text-white font-semibold px-6 py-3 rounded-xl w-full hover:bg-construction-red-600 transition-colors shadow-cta mobile-menu-link"
+            href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20envoie%20des%20photos%20de%20mon%20projet%20de%20ma%C3%A7onnerie%20pour%20un%20devis%20rapide%20:%20" 
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-2 bg-[#25D366] text-white font-semibold px-5 py-3 rounded-xl w-full hover:bg-[#20ba5a] transition-colors text-sm"
           >
-            Devis Gratuit
+            <span>💬 Devis Photo WhatsApp</span>
+          </a>
+          <a 
+            href="#contact" 
+            class="block text-center bg-construction-red text-white font-semibold px-5 py-3 rounded-xl w-full hover:bg-construction-red-600 transition-colors shadow-cta mobile-menu-link text-sm"
+          >
+            Devis Gratuit sous 24h
           </a>
         </div>
 
         <!-- Navigation Mobile -->
-        <nav class="flex flex-col space-y-4 pt-4 border-t border-gray-200">
-          <a href="/" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Accueil</a>
-          <a href="/#services" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Services</a>
-          <a href="/#realisations" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Réalisations</a>
-          <a href="/blog/" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Blog</a>
-          <a href="/#contact" class="text-gray-700 hover:text-royal-blue font-medium text-lg mobile-menu-link">Contact</a>
+        <nav class="flex flex-col space-y-3 pt-4 border-t border-gray-200" aria-label="Menu principal mobile">
+          <a href="/" class="text-gray-800 hover:text-royal-blue font-semibold text-base mobile-menu-link">Accueil</a>
+          <a href="/#services" class="text-gray-800 hover:text-royal-blue font-semibold text-base mobile-menu-link">Tous nos services</a>
+          <div class="pl-3 border-l-2 border-royal-blue-100 space-y-2.5 py-1">
+            <a href="/ouverture-mur-porteur-marmande/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Ouverture mur porteur & IPN</a>
+            <a href="/terrasse-dalle-beton-marmande/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Terrasse & Dalle béton</a>
+            <a href="/renovation-pierre-marmande/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Rénovation mur en pierre</a>
+            <a href="/mur-cloture-parpaing-marmande/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Mur de clôture & Parpaing</a>
+          </div>
+          <a href="/#realisations" class="text-gray-800 hover:text-royal-blue font-semibold text-base mobile-menu-link">Réalisations</a>
+          <div class="pl-3 border-l-2 border-concrete-200 space-y-2 py-1">
+            <span class="block text-xs font-bold uppercase tracking-wider text-gray-400">Secteurs proches</span>
+            <a href="/macon-tonneins/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Maçon Tonneins (47400)</a>
+            <a href="/macon-sainte-bazeille/" class="block text-gray-600 hover:text-royal-blue text-sm font-medium mobile-menu-link">Maçon Sainte-Bazeille (47180)</a>
+          </div>
+          <a href="/blog/" class="text-gray-800 hover:text-royal-blue font-semibold text-base mobile-menu-link">Blog & Tarifs</a>
+          <a href="/#contact" class="text-gray-800 hover:text-royal-blue font-semibold text-base mobile-menu-link">Contact</a>
         </nav>
       </div>
     </div>

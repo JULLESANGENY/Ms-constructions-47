@@ -37,7 +37,9 @@ import Footer from '../components/Footer.astro';
           class="w-full h-full object-cover"
           width="1200"
           height="800"
+          fetchpriority="high"
           loading="eager"
+          decoding="async"
         />
       </div>
       <div class="container-custom relative z-10">
@@ -170,46 +172,76 @@ import Footer from '../components/Footer.astro';
       </div>
     </section>
 
-    <!-- Formulaire Contact dédié -->
+    <!-- Section Contact Complète -->
     <section id="contact" class="section-padding bg-concrete-100">
-      <div class="container-custom max-w-3xl">
+      <div class="container-custom">
         <div class="text-center mb-10">
           <h2 class="font-serif text-3xl font-bold text-royal-blue mb-2">Demander un Devis Ouverture Mur Porteur</h2>
           <p class="text-gray-600">Réponse sous 24h — Déplacement gratuit sur Marmande, Tonneins et Lot-et-Garonne</p>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
-          <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-4">
-            <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
-            <input type="hidden" name="_subject" value="Devis Ouverture Mur Porteur IPN - Marmande">
-            <input type="hidden" name="prestation" value="Ouverture Mur Porteur IPN">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+          <div class="space-y-6">
+            <div class="bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl p-6 text-white shadow-card">
+              <h3 class="font-bold text-xl font-serif mb-2">📸 Envoyez vos photos du mur par WhatsApp</h3>
+              <p class="text-sm text-white/95 mb-4 leading-relaxed">
+                Prenez une photo du mur à ouvrir (et du plan si vous l'avez) et envoyez-la directement sur WhatsApp. Notre artisan maçon vous rappelle rapidement pour fixer une visite gratuite.
+              </p>
+              <a 
+                href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20pour%20une%20ouverture%20de%20mur%20porteur%20:%20"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 w-full bg-white text-emerald-800 font-bold py-3.5 px-4 rounded-xl shadow hover:bg-emerald-50 transition-all text-sm"
+              >
+                <span>Envoyer mes photos sur WhatsApp (06 19 52 97 92)</span>
+              </a>
+            </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Nom complet *</label>
-                <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Jean Dupont">
+            <div class="bg-white rounded-2xl p-6 shadow-card border border-concrete-200 space-y-3">
+              <h3 class="font-bold text-lg font-serif text-royal-blue">Contact Direct Artisan</h3>
+              <p class="text-sm text-gray-600">35 ans d'expérience · Assurance Décennale Structure · Étayage sécurisé</p>
+              <p class="pt-2">
+                <a href="tel:+33619529792" class="inline-flex items-center gap-2 text-royal-blue font-bold text-lg hover:underline">
+                  📞 06 19 52 97 92
+                </a>
+              </p>
+              <p class="text-xs text-gray-500">12 Rue d'Escanteloup, 47200 Marmande</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
+            <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-4">
+              <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
+              <input type="hidden" name="_subject" value="Devis Ouverture Mur Porteur IPN - Marmande">
+              <input type="hidden" name="prestation" value="Ouverture Mur Porteur IPN">
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Nom complet *</label>
+                  <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Jean Dupont">
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Téléphone *</label>
+                  <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 06 12 34 56 78">
+                </div>
               </div>
+
               <div>
-                <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Téléphone *</label>
-                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 06 12 34 56 78">
+                <label for="city" class="block text-sm font-semibold text-gray-700 mb-1">Commune du chantier *</label>
+                <input type="text" id="city" name="city" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Marmande, Sainte-Bazeille, Tonneins...">
               </div>
-            </div>
 
-            <div>
-              <label for="city" class="block text-sm font-semibold text-gray-700 mb-1">Commune du chantier *</label>
-              <input type="text" id="city" name="city" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Marmande, Sainte-Bazeille, Tonneins...">
-            </div>
+              <div>
+                <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Détails du projet (largeur souhaitée, type de mur...) *</label>
+                <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none resize-none" placeholder="Ex: Ouverture de 3 mètres dans un mur en brique au rez-de-chaussée pour relier cuisine et salon."></textarea>
+              </div>
 
-            <div>
-              <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Détails du projet (largeur souhaitée, type de mur...) *</label>
-              <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none resize-none" placeholder="Ex: Ouverture de 3 mètres dans un mur en brique au rez-de-chaussée pour relier cuisine et salon."></textarea>
-            </div>
-
-            <button type="submit" class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl shadow-cta transition-all text-base">
-              Obtenir mon devis gratuit sous 24h
-            </button>
-            <p class="text-xs text-gray-500 text-center">Déplacement gratuit sous 24h dans tout le 47. Garantie Décennale.</p>
-          </form>
+              <button type="submit" class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl shadow-cta transition-all text-base">
+                Obtenir mon devis gratuit sous 24h
+              </button>
+              <p class="text-xs text-gray-500 text-center">Déplacement gratuit sous 24h dans tout le 47. Garantie Décennale.</p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -218,7 +250,7 @@ import Footer from '../components/Footer.astro';
   <!-- Quick Action Bar Mobile -->
   <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
     <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>📞 06 19 52 97 92</span>
+      <span>📞 Appeler</span>
     </a>
     <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20pour%20une%20ouverture%20de%20mur%20porteur%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
       <span>💬 WhatsApp</span>
@@ -230,26 +262,59 @@ import Footer from '../components/Footer.astro';
 
   <Footer />
 
-  <!-- Schema.org Service & LocalBusiness -->
+  <!-- Schema.org Service, BreadcrumbList & FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Ouverture de mur porteur et pose IPN à Marmande",
-    "provider": {
-      "@type": "MasonryContractor",
-      "name": "MS Construction 47",
-      "telephone": "+33619529792",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "12 Rue d'Escanteloup",
-        "addressLocality": "Marmande",
-        "postalCode": "47200",
-        "addressCountry": "FR"
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msconstructions47.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Ouverture Mur Porteur Marmande", "item": "https://msconstructions47.com/ouverture-mur-porteur-marmande/"}
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Ouverture de mur porteur et pose IPN à Marmande",
+        "provider": {
+          "@type": "MasonryContractor",
+          "@id": "https://msconstructions47.com/#localbusiness",
+          "name": "MS Construction 47",
+          "telephone": "+33619529792",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "12 Rue d'Escanteloup",
+            "addressLocality": "Marmande",
+            "postalCode": "47200",
+            "addressCountry": "FR"
+          }
+        },
+        "areaServed": "Marmande et Lot-et-Garonne",
+        "description": "Prestation d'abattage de mur porteur avec étayage de sécurité et pose de poutre métallique IPN sous garantie décennale à Marmande."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Combien coûte l'ouverture d'un mur porteur avec IPN à Marmande ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le prix moyen d'une ouverture de mur porteur oscille entre 2 500 € et 5 500 € TTC pour une ouverture standard de 2m à 4m, incluant étayage, pose IPN, scellement et évacuation des gravats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la durée moyenne des travaux d'ouverture de mur porteur ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'intervention dure entre 2 et 4 jours ouvrés : étayage, pose de la poutrelle IPN, démolition et finitions."
+            }
+          }
+        ]
       }
-    },
-    "areaServed": "Marmande et Lot-et-Garonne",
-    "description": "Prestation d'abattage de mur porteur avec étayage de sécurité et pose de poutre métallique IPN sous garantie décennale à Marmande."
+    ]
   }
   </script>
 </Layout>

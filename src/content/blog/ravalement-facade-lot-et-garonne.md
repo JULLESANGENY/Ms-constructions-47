@@ -1,6 +1,6 @@
 ---
-title: "Ravalement de façade en Lot-et-Garonne : quand et à quel prix ?"
-description: "Ravalement façade à Marmande et dans le 47 : conseils, ordre de prix au m² et devis gratuit avec MS Construction Maçonnerie."
+title: "Ravalement de Façade Marmande (47) : Prix au m²"
+description: "Ravalement de façade et rénovation pierre à Marmande et dans le 47 : conseils, tarifs au m² et devis gratuit sous 24h au 06 19 52 97 92."
 pubDate: 2026-02-12
 ---
 
@@ -22,4 +22,4 @@ Les prix varient selon l’état du support, la hauteur, l’échafaudage et le 
 
 MS Construction intervient pour le ravalement et la rénovation de façades à Marmande, Agen, Villeneuve-sur-Lot et dans tout le Lot-et-Garonne. Devis gratuit après visite sur site.
 
-[Demander un devis ravalement gratuit](/).
+[Demander un devis ravalement et rénovation pierre gratuit à Marmande](/renovation-pierre-marmande/).

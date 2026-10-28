@@ -1,6 +1,6 @@
 ---
-title: "Construction maison neuve à Marmande et dans le 47 : étapes et délais"
-description: "Comment se déroule une construction maison neuve en Lot-et-Garonne ? Gros œuvre, maçonnerie et délais avec MS Construction à Marmande."
+title: "Construction Maison Neuve Marmande (47) : Étapes"
+description: "Comment se déroule une construction de maison neuve en Lot-et-Garonne ? Gros œuvre, délais et devis gratuit sous 24h au 06 19 52 97 92."
 pubDate: 2026-02-13
 ---
 

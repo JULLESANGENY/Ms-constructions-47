@@ -72,6 +72,20 @@ const canonicalURL = new URL(`/blog/${entry.slug}/`, Astro.site);
       </footer>
     </article>
   </main>
+
+  <!-- Quick Action Bar Mobile -->
+  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
+    <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
+      <span>📞 Appeler</span>
+    </a>
+    <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
+      <span>💬 WhatsApp</span>
+    </a>
+    <a href="/#contact" class="flex-1 flex items-center justify-center gap-1.5 bg-construction-red text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
+      <span>Devis 24h</span>
+    </a>
+  </aside>
+
   <Footer />
 
   <script type="application/ld+json" set:html={JSON.stringify({
