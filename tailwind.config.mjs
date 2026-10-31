@@ -1,75 +1,78 @@
 /**
  * Tailwind CSS - MS Construction Maçonnerie
- * Palette : Bleu Royal (confiance, headers) | Rouge (CTA) | Blanc + Gris béton (chantier propre)
+ * Direction TasteCode : Matérialité Pierre Calcaire, Acier Brut et Brique Rouge
+ * Typography : General Sans (Display & Body)
  */
 export default {
   content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
   theme: {
     extend: {
       colors: {
-        // Primaire : Bleu Royal (logo) - confiance, headers
+        // Matériaux authentiques maçonnerie Marmandaise (Chroma minéral sobre)
+        'stone': {
+          DEFAULT: '#F5F5F3',
+          ground: '#F5F5F3',
+          surface: '#EBEBE8',
+          dark: '#E0E0DC',
+        },
+        'steel': {
+          DEFAULT: '#111214',
+          dark: '#0C0D0E',
+          surface: '#181A1D',
+          muted: '#404348',
+        },
+        // Brique rouge artisanale à fort contraste
+        'brick': {
+          DEFAULT: '#C92218',
+          hover: '#A61A12',
+          light: '#FDECEA',
+        },
+        // Compatibilité arrière avec les classes existantes
         'royal-blue': {
-          DEFAULT: '#2B5C9E',
-          50: '#E8EFF7',
-          100: '#D1E0EF',
-          200: '#A3C1DF',
-          300: '#75A2CF',
-          400: '#4783BF',
-          500: '#2B5C9E',
-          600: '#224A7E',
-          700: '#1A375F',
-          800: '#11253F',
-          900: '#091220',
+          DEFAULT: '#1B365D',
+          50: '#F0F4F8',
+          100: '#D9E2EC',
+          200: '#BCCCDC',
+          500: '#1B365D',
+          600: '#142947',
+          700: '#0F1E34',
+          800: '#111827',
+          900: '#0B0F19',
         },
-        // Accent : Rouge (logo) - CTA et points importants
         'construction-red': {
-          DEFAULT: '#E74C3C',
+          DEFAULT: '#D92B21',
           50: '#FDECEA',
-          100: '#FAD9D5',
-          200: '#F5B3AB',
-          300: '#F08D81',
-          400: '#EB6757',
-          500: '#E74C3C',
-          600: '#C0392B',
-          700: '#992D22',
-          800: '#72221A',
-          900: '#4B1611',
+          500: '#D92B21',
+          600: '#B8241B',
         },
-        // Fond : Gris béton léger - aspect chantier propre
         'concrete': {
-          DEFAULT: '#F4F4F4',
-          50: '#FAFAFA',
-          100: '#F4F4F4',
-          200: '#E8E8E8',
-          300: '#D6D6D6',
-          400: '#B0B0B0',
-          500: '#8C8C8C',
+          DEFAULT: '#F4F2ED',
+          50: '#FAFAF8',
+          100: '#F4F2ED',
+          200: '#E8E5DC',
+          300: '#D5D0C3',
         },
-        // Alias pour cohérence avec le reste du projet
         'concrete-gray': {
-          DEFAULT: '#F4F4F4',
-          50: '#FAFAFA',
-          100: '#F4F4F4',
-          200: '#E8E8E8',
+          DEFAULT: '#F4F2ED',
+          50: '#FAFAF8',
+          100: '#F4F2ED',
+          200: '#E8E5DC',
         },
       },
       fontFamily: {
-        serif: ['Playfair Display', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['"General Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"General Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        serif: ['"General Sans"', 'system-ui', 'sans-serif'],
       },
       fontSize: {
-        'hero': ['clamp(2.25rem, 5vw, 3.75rem)', { lineHeight: '1.15', fontWeight: '700' }],
-        'hero-mobile': ['2rem', { lineHeight: '1.2', fontWeight: '700' }],
+        'display': ['clamp(2.75rem, 6vw, 6rem)', { lineHeight: '0.92', letterSpacing: '-0.035em', fontWeight: '700' }],
+        'headline': ['clamp(1.75rem, 3.5vw, 3rem)', { lineHeight: '1.05', letterSpacing: '-0.025em', fontWeight: '700' }],
+        'lead': ['clamp(1.125rem, 1.5vw, 1.35rem)', { lineHeight: '1.5', fontWeight: '400' }],
+        'body': ['1.0625rem', { lineHeight: '1.6', fontWeight: '400' }],
+        'small': ['0.875rem', { lineHeight: '1.45', fontWeight: '400' }],
       },
       boxShadow: {
-        'card': '0 1px 3px rgba(43, 92, 158, 0.06)',
-        'card-hover': '0 12px 40px rgba(43, 92, 158, 0.12)',
-        'cta': '0 4px 14px rgba(231, 76, 60, 0.35)',
-        'cta-hover': '0 6px 20px rgba(231, 76, 60, 0.4)',
-      },
-      borderRadius: {
-        'xl': '1rem',
-        '2xl': '1.25rem',
+        'none': 'none',
       },
     },
   },

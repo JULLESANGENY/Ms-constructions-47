@@ -1,50 +1,46 @@
 ---
 /**
  * Composant ServiceCard - MS Construction Maçonnerie
- * Carte de service réutilisable avec bordure bleue et effet hover
+ * Direction TasteCode : Surface Pierre Calcaire, Typographie Rigoureuse, Zéro Slop AI
  */
 
 interface Props {
-  icon?: string;
   title: string;
   description: string;
   link?: string;
+  badge?: string;
 }
 
-const { icon, title, description, link } = Astro.props;
+const { title, description, link, badge } = Astro.props;
 const Tag = link ? 'a' : 'div';
 ---
 
 <Tag 
   href={link}
-  class="group bg-white rounded-2xl p-8 shadow-card card-hover block border border-concrete-200 hover:border-royal-blue-200 h-full flex flex-col justify-between"
+  class="group bg-stone-surface hover:bg-stone-dark rounded-xl p-7 flex flex-col justify-between h-full transition-colors"
 >
   <div>
-    <!-- Icône -->
-    <div class="w-14 h-14 bg-royal-blue-50 rounded-xl flex items-center justify-center mb-5 group-hover:bg-royal-blue-100 transition-colors text-royal-blue">
-      <slot name="icon">
-        {icon && <i class={`${icon} text-2xl text-royal-blue`}></i>}
-      </slot>
-    </div>
+    {badge && (
+      <span class="inline-block text-sm font-semibold text-steel-muted mb-3">
+        {badge}
+      </span>
+    )}
 
     <!-- Titre -->
-    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3 group-hover:text-royal-blue transition-colors">
+    <h3 class="text-xl md:text-2xl font-bold text-steel mb-3 group-hover:text-brick transition-colors">
       {title}
     </h3>
 
     <!-- Description -->
-    <p class="text-gray-600 text-[0.95rem] leading-relaxed mb-4">
+    <p class="text-steel-muted text-base leading-relaxed mb-6">
       {description}
     </p>
   </div>
 
-  <!-- Lien -->
+  <!-- Action claire -->
   {link && (
-    <span class="inline-flex items-center gap-1 text-construction-red font-semibold text-sm group-hover:gap-2 transition-all">
-      En savoir plus
-      <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-      </svg>
-    </span>
+    <div class="pt-4 flex items-center gap-1 text-brick font-semibold text-base group-hover:underline">
+      <span>Consulter les chantiers & détails &rarr;</span>
+    </div>
   )}
 </Tag>

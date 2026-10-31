@@ -54,18 +54,18 @@ const canonicalURL = new URL(`/blog/${entry.slug}/`, Astro.site);
       <div class="prose prose-lg prose-gray max-w-none prose-headings:font-serif prose-headings:text-royal-blue prose-a:text-construction-red prose-a:no-underline hover:prose-a:underline">
         <Content />
       </div>
-      <footer class="mt-12 pt-8 border-t border-gray-200">
-        <div class="bg-concrete-50 p-6 rounded-2xl border border-concrete-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <footer class="mt-12 pt-8">
+        <div class="bg-stone-surface p-6 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <strong class="text-gray-900 block font-serif text-lg">Un projet de maçonnerie à Marmande ou dans le 47 ?</strong>
-            <p class="text-gray-600 text-sm mt-1">Déplacement et devis gratuit sous 24h avec garantie décennale.</p>
+            <strong class="text-steel block text-lg font-bold">Un projet de maçonnerie à Marmande ou dans le 47 ?</strong>
+            <p class="text-steel-muted text-sm mt-1">Déplacement et devis gratuit sous 48h avec garantie décennale SMABTP.</p>
           </div>
           <div class="flex gap-2 w-full sm:w-auto">
-            <a href="tel:+33619529792" class="bg-royal-blue text-white font-semibold py-2.5 px-4 rounded-xl text-sm flex items-center justify-center gap-1.5 flex-1 sm:flex-initial">
+            <a href="tel:+33619529792" class="bg-steel text-white font-medium py-2.5 px-4 rounded-lg text-sm flex items-center justify-center gap-1.5 flex-1 sm:flex-initial">
               <span>06 19 52 97 92</span>
             </a>
-            <a href="/#contact" class="bg-construction-red text-white font-semibold py-2.5 px-4 rounded-xl text-sm flex items-center justify-center flex-1 sm:flex-initial">
-              Devis 24h
+            <a href="/#contact" class="bg-brick text-white font-medium py-2.5 px-4 rounded-lg text-sm flex items-center justify-center flex-1 sm:flex-initial">
+              Devis 48h
             </a>
           </div>
         </div>
@@ -74,15 +74,17 @@ const canonicalURL = new URL(`/blog/${entry.slug}/`, Astro.site);
   </main>
 
   <!-- Quick Action Bar Mobile -->
-  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
-    <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>📞 Appeler</span>
+  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-stone-ground p-2.5 flex items-center justify-between gap-2">
+    <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-steel text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+      <span>Appeler</span>
     </a>
-    <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>💬 WhatsApp</span>
+    <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#128C7E] text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/></svg>
+      <span>WhatsApp</span>
     </a>
-    <a href="/#contact" class="flex-1 flex items-center justify-center gap-1.5 bg-construction-red text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>Devis 24h</span>
+    <a href="/#contact" class="flex-1 flex items-center justify-center gap-1.5 bg-brick text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <span>Devis 48h</span>
     </a>
   </aside>
 

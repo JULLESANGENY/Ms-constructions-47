@@ -5,7 +5,7 @@
  */
 ---
 
-<header class="fixed top-0 left-0 right-0 bg-white/98 backdrop-blur-md border-b border-royal-blue-100 z-50 transition-all duration-300 pt-[env(safe-area-inset-top,0px)]" id="header">
+<header class="fixed top-0 left-0 right-0 bg-stone-ground/95 backdrop-blur-md z-50 transition-colors duration-200 pt-[env(safe-area-inset-top,0px)]" id="header">
   <div class="container-custom">
     <div class="flex items-center justify-between py-3 md:py-4">
       <!-- Logo -->
@@ -14,7 +14,7 @@
           <img 
             src="/logo-ms-construction.png" 
             alt="Logo MS Construction Maçonnerie Marmande (47)" 
-            class="h-12 md:h-16 w-auto"
+            class="h-11 md:h-14 w-auto"
             width="150"
             height="64"
           />
@@ -23,44 +23,44 @@
 
       <!-- Navigation Desktop -->
       <nav class="hidden lg:flex items-center space-x-7" aria-label="Navigation principale">
-        <a href="/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Accueil</a>
+        <a href="/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Accueil</a>
         <div class="relative group">
-          <a href="/#services" class="text-gray-700 hover:text-royal-blue font-medium transition-colors inline-flex items-center gap-1 text-sm xl:text-base py-2">
+          <a href="/#services" class="text-steel hover:text-brick font-medium transition-colors inline-flex items-center gap-1 text-sm xl:text-base py-2">
             <span>Prestations</span>
-            <svg class="w-4 h-4 text-gray-400 group-hover:text-royal-blue transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="w-4 h-4 text-steel-muted group-hover:text-brick transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
             </svg>
           </a>
-          <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-64">
-            <div class="bg-white rounded-xl shadow-xl border border-concrete-200 py-2 px-1">
-              <a href="/ouverture-mur-porteur-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Ouverture mur porteur & IPN</a>
-              <a href="/terrasse-dalle-beton-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Terrasse & Dalle béton</a>
-              <a href="/renovation-pierre-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Rénovation mur en pierre</a>
-              <a href="/mur-cloture-parpaing-marmande/" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-royal-blue-50 hover:text-royal-blue rounded-lg font-medium">Mur de clôture & Parpaing</a>
+          <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-150 z-50 w-64" aria-hidden="true">
+            <div class="bg-stone-surface rounded-lg p-2 space-y-1">
+              <a href="/ouverture-mur-porteur-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Ouverture mur porteur & IPN</a>
+              <a href="/terrasse-dalle-beton-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Terrasse & Dalle béton</a>
+              <a href="/renovation-pierre-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Rénovation mur en pierre</a>
+              <a href="/mur-cloture-parpaing-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Mur de clôture & Parpaing</a>
             </div>
           </div>
         </div>
-        <a href="/#realisations" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Réalisations</a>
-        <a href="/blog/" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Blog & Tarifs</a>
-        <a href="/#contact" class="text-gray-700 hover:text-royal-blue font-medium transition-colors text-sm xl:text-base">Contact</a>
+        <a href="/#realisations" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Chantiers</a>
+        <a href="/blog/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Guides & Prix</a>
+        <a href="/#contact" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Contact</a>
       </nav>
 
       <!-- Actions Desktop -->
-      <div class="hidden lg:flex items-center space-x-3">
+      <div class="hidden lg:flex items-center space-x-4">
         <a 
           href="tel:+33619529792" 
-          class="flex items-center space-x-2 text-royal-blue font-bold hover:text-royal-blue-800 transition-colors px-3 py-2 rounded-lg hover:bg-royal-blue-50"
+          class="flex items-center space-x-2 text-steel font-bold hover:text-brick transition-colors px-3 py-2"
         >
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
             <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
           </svg>
           <span>06 19 52 97 92</span>
         </a>
         <a 
           href="/#contact" 
-          class="bg-construction-red hover:bg-construction-red-600 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300 shadow-cta hover:shadow-cta-hover text-sm xl:text-base"
+          class="bg-brick hover:bg-brick-hover text-white font-medium px-5 py-2.5 rounded-lg transition-colors text-sm xl:text-base"
         >
-          Devis Gratuit 24h
+          Devis Gratuit 48h
         </a>
       </div>
 
@@ -68,7 +68,7 @@
       <div class="flex items-center gap-2 lg:hidden">
         <a 
           href="tel:+33619529792" 
-          class="flex items-center gap-1.5 bg-royal-blue hover:bg-royal-blue-600 text-white font-semibold text-xs px-3 py-2 rounded-xl shadow-sm active:scale-95 transition-all"
+          class="flex items-center gap-1.5 bg-brick text-white font-medium text-sm px-3.5 py-2 rounded-lg transition-colors"
           aria-label="Appeler le 06 19 52 97 92"
         >
           <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
@@ -80,14 +80,19 @@
         <!-- Menu Mobile Button -->
         <button 
           id="mobile-menu-btn"
-          class="flex flex-col space-y-1.5 p-2 focus:outline-none focus:ring-2 focus:ring-construction-red focus:ring-offset-2 rounded-lg"
+          class="flex flex-col space-y-1.5 p-2 rounded-lg"
           aria-label="Menu de navigation mobile"
           aria-expanded="false"
           aria-controls="mobile-menu"
         >
-          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
-          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
-          <span class="burger-line block w-6 h-0.5 bg-gray-700 transition-all duration-300"></span>
+          <span class="burger-line block w-6 h-0.5 bg-steel transition-transform duration-200"></span>
+          <span class="burger-line block w-6 h-0.5 bg-steel transition-opacity duration-200"></span>
+          <span class="burger-line block w-6 h-0.5 bg-steel transition-transform duration-200"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
         </button>
       </div>
     </div>
@@ -172,17 +177,14 @@
   });
 
   // Effet de scroll sur le header
-  let lastScroll = 0;
   window.addEventListener('scroll', () => {
     const header = document.getElementById('header');
-    const currentScroll = window.pageYOffset;
-
-    if (currentScroll > 100) {
-      header?.classList.add('shadow-lg');
+    if (window.pageYOffset > 50) {
+      header?.classList.add('bg-stone-surface');
+      header?.classList.remove('bg-stone-ground/95');
     } else {
-      header?.classList.remove('shadow-lg');
+      header?.classList.remove('bg-stone-surface');
+      header?.classList.add('bg-stone-ground/95');
     }
-
-    lastScroll = currentScroll;
   });
 </script>

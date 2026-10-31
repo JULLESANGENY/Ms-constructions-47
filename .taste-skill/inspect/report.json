@@ -1,0 +1,2253 @@
+{
+ "url": "site_hostinger/index.html",
+ "at": "2026-10-31T14:18:21.225Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.21,
+    0.58,
+    0.53,
+    0.78,
+    0.92,
+    0.56,
+    0.59,
+    0.67,
+    0.76,
+    0.88
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8422,
+     "screens": 9.4,
+     "words": 1412,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 59,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "http://127.0.0.1:60057/images/chantier/hero-accueil.webp",
+      "http://127.0.0.1:60057/images/chantier/chantier-construction-brique.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-terrasse-dalles.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-elevation-murs.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-renovation-pierre.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-facade-finitions.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-rehabilitation-maison.avif",
+      "http://127.0.0.1:60057/images/a-propos.webp"
+     ],
+     "emoji": [
+      "📸",
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "chars": 45,
+     "lines": 2,
+     "size": 60,
+     "vw": 4.2,
+     "font": "Playfair Display",
+     "weight": 700,
+     "tracking": -0.025,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.62,
+     "top": 252,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "lines": 2,
+     "size": 60,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "words": 8,
+      "chars": 45,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.62,
+      "top": 252,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Services de Maçonnerie Générale à Marmande & dans le 47",
+      "words": 11,
+      "chars": 59,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 1024,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Chantiers & Réalisations de Maçonnerie en Lot-et-Garonne",
+      "words": 8,
+      "chars": 60,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2135,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "MS Construction : 35 Ans de Savoir-Faire Maçon à Marmande",
+      "words": 10,
+      "chars": 57,
+      "lines": 3,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3033,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avis Clients : Votre Maçon Recommandé à Marmande",
+      "words": 8,
+      "chars": 48,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 4627,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Notre Zone d'Intervention : Marmande & Tout le Lot-et-Garonne (47)",
+      "words": 10,
+      "chars": 66,
+      "lines": 3,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 5316,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions Fréquentes sur vos Travaux de Maçonnerie (FAQ)",
+      "words": 8,
+      "chars": 56,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.58,
+      "top": 5953,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Demandez Votre Devis Maçonnerie Gratuit sous 24h",
+      "words": 7,
+      "chars": 48,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 6679,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 6,
+     "medianWords": 8,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      36,
+      60
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 600,
+      "tracking": 0,
+      "contrast": 1.3
+     },
+     "measureChars": 58,
+     "max": {
+      "size": 60,
+      "vw": 4.2,
+      "font": "Playfair Display",
+      "text": "Artisan Maçon à Marmande | MS Constructi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "Prestations de maçonnerie dans le Lot-et"
+     ],
+     "upperShare": 0.01,
+     "centerShare": 0.2,
+     "smallText": 17
+    },
+    "eyebrows": [
+     {
+      "text": "Artisan Maçon en Lot-et-Garonne (47)",
+      "above": "Artisan Maçon à Marmande | MS Constructi",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 14,
+      "top": 202
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fafafa",
+       "top": 928,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2039,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#2b5c9e",
+       "top": 3968,
+       "hsl": {
+        "h": 214,
+        "s": 0.57,
+        "l": 0.39
+       }
+      },
+      {
+       "color": "#11253f",
+       "top": 7680,
+       "hsl": {
+        "h": 214,
+        "s": 0.58,
+        "l": 0.16
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.32
+      },
+      {
+       "color": "#4b5563",
+       "share": 0.24
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.17
+      },
+      {
+       "color": "#2b5c9e",
+       "share": 0.1
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#e74c3c",
+      "hsl": {
+       "h": 6,
+       "s": 0.78,
+       "l": 0.57
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Aller au contenu",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      },
+      {
+       "text": "Devis Gratuit 24h",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Demander un devis gratuit sous 24h",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 5,
+     "radius": 16,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu",
+      "Devis Gratuit 24h",
+      "Devis gratuit sous 24h",
+      "06 19 52 97 92",
+      "📸 Envoyez vos photos sur WhatsApp pour "
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 44,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "a.bg-construction-red.hover:bg-construction-red-600 → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76",
+      "a.hero-cta.w-full → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.group.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(43, 92,"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bg-gradient-to-br.from-emerald-500 → linear-gradient(to right bottom, rgb(16, 185, 129), rgb(22, 163, 74))"
+     ],
+     "gradientText": 0,
+     "hairlines": 8,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 1440px",
+      "div.mt-10.pt-8 576px",
+      "div.text-center.mt-12 576px",
+      "div.mt-4.pt-4 291px",
+      "div.mt-4.pt-4 291px"
+     ],
+     "outlinedBoxes": 18,
+     "dashed": 0,
+     "blurred": 8,
+     "roundedBoxes": 25,
+     "boxRadius": 20,
+     "squareMedia": 1,
+     "roundedMedia": 7,
+     "mediaRadius": 20,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2297
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 4064
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 4801
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 6904
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.92
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 0,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "playfair display"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8422,
+    "margins": {
+     "left": 176,
+     "right": 224
+    },
+    "sections": [
+     {
+      "sel": "main#main-content.pt-[calc(4.5rem+env(safe-area-inset-top,0p",
+      "tag": "main",
+      "top": 0,
+      "height": 7680,
+      "words": 86,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Artisan Maçon à Marmande | MS Construction 47",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 292,
+      "right": 292,
+      "textLeft": 292,
+      "textRight": 292,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-royal-blue-800.text-white",
+      "tag": "footer",
+      "top": 7680,
+      "height": 742,
+      "words": 101,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 176,
+      "right": 184,
+      "textLeft": 176,
+      "textRight": 184,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 900,
+      "height": 6872
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "size": 60,
+      "top": 252,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.34,
+    0.63,
+    0.61,
+    0.82,
+    0.95,
+    0.92,
+    0.57,
+    0.81,
+    0.72,
+    0.51,
+    0.86
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10822,
+     "screens": 10.6,
+     "words": 1402,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 59,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "http://127.0.0.1:60057/images/chantier/hero-accueil.webp",
+      "http://127.0.0.1:60057/images/chantier/chantier-construction-brique.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-terrasse-dalles.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-elevation-murs.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-renovation-pierre.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-facade-finitions.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-rehabilitation-maison.avif",
+      "http://127.0.0.1:60057/images/a-propos.webp"
+     ],
+     "emoji": [
+      "📸",
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "chars": 45,
+     "lines": 2,
+     "size": 48,
+     "vw": 6.3,
+     "font": "Playfair Display",
+     "weight": 700,
+     "tracking": -0.025,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 321,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "lines": 2,
+     "size": 48,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "words": 8,
+      "chars": 45,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 321,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Services de Maçonnerie Générale à Marmande & dans le 47",
+      "words": 11,
+      "chars": 59,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1138,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Chantiers & Réalisations de Maçonnerie en Lot-et-Garonne",
+      "words": 8,
+      "chars": 60,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2581,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "MS Construction : 35 Ans de Savoir-Faire Maçon à Marmande",
+      "words": 10,
+      "chars": 57,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4395,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avis Clients : Votre Maçon Recommandé à Marmande",
+      "words": 8,
+      "chars": 48,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 5873,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Notre Zone d'Intervention : Marmande & Tout le Lot-et-Garonne (47)",
+      "words": 10,
+      "chars": 66,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 6666,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions Fréquentes sur vos Travaux de Maçonnerie (FAQ)",
+      "words": 8,
+      "chars": 56,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 7614,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Demandez Votre Devis Maçonnerie Gratuit sous 24h",
+      "words": 7,
+      "chars": 48,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 8341,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 6,
+     "medianWords": 8,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      36,
+      48
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 600,
+      "tracking": 0,
+      "contrast": 1.3
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair Display",
+      "text": "Artisan Maçon à Marmande | MS Constructi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "Prestations de maçonnerie dans le Lot-et"
+     ],
+     "upperShare": 0.01,
+     "centerShare": 0.2,
+     "smallText": 17
+    },
+    "eyebrows": [
+     {
+      "text": "Artisan Maçon en Lot-et-Garonne (47)",
+      "above": "Artisan Maçon à Marmande | MS Constructi",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 14,
+      "top": 271
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fafafa",
+       "top": 1042,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2037,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#2b5c9e",
+       "top": 5146,
+       "hsl": {
+        "h": 214,
+        "s": 0.57,
+        "l": 0.39
+       }
+      },
+      {
+       "color": "#e8eff7",
+       "top": 7062,
+       "hsl": {
+        "h": 212,
+        "s": 0.48,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#11253f",
+       "top": 9976,
+       "hsl": {
+        "h": 214,
+        "s": 0.58,
+        "l": 0.16
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.31
+      },
+      {
+       "color": "#4b5563",
+       "share": 0.24
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.17
+      },
+      {
+       "color": "#2b5c9e",
+       "share": 0.1
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#e74c3c",
+      "hsl": {
+       "h": 6,
+       "s": 0.78,
+       "l": 0.57
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Aller au contenu",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "Demander un devis gratuit sous 24h",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 19,
+     "inHero": 8,
+     "radius": 16,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu",
+      "Appeler",
+      "Devis gratuit sous 24h",
+      "06 19 52 97 92",
+      "📸 Envoyez vos photos sur WhatsApp pour "
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 44,
+     "shadowOverlay": 4,
+     "shadowSamples": [
+      "a.flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.hero-cta.w-full → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.group.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(43, 92,"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bg-gradient-to-br.from-emerald-500 → linear-gradient(to right bottom, rgb(16, 185, 129), rgb(22, 163, 74))"
+     ],
+     "gradientText": 0,
+     "hairlines": 6,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 768px",
+      "div.mt-10.pt-8 576px",
+      "div.text-center.mt-12 576px",
+      "aside.fixed.bottom-0 768px",
+      "div.mt-8.pt-8 720px"
+     ],
+     "outlinedBoxes": 18,
+     "dashed": 0,
+     "blurred": 9,
+     "roundedBoxes": 26,
+     "boxRadius": 20,
+     "squareMedia": 1,
+     "roundedMedia": 7,
+     "mediaRadius": 20,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2783
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 5242
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 6088
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.92
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 0,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "playfair display"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10822,
+    "margins": {
+     "left": 24,
+     "right": 30
+    },
+    "sections": [
+     {
+      "sel": "main#main-content.pt-[calc(4.5rem+env(safe-area-inset-top,0p",
+      "tag": "main",
+      "top": 0,
+      "height": 9976,
+      "words": 86,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Artisan Maçon à Marmande | MS Construction 47",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 41,
+      "right": 41,
+      "textLeft": 41,
+      "textRight": 41,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-royal-blue-800.text-white",
+      "tag": "footer",
+      "top": 9976,
+      "height": 846,
+      "words": 101,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 24,
+      "right": 25,
+      "textLeft": 24,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1016,
+      "height": 9056
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "size": 48,
+      "top": 321,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.61,
+    0.7,
+    0.53,
+    0.6,
+    0.75,
+    0.77,
+    0.88,
+    0.92,
+    0.96,
+    0.76,
+    0.61,
+    0.63
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 14770,
+     "screens": 17.5,
+     "words": 1402,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 59,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [
+      "http://127.0.0.1:60057/images/chantier/hero-accueil.webp",
+      "http://127.0.0.1:60057/images/chantier/chantier-construction-brique.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-terrasse-dalles.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-elevation-murs.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-renovation-pierre.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-facade-finitions.avif",
+      "http://127.0.0.1:60057/images/chantier/chantier-rehabilitation-maison.avif",
+      "http://127.0.0.1:60057/images/a-propos.webp"
+     ],
+     "emoji": [
+      "📸",
+      "★"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "chars": 45,
+     "lines": 3,
+     "size": 30,
+     "vw": 7.7,
+     "font": "Playfair Display",
+     "weight": 700,
+     "tracking": -0.025,
+     "leading": 1.2,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 166,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Artisan Maçon à Marmande | MS Construction 47",
+     "words": 8,
+     "lines": 3,
+     "size": 30,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "words": 8,
+      "chars": 45,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 166,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Services de Maçonnerie Générale à Marmande & dans le 47",
+      "words": 11,
+      "chars": 59,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1023,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos prestations et spécialités de maçonnerie",
+      "words": 6,
+      "chars": 44,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2610,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos Chantiers & Réalisations de Maçonnerie en Lot-et-Garonne",
+      "words": 8,
+      "chars": 60,
+      "lines": 4,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3371,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "MS Construction : 35 Ans de Savoir-Faire Maçon à Marmande",
+      "words": 10,
+      "chars": 57,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5777,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avis Clients : Votre Maçon Recommandé à Marmande",
+      "words": 8,
+      "chars": 48,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7719,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Notre Zone d'Intervention : Marmande & Tout le Lot-et-Garonne (47)",
+      "words": 10,
+      "chars": 66,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9043,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions Fréquentes sur vos Travaux de Maçonnerie (FAQ)",
+      "words": 8,
+      "chars": 56,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 10277,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Demandez Votre Devis Maçonnerie Gratuit sous 24h",
+      "words": 7,
+      "chars": 48,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 11106,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pourquoi faire appel à MS Construction",
+      "words": 6,
+      "chars": 38,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair Display",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 11389,
+      "tag": "h3",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 4,
+     "over2Lines": 8,
+     "statements": 0,
+     "centered": 7,
+     "medianWords": 8,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      30
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.7
+     },
+     "measureChars": 40,
+     "max": {
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "text": "Artisan Maçon à Marmande | MS Constructi"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "Prestations de maçonnerie dans le Lot-et"
+     ],
+     "upperShare": 0.01,
+     "centerShare": 0.2,
+     "smallText": 44
+    },
+    "eyebrows": [
+     {
+      "text": "Artisan Maçon en Lot-et-Garonne (47)",
+      "above": "Artisan Maçon à Marmande | MS Constructi",
+      "upper": true,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 12,
+      "top": 120
+     },
+     {
+      "text": "06 19 52 97 92",
+      "above": "Demandez Votre Devis Maçonnerie Gratuit ",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 11024
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fafafa",
+       "top": 959,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1347,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#2b5c9e",
+       "top": 6922,
+       "hsl": {
+        "h": 214,
+        "s": 0.57,
+        "l": 0.39
+       }
+      },
+      {
+       "color": "#e8eff7",
+       "top": 9573,
+       "hsl": {
+        "h": 212,
+        "s": 0.48,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#11253f",
+       "top": 13312,
+       "hsl": {
+        "h": 214,
+        "s": 0.58,
+        "l": 0.16
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.31
+      },
+      {
+       "color": "#4b5563",
+       "share": 0.24
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.17
+      },
+      {
+       "color": "#2b5c9e",
+       "share": 0.1
+      },
+      {
+       "color": "#d1d5db",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#e74c3c",
+      "hsl": {
+       "h": 6,
+       "s": 0.78,
+       "l": 0.57
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Aller au contenu",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 16,
+       "fg": "#ffffff",
+       "bg": "#e74c3c"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "En savoir plus",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#e74c3c",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 19,
+     "inHero": 8,
+     "radius": 16,
+     "height": 36,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu",
+      "Appeler",
+      "Devis gratuit sous 24h",
+      "06 19 52 97 92",
+      "📸 Envoyez vos photos sur WhatsApp pour "
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 44,
+     "shadowOverlay": 4,
+     "shadowSamples": [
+      "a.flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.hero-cta.w-full → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.group.bg-white → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(43, 92,"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bg-gradient-to-br.from-emerald-500 → linear-gradient(to right bottom, rgb(16, 185, 129), rgb(22, 163, 74))"
+     ],
+     "gradientText": 0,
+     "hairlines": 9,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 390px",
+      "div.mt-10.pt-8 358px",
+      "div.text-center.mt-12 358px",
+      "div.mt-4.pt-4 308px",
+      "div.mt-4.pt-4 308px"
+     ],
+     "outlinedBoxes": 23,
+     "dashed": 0,
+     "blurred": 9,
+     "roundedBoxes": 31,
+     "boxRadius": 20,
+     "squareMedia": 1,
+     "roundedMedia": 7,
+     "mediaRadius": 20,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 6986
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.91
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 0,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "inter",
+     "playfair display"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 14770,
+    "margins": {
+     "left": 16,
+     "right": 22
+    },
+    "sections": [
+     {
+      "sel": "main#main-content.pt-[calc(4.5rem+env(safe-area-inset-top,0p",
+      "tag": "main",
+      "top": 0,
+      "height": 13312,
+      "words": 86,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Artisan Maçon à Marmande | MS Construction 47",
+       "size": 30,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-royal-blue-800.text-white",
+      "tag": "footer",
+      "top": 13312,
+      "height": 1458,
+      "words": 101,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 22,
+      "textLeft": 16,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 932,
+      "height": 12440
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Artisan Maçon à Marmande | MS Construction 47",
+      "size": 30,
+      "top": 166,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"MS Construction : 35 Ans de Savoir-Faire Maçon à\" → 3 lines (10 words, 36px); \"Notre Zone d'Intervention : Marmande & Tout le L\" → 3 lines (10 words, 36px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "1 eyebrow/kicker label(s) above headings: \"Artisan Maçon en Lot-et-Garonne (47)\" (pill) above \"Artisan Maçon à Marmande | MS Constructi\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "1 tiny uppercase letter-spaced label(s): \"Prestations de maçonnerie dans le Lot-et\"",
+   "fix": "Prefer sentence case at body size.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: 📸 ★",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "1 gradient fill(s): div.bg-gradient-to-br.from-emerald-500 → linear-gradient(to right bottom, rgb(16, 185, 129), rgb(22, 163, 74))",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "44 box-shadow(s) on elements at rest: a.bg-construction-red.hover:bg-construction-red-600 → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76 | a.hero-cta.w-full → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(231, 76 | a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "8 thin rule(s)/divider line(s): header#header.fixed.top-0 1440px | div.mt-10.pt-8 576px | div.text-center.mt-12 576px | div.mt-4.pt-4 291px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "18 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "8 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "2 row(s) of identical cards each topped with a small icon (4, 4 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "palette-terracotta",
+   "width": 1440,
+   "message": "Terracotta / rust-orange accent (button #e74c3c).",
+   "fix": "Use the accent from the drawn palette.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"Aller au contenu\" 3.8:1 needs 4.5:1; \"Devis Gratuit 24h\" 3.8:1 needs 4.5:1; \"En savoir plus\" 3.8:1 needs 4.5:1; \"En savoir plus\" 3.8:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (1.3:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "17 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "broken-image",
+   "width": 1440,
+   "message": "Broken image(s): http://127.0.0.1:60057/images/chantier/hero-accueil.webp, http://127.0.0.1:60057/images/chantier/chantier-construction-brique.avif, http://127.0.0.1:60057/images/chantier/chantier-terrasse-dalles.avif, http://127.0.0.1:60057/images/chantier/chantier-elevation-murs.avif",
+   "fix": "Fix the URL or replace the asset.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt General Sans and General Sans, but the page renders Inter, Playfair Display.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 176px on the left, 224px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "1 stretch(es) of the page hold nothing at all: 6872px at 900px (the screen is 900px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 5 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "8 headline(s) wrap past two lines at 390px: \"Artisan Maçon à Marmande | MS Construction 47\" → 3 lines (8 words, 30px); \"Nos Services de Maçonnerie Générale à Marmande &\" → 3 lines (11 words, 30px); \"Nos Chantiers & Réalisations de Maçonnerie en Lo\" → 4 lines (8 words, 30px); \"MS Construction : 35 Ans de Savoir-Faire Maçon à\" → 3 lines (10 words, 30px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 390,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 390,
+   "message": "Large text lies under another element at some scroll position: \"MS Construction : 35 Ans de Savoir-Faire Maçon à\" (screen 7, 33% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground."
+  },
+  {
+   "level": "FAIL",
+   "id": "reduced-hidden",
+   "width": 1440,
+   "message": "With reduced motion requested, 4 text block(s) on the first screen stay invisible: \"Ouverture mur porteur & IPN\", \"Terrasse & Dalle béton\", \"Rénovation mur en pierre\", \"Mur de clôture & Parpaing\"",
+   "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/filipe/Desktop/ms2/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/desktop-page-01.jpg",
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/desktop-page-02.jpg",
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/filipe/Desktop/ms2/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/tablet-page-01.jpg",
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/filipe/Desktop/ms2/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/mobile-page-01.jpg",
+    "/Users/filipe/Desktop/ms2/.taste-skill/inspect/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

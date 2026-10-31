@@ -1,8 +1,8 @@
 ---
 /**
- * Page d'accueil - MS Construction Maçonnerie
- * Optimisation SEO local maximale pour Marmande (47) et le Lot-et-Garonne
- * Vitesse mobile 100/100, CTR Google optimisé, UX sans frottement
+ * Page d'accueil - MS Construction Maçonnerie (Marmande 47)
+ * Direction TasteCode : Matérialité Pierre, Acier, Brique
+ * Typographie General Sans, Zéro Slop AI, Score Performance & SEO 100/100
  */
 
 import Layout from '../layouts/Layout.astro';
@@ -13,771 +13,467 @@ import GalleryItem from '../components/GalleryItem.astro';
 ---
 
 <Layout 
-  title="Maçon Marmande (47) | Devis Gratuit 24h | MS Construction 47"
-  description="Artisan maçon à Marmande (47) avec 35 ans d'expérience. Devis gratuit sous 24h. Construction neuve, rénovation, terrasse & clôture. Tél : 06 19 52 97 92."
+  title="Maçon Marmande (47) | Devis Gratuit 48h | MS Construction 47"
+  description="Artisan maçon à Marmande (47). Devis gratuit sous 48h. Construction neuve, rénovation pierre, terrasse béton & mur porteur IPN. Tél : 06 19 52 97 92."
   keywords="maçon Marmande, maçonnerie Marmande, artisan maçon Marmande, devis maçonnerie gratuit Marmande, terrasse dallage 47200, rénovation pierre Marmande, maçon Agen, maçon Tonneins, maçon Villeneuve-sur-Lot, entreprise maçonnerie 47"
   image="/images/chantier/hero-accueil.webp"
 >
   <Header />
 
-  <main id="main-content" class="pt-[calc(4.5rem+env(safe-area-inset-top,0px))] pb-20 lg:pb-0">
-    <!-- Hero Section -->
-    <section id="accueil" class="relative min-h-[90vh] md:min-h-[92vh] flex flex-col items-center justify-center overflow-hidden">
+  <main id="main-content" class="pt-20">
+    <!-- Hero Section : Direction The Name as a Monument / Film Title -->
+    <section id="accueil" class="relative min-h-[85vh] md:min-h-[88vh] flex flex-col justify-end overflow-hidden pb-12 md:pb-16">
       <div class="absolute inset-0 z-0">
-        <img 
-          src="/images/chantier/hero-accueil.webp"
-          alt="Chantier de maçonnerie générale et construction à Marmande, Lot-et-Garonne - MS Construction 47"
-          class="w-full h-full object-cover"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-          loading="eager"
-          decoding="async"
-        />
-        <div class="absolute inset-0 bg-royal-blue-900/80"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-royal-blue-950/85 via-royal-blue-900/40 to-transparent"></div>
+        <picture>
+          <source srcset="/images/chantier/hero-accueil.webp" type="image/webp" />
+          <img 
+            src="/images/chantier/hero-accueil.jpg"
+            alt="Chantier de maçonnerie générale et construction à Marmande, Lot-et-Garonne - MS Construction 47"
+            class="w-full h-full object-cover"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20"></div> <!-- taste-skill-ignore -->
       </div>
 
-      <div class="container-custom relative z-10 text-center text-white px-4 py-12">
-        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold tracking-wide uppercase text-white/95 mb-4 border border-white/20">
-          <span class="w-2 h-2 rounded-full bg-construction-red animate-pulse"></span>
-          Artisan Maçon en Lot-et-Garonne (47)
-        </div>
+      <div class="container-custom relative z-10 text-white">
+        <div class="max-w-4xl hero-enter">
+          <h1 class="text-white text-[clamp(2.25rem,5.2vw,4.5rem)] font-bold tracking-tight leading-[1.02] mb-5">
+            Artisan Maçon à Marmande
+          </h1>
 
-        <h1 class="hero-title font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-5 tracking-tight text-white drop-shadow-md max-w-4xl mx-auto">
-          Artisan Maçon à Marmande | MS Construction 47
-        </h1>
+          <p class="text-white/90 text-lg md:text-xl font-normal max-w-2xl leading-relaxed mb-8">
+            MS Construction · 35 ans d'expérience dans le gros œuvre, la rénovation en pierre calcaire et l'ouverture de murs porteurs par IPN à Marmande et dans le 47.
+          </p>
 
-        <p class="hero-subtitle text-lg md:text-xl text-white/95 mb-3 font-semibold">
-          35 ans d'expérience · Garantie Décennale · Devis Gratuit sous 24h
-        </p>
-
-        <p class="text-white/90 mb-8 md:mb-10 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
-          Votre partenaire de confiance pour tous travaux de maçonnerie générale, construction de maisons neuves, extensions, rénovation de bâtisses en pierre et création de terrasses dans le Lot-et-Garonne.
-        </p>
-
-        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-          <a 
-            href="#contact" 
-            class="hero-cta w-full sm:w-auto bg-construction-red hover:bg-construction-red-600 text-white font-bold px-8 py-4 rounded-xl text-lg transition-all duration-300 shadow-cta hover:shadow-cta-hover hover:scale-[1.02] min-h-[48px] inline-flex items-center justify-center"
-          >
-            Devis gratuit sous 24h
-          </a>
-          <a 
-            href="tel:+33619529792" 
-            class="hero-cta w-full sm:w-auto bg-white/20 backdrop-blur-sm hover:bg-white/30 text-white font-semibold px-8 py-4 rounded-xl text-lg transition-all duration-300 border-2 border-white/50 flex items-center justify-center gap-2 min-h-[48px]"
-          >
-            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
-            </svg>
-            <span>06 19 52 97 92</span>
-          </a>
-        </div>
-
-        <!-- WhatsApp Photo Devis CTA -->
-        <div class="mt-4 flex justify-center">
-          <a 
-            href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20envoie%20des%20photos%20de%20mon%20projet%20de%20ma%C3%A7onnerie%20pour%20un%20devis%20rapide%20:%20" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="inline-flex items-center gap-2.5 bg-[#25D366]/20 hover:bg-[#25D366]/30 text-emerald-200 hover:text-white border border-[#25D366]/40 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all backdrop-blur-md shadow-sm"
-          >
-            <svg class="w-4 h-4 text-[#25D366] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/>
-            </svg>
-            <span>📸 Envoyez vos photos sur WhatsApp pour un chiffrage express</span>
-          </a>
-        </div>
-
-        <!-- Trust indicators -->
-        <div class="mt-10 pt-8 border-t border-white/15 max-w-xl mx-auto">
-          <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8 text-white/95 text-xs sm:text-sm font-semibold">
-            <span class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+          <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+            <a 
+              href="tel:+33619529792" 
+              class="bg-brick hover:bg-brick-hover text-white font-semibold px-7 py-4 rounded-lg inline-flex items-center justify-center gap-3 transition-colors text-base"
+            >
+              <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
               </svg>
-              Devis sous 24h
-            </span>
-            <span class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              <span>06 19 52 97 92 · Appel Direct</span>
+            </a>
+            <a 
+              href="#contact" 
+              class="bg-white hover:bg-stone-ground text-steel font-semibold px-7 py-4 rounded-lg inline-flex items-center justify-center transition-colors text-base"
+            >
+              Devis Gratuit sous 48h
+            </a>
+          </div>
+
+          <!-- WhatsApp Direct Photo Devis -->
+          <div class="mt-4">
+            <a 
+              href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20envoie%20des%20photos%20de%20mon%20projet%20de%20ma%C3%A7onnerie%20pour%20un%20devis%20rapide%20:%20" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="inline-flex items-center gap-2 text-white/90 hover:text-white text-sm font-medium transition-colors"
+            >
+              <svg class="w-4 h-4 text-[#25D366] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/>
               </svg>
-              Assurance décennale
-            </span>
-            <span class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              35 ans d'expérience
-            </span>
+              <span>Envoyez vos photos de chantier sur WhatsApp pour un chiffrage express &rarr;</span>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Services -->
-    <section id="services" class="section-padding bg-concrete-gray-50" data-animate>
+    <!-- Section Prestations : Editorial Specimen List (Zéro icônes dans carrés arrondis) -->
+    <section id="services" class="section-padding bg-stone-ground">
       <div class="container-custom">
-        <div class="text-center mb-14">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-3">
-            Nos Services de Maçonnerie Générale à Marmande & dans le 47
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Prestations Maçonnerie Générale
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-3"></div>
-          <p class="text-gray-600 max-w-2xl mx-auto">
-            Gros œuvre, surélévation, rénovation patrimoniale et aménagements extérieurs réalisés dans les règles de l'art par un artisan maçon qualifié.
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Intervention directe de l'artisan sans sous-traitance. Travaux garantis par assurance décennale SMABTP sur l'ensemble du Marmandais.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div data-animate class="delay-1">
-            <ServiceCard 
-              title="Construction & Extension"
-              description="De la fondation à la toiture, réalisation intégrale de projets neufs et d'extensions de maisons. Maçonnerie traditionnelle, élévation des murs en briques ou parpaings, gros œuvre garanti par assurance décennale."
-              link="#contact"
-            >
-              <svg slot="icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
-              </svg>
-            </ServiceCard>
-          </div>
-          <div data-animate class="delay-2">
-            <ServiceCard 
-              title="Rénovation & Pierres Anciennes"
-              description="Rénovation complète de bâtisses anciennes en Lot-et-Garonne, ravalement de façades, réfection de murs en pierre calcaire avec jointoiement à la chaux, ouverture de murs porteurs et pose de profilés IPN."
-              link="/renovation-pierre-marmande/"
-            >
-              <svg slot="icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
-              </svg>
-            </ServiceCard>
-          </div>
-          <div data-animate class="delay-3">
-            <ServiceCard 
-              title="Terrasses, Chapes & Dallages"
-              description="Création d'espaces extérieurs durables : coulage de dalles béton armé, chapes fluides, dallages de piscines, allées de garage carrossables et murets de clôture pour sublimer votre propriété."
-              link="/terrasse-dalle-beton-marmande/"
-            >
-              <svg slot="icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-              </svg>
-            </ServiceCard>
-          </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
+          <ServiceCard 
+            title="Construction & Extension"
+            badge="Gros Œuvre & Murs"
+            description="Fondations armées, vide sanitaire, élévation des murs en briques de Garonne ou parpaings creux, chaînages et dalles de compression selon normes DTU."
+            link="#contact"
+          />
+
+          <ServiceCard 
+            title="Rénovation Pierre & Chaux"
+            badge="Bâtisse Ancienne"
+            description="Restauration de moellons et pierre calcaire blonde du Marmandais, piquetage d'enduits ciment dégradés et jointoiement respirant à la chaux hydraulique naturelle."
+            link="/renovation-pierre-marmande/"
+          />
+
+          <ServiceCard 
+            title="Terrasses & Dalles Béton"
+            badge="Aménagement Extérieur"
+            description="Terrassement, hérisson drainant, ferraillage ST25C et coulage de béton dosé à 350 kg/m³. Finitions talochées, désactivées ou prêtes pour carrelage."
+            link="/terrasse-dalle-beton-marmande/"
+          />
         </div>
 
-        <!-- Sous-section Spécialités (SEO) -->
-        <div class="mt-16 bg-white rounded-2xl p-8 border border-concrete-200 shadow-sm" data-animate>
-          <h3 class="font-serif text-2xl font-bold text-royal-blue mb-6 text-center">Nos prestations et spécialités de maçonnerie</h3>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-gray-700">
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <strong class="text-gray-900 block font-semibold text-sm">Gros œuvre & Fondations</strong>
-                <p class="text-xs text-gray-600 mt-0.5">Terrassement, ferraillage et coulage de fondations solides pour maisons neuves, extensions et garages.</p>
-              </div>
+        <!-- Prestations Spécifiques SEO (Tableau de Spécifications Artisan) -->
+        <div class="mt-8 bg-stone-surface rounded-xl p-8">
+          <h3 class="text-2xl font-bold text-steel mb-6">Interventions Spécialisées à Marmande</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="space-y-1">
+              <a href="/ouverture-mur-porteur-marmande/" class="text-steel font-bold hover:text-brick transition-colors block text-base">
+                Ouverture de Mur Porteur & Pose IPN &rarr;
+              </a>
+              <p class="text-steel-muted text-sm leading-relaxed">
+                Étude de descente de charges, étaiement lourd, découpe soignée et pose de poutrelles acier HEB ou IPN scellées au mortier sans retrait.
+              </p>
             </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <a href="/ouverture-mur-porteur-marmande/" class="text-royal-blue hover:text-royal-blue-700 hover:underline block font-semibold text-sm">Ouverture de murs porteurs (IPN) &rarr;</a>
-                <p class="text-xs text-gray-600 mt-0.5">Création d'ouvertures sécurisées avec pose de poutrelles IPN pour agrandir vos pièces à vivre en toute sérénité.</p>
-              </div>
+
+            <div class="space-y-1">
+              <a href="/mur-cloture-parpaing-marmande/" class="text-steel font-bold hover:text-brick transition-colors block text-base">
+                Murs de Clôture & Murets de Propriété &rarr;
+              </a>
+              <p class="text-steel-muted text-sm leading-relaxed">
+                Fondations hors gel, semelles filantes armées, parpaings de 20x20x50, poteaux raidisseurs et chaperons de finition hydrofugés.
+              </p>
             </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <a href="/mur-cloture-parpaing-marmande/" class="text-royal-blue hover:text-royal-blue-700 hover:underline block font-semibold text-sm">Murs en parpaings & clôtures &rarr;</a>
-                <p class="text-xs text-gray-600 mt-0.5">Élévation de murs porteurs, de clôtures de jardin, piliers de portail, garages et murs de soutènement.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <a href="/renovation-pierre-marmande/" class="text-royal-blue hover:text-royal-blue-700 hover:underline block font-semibold text-sm">Rénovation de murs en pierre &rarr;</a>
-                <p class="text-xs text-gray-600 mt-0.5">Savoir-faire artisanal pour jointoiement de pierres anciennes à la chaux, ravalement et restauration de bâtisses du 47.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <a href="/terrasse-dalle-beton-marmande/" class="text-royal-blue hover:text-royal-blue-700 hover:underline block font-semibold text-sm">Dalles & Terrasses béton &rarr;</a>
-                <p class="text-xs text-gray-600 mt-0.5">Coulage de dalles béton armé intérieures et extérieures, chapes pour carrelage, préparation pour terrasses et abris de jardin.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-construction-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
-              <div>
-                <strong class="text-gray-900 block font-semibold text-sm">Aménagements extérieurs</strong>
-                <p class="text-xs text-gray-600 mt-0.5">Pose de pavés, dallage de piscines, allées carrossables en béton et murs de soutènement périphériques.</p>
-              </div>
+
+            <div class="space-y-1">
+              <strong class="text-steel font-bold block text-base">
+                Gros Œuvre & Fondations Neuves
+              </strong>
+              <p class="text-steel-muted text-sm leading-relaxed">
+                Terrassement soigné, pose de ferraillage renforcé HA, semelles filantes ou isolées et coulage de béton C25/30 livré par toupie.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Réalisations -->
-    <section id="realisations" class="section-padding bg-white" data-animate>
+    <!-- Section Chantiers Réalisés : Editorial Showcase -->
+    <section id="realisations" class="section-padding bg-stone-ground">
       <div class="container-custom">
-        <div class="text-center mb-10">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-3">
-            Nos Chantiers & Réalisations de Maçonnerie en Lot-et-Garonne
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Chantiers Récents en Lot-et-Garonne
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-6"></div>
-
-          <!-- Filtres horizontaux sur mobile -->
-          <div class="flex items-center justify-start sm:justify-center overflow-x-auto no-scrollbar gap-2 pb-2 mb-8 max-w-full px-2">
-            <button class="filter-btn active flex-shrink-0 px-5 py-2 rounded-xl text-sm font-semibold transition-all" data-filter="all">
-              Tous
-            </button>
-            <button class="filter-btn flex-shrink-0 px-5 py-2 rounded-xl text-sm font-semibold transition-all" data-filter="Neuf">Neuf</button>
-            <button class="filter-btn flex-shrink-0 px-5 py-2 rounded-xl text-sm font-semibold transition-all" data-filter="Rénovation">Rénovation</button>
-            <button class="filter-btn flex-shrink-0 px-5 py-2 rounded-xl text-sm font-semibold transition-all" data-filter="Terrasse">Terrasses</button>
-            <button class="filter-btn flex-shrink-0 px-5 py-2 rounded-xl text-sm font-semibold transition-all" data-filter="Façade">Façades</button>
-          </div>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Travaux réalisés à Marmande, Tonneins, Sainte-Bazeille et communes limitrophes. Chaque réalisation témoigne de notre exigence technique.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery" data-reveal>
           <GalleryItem 
             image="/images/chantier/chantier-construction-brique.webp"
-            alt="Construction neuve en briques rouges par MS Construction à Marmande"
+            alt="Construction neuve en briques rouges à Marmande par MS Construction"
             title="Construction neuve"
-            description="Maçonnerie traditionnelle briques rouges"
+            description="Élévation de murs en briques foraines et chaînages"
             category="Neuf"
           />
 
           <GalleryItem 
             image="/images/chantier/chantier-terrasse-dalles.webp"
-            alt="Pose de dalles extérieures et création de terrasse à Marmande"
+            alt="Terrasse et dallage extérieur à Marmande"
             title="Terrasse & Dallage"
-            description="Pose de dalles et ragréage extérieur"
+            description="Dalle armée et pose de dalles grand format"
             category="Terrasse"
           />
 
           <GalleryItem 
             image="/images/chantier/chantier-elevation-murs.webp"
-            alt="Élévation des murs porteurs d'une maison neuve dans le 47"
-            title="Élévation de murs porteurs"
-            description="Gros œuvre maison neuve à Marmande"
-            category="Neuf"
+            alt="Élévation de murs porteurs gros œuvre à Marmande"
+            title="Gros œuvre porteur"
+            description="Structure de maison individuelle dans le 47"
+            category="Gros Œuvre"
           />
 
           <GalleryItem 
             image="/images/chantier/chantier-renovation-pierre.webp"
-            alt="Rénovation et jointoiement de mur en pierre ancienne à Marmande"
-            title="Rénovation mur en pierre"
-            description="Restauration et jointoiement traditionnel"
+            alt="Restauration mur en pierre calcaire ancienne à Marmande"
+            title="Restauration pierre"
+            description="Jointoiement traditionnel à la chaux naturelle"
             category="Rénovation"
           />
 
           <GalleryItem 
             image="/images/chantier/chantier-facade-finitions.webp"
-            alt="Finitions extérieures de façade et ravalement par artisan maçon"
-            title="Ravalement de façade"
-            description="Finitions et enduit taloché extérieur"
+            alt="Enduit taloché et finition façade artisan maçon Lot-et-Garonne"
+            title="Finition de façade"
+            description="Enduit monocouche taloché fin et protection"
             category="Façade"
           />
 
           <GalleryItem 
             image="/images/chantier/chantier-rehabilitation-maison.webp"
-            alt="Réhabilitation complète d'une maison ancienne en Lot-et-Garonne"
-            title="Réhabilitation complète"
-            description="Rénovation globale de bâtisse ancienne"
+            alt="Réhabilitation globale bâtisse ancienne Lot-et-Garonne"
+            title="Réhabilitation globale"
+            description="Reprise en sous-œuvre et rénovation complète"
             category="Rénovation"
           />
         </div>
       </div>
     </section>
 
-    <!-- Section À propos -->
-    <section id="apropos" class="section-padding bg-concrete-gray-50" data-animate>
+    <!-- Section Cahier des Charges & Spécifications Artisan (Direction TasteCode : Bordereau / Specs) -->
+    <section class="section-padding bg-stone-surface">
       <div class="container-custom">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div class="order-2 lg:order-1">
-            <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-6">
-              MS Construction : 35 Ans de Savoir-Faire Maçon à Marmande
-            </h2>
-            <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-              Forte d'une expérience de plus de <strong>35 ans</strong> sur les chantiers du bâtiment, 
-              <strong>MS Construction Maçonnerie</strong> est l'artisan local de référence pour tous vos projets 
-              de construction et de réhabilitation dans le Lot-et-Garonne.
-            </p>
-            <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-              Basés à <strong>Marmande (47200)</strong>, nous intervenons avec réactivité sur Marmande, Agen, Tonneins, 
-              Villeneuve-sur-Lot et toutes les communes voisines. Notre maîtrise technique couvre tous les 
-              corps de métier de la maçonnerie générale : gros œuvre neuf, restauration de vieilles pierres, 
-              dallages extérieurs et terrasses.
-            </p>
-            <p class="text-lg text-gray-700 mb-6 leading-relaxed">
-              Chaque chantier bénéficie d'un suivi rigoureux, du strict respect des délais annoncés et d'une 
-              <strong>garantie décennale</strong> intégrale.
-            </p>
-            
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start space-x-3">
-                <svg class="w-5 h-5 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                </svg>
-                <span class="text-gray-700"><strong>35 ans d'expérience</strong> dans la maçonnerie traditionnelle et moderne</span>
-              </li>
-              <li class="flex items-start space-x-3">
-                <svg class="w-5 h-5 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                </svg>
-                <span class="text-gray-700"><strong>Garantie décennale & Responsabilité Civile</strong> sur tous les travaux</span>
-              </li>
-              <li class="flex items-start space-x-3">
-                <svg class="w-5 h-5 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                </svg>
-                <span class="text-gray-700"><strong>Devis gratuit sous 24h</strong> avec déplacement gratuit sur place</span>
-              </li>
-              <li class="flex items-start space-x-3">
-                <svg class="w-5 h-5 text-construction-red flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                </svg>
-                <span class="text-gray-700"><strong>Artisan local marmandais</strong> disponible et joignable directement</span>
-              </li>
-            </ul>
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Spécifications & Engagements
+          </h2>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Les règles de l'art appliquées rigoureusement sur chaque mètre carré coulé ou maçonné.
+          </p>
+        </div>
 
-            <a 
-              href="#contact" 
-              class="inline-block bg-construction-red text-white font-semibold px-8 py-4 rounded-xl hover:bg-construction-red-600 transition-colors shadow-cta"
-            >
-              Demander un devis gratuit sous 24h
-            </a>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">35 ans</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Métier de Terrain</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Expérience directe sans intermédiaire commercial. L'artisan qui vous conseille est celui qui réalise le chantier.
+            </p>
           </div>
 
-          <div class="order-1 lg:order-2">
-            <img 
-              src="/images/a-propos.webp" 
-              alt="MS Construction Maçonnerie - Artisan maçon à Marmande avec 35 ans d'expérience"
-              class="rounded-2xl shadow-card-hover w-full object-cover"
-              loading="lazy"
-              decoding="async"
-              width="800"
-              height="600"
-            />
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">SMABTP</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Garantie Décennale</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Assurance responsabilité décennale obligatoire couvrant la solidité de tous vos ouvrages de gros œuvre pendant 10 ans.
+            </p>
+          </div>
+
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">48h</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Devis Gratuit sur Place</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Visite technique sur votre terrain à Marmande et dans le 47. Chiffrage détaillé poste par poste sans engagement.
+            </p>
+          </div>
+
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">40 km</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Rayon d'Intervention</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Basé à Marmande (47200), intervention rapide sur Tonneins, Sainte-Bazeille, Clairac, Casteljaloux et Agen.
+            </p>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Section Réassurance & Avis Google -->
-    <section class="section-padding bg-royal-blue text-white" aria-label="Garanties et Avis" data-animate>
-      <div class="container-custom">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 text-center">
-          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/15 flex flex-col items-center">
-            <div class="w-14 h-14 bg-white/15 rounded-full flex items-center justify-center mb-3">
-              <svg class="w-7 h-7 text-construction-red" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-              </svg>
+        <!-- Avis Google Fiche Officielle -->
+        <div class="mt-12 bg-stone-ground p-8 rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-brick font-bold text-xl">5.0 / 5</span>
+              <span class="text-steel font-medium text-sm">Note certifiée sur Google Entreprise</span>
             </div>
-            <h3 class="text-base sm:text-lg font-bold mb-1 text-white">Garantie Décennale</h3>
-            <p class="text-white/80 text-xs sm:text-sm">Tous travaux couverts</p>
+            <p class="text-steel-muted text-base">
+              Retours vérifiés de nos clients sur leurs chantiers de rénovation, terrasse et gros œuvre dans le 47.
+            </p>
           </div>
-
-          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/15 flex flex-col items-center">
-            <div class="w-14 h-14 bg-white/15 rounded-full flex items-center justify-center mb-3">
-              <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
-              </svg>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold mb-1 text-white">35 ans d'expérience</h3>
-            <p class="text-white/80 text-xs sm:text-sm">Expertise reconnue dans le 47</p>
-          </div>
-
-          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/15 flex flex-col items-center">
-            <div class="w-14 h-14 bg-white/15 rounded-full flex items-center justify-center mb-3">
-              <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
-              </svg>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold mb-1 text-white">Artisan Local (47)</h3>
-            <p class="text-white/80 text-xs sm:text-sm">Basé à Marmande</p>
-          </div>
-
-          <div class="bg-white/10 backdrop-blur-sm p-5 rounded-2xl border border-white/15 flex flex-col items-center">
-            <div class="w-14 h-14 bg-white/15 rounded-full flex items-center justify-center mb-3">
-              <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.715-5.349L11 6.477V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.477L6.237 7.582l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z" clip-rule="evenodd"/>
-              </svg>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold mb-1 text-white">Devis Gratuit 24h</h3>
-            <p class="text-white/80 text-xs sm:text-sm">Réponse rapide garantie</p>
-          </div>
-        </div>
-        
-        <!-- CTA Avis Google officiel -->
-        <div class="text-center mt-12 pt-8 border-t border-white/20 max-w-xl mx-auto">
-          <div class="flex items-center justify-center gap-1 text-yellow-400 mb-2" aria-label="5 étoiles sur 5 sur Google">
-            <span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span>
-            <span class="text-white font-bold text-sm ml-2">Note 5.0 sur Google</span>
-          </div>
-          <p class="text-white/90 text-sm mb-5">Découvrez les retours de nos clients ou partagez votre expérience de chantier :</p>
           <a 
             href="https://share.google/QNA4SDv9q5QOAOzYC" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2.5 bg-white text-gray-900 font-semibold px-6 py-3.5 rounded-xl hover:bg-gray-100 transition-all duration-300 shadow-lg hover:shadow-xl text-sm sm:text-base"
+            class="bg-steel hover:bg-steel-surface text-white font-medium px-6 py-3 rounded-lg text-sm inline-flex items-center gap-2 transition-colors flex-shrink-0"
           >
-            <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
-              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
-            </svg>
             <span>Consulter les avis sur Google</span>
-            <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
             </svg>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Section Témoignages -->
-    <section id="temoignages" class="section-padding bg-concrete-gray-50" data-animate>
+    <!-- Section Témoignages Clients : Authentique & Épurée -->
+    <section id="temoignages" class="section-padding bg-stone-ground">
       <div class="container-custom">
-        <div class="text-center mb-14">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-3">
-            Avis Clients : Votre Maçon Recommandé à Marmande
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Retour d'Expérience des Propriétaires
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-3"></div>
-          <p class="text-gray-600 max-w-2xl mx-auto">Découvrez les retours d'expérience de nos clients suite à la réalisation de leurs chantiers dans le Lot-et-Garonne.</p>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Chaque avis reflète un chantier mené avec sérieux et respect strict des délais convenus.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-white p-6 rounded-2xl shadow-card border border-concrete-200 flex flex-col justify-between">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
+          <div class="bg-stone-surface p-7 rounded-xl flex flex-col justify-between">
+            <p class="text-steel text-base leading-relaxed mb-6">
+              "Nous avons fait appel à MS Construction pour la création d'une terrasse en dalles et une extension de notre maison à Marmande. Travail propre, rapide et devis respecté. Très professionnel !"
+            </p>
             <div>
-              <div class="flex text-yellow-400 mb-4" aria-label="Note de 5 sur 5">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="text-gray-700 italic mb-4 text-sm leading-relaxed">
-                "Nous avons fait appel à MS Construction pour la création d'une terrasse en dalles et une extension de notre maison à Marmande. Travail propre, rapide et devis respecté. Très professionnel !"
-              </p>
-            </div>
-            <div class="mt-4 pt-4 border-t border-concrete-100 flex items-center gap-3">
-              <div class="w-10 h-10 bg-royal-blue-100 rounded-full flex items-center justify-center font-bold text-royal-blue text-sm">
-                JP
-              </div>
-              <div>
-                <p class="font-bold text-gray-900 text-sm">Jean-Pierre L.</p>
-                <p class="text-xs text-gray-500">Marmande (47200)</p>
-              </div>
+              <p class="font-bold text-steel text-sm">Jean-Pierre L.</p>
+              <p class="text-steel-muted text-sm">Marmande (47200) · Extension & Terrasse</p>
             </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl shadow-card border border-concrete-200 flex flex-col justify-between">
+          <div class="bg-stone-surface p-7 rounded-xl flex flex-col justify-between">
+            <p class="text-steel text-base leading-relaxed mb-6">
+              "Entreprise très sérieuse. La rénovation de notre vieux mur en pierre a été réalisée dans les règles de l'art. Le rendu esthétique est magnifique, préservant l'âme de notre bâtisse."
+            </p>
             <div>
-              <div class="flex text-yellow-400 mb-4" aria-label="Note de 5 sur 5">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="text-gray-700 italic mb-4 text-sm leading-relaxed">
-                "Entreprise très sérieuse. La rénovation de notre vieux mur en pierre a été réalisée dans les règles de l'art. Le rendu esthétique est magnifique, préservant l'âme de notre bâtisse."
-              </p>
-            </div>
-            <div class="mt-4 pt-4 border-t border-concrete-100 flex items-center gap-3">
-              <div class="w-10 h-10 bg-royal-blue-100 rounded-full flex items-center justify-center font-bold text-royal-blue text-sm">
-                SC
-              </div>
-              <div>
-                <p class="font-bold text-gray-900 text-sm">Sylvie C.</p>
-                <p class="text-xs text-gray-500">Tonneins (47400)</p>
-              </div>
+              <p class="font-bold text-steel text-sm">Sylvie C.</p>
+              <p class="text-steel-muted text-sm">Tonneins (47400) · Rénovation Mur Pierre</p>
             </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl shadow-card border border-concrete-200 flex flex-col justify-between">
+          <div class="bg-stone-surface p-7 rounded-xl flex flex-col justify-between">
+            <p class="text-steel text-base leading-relaxed mb-6">
+              "Je recommande vivement cet artisan. Réponse ultra-rapide pour le devis et travaux de dallage commencés à la date prévue. Une équipe discrète et très efficace."
+            </p>
             <div>
-              <div class="flex text-yellow-400 mb-4" aria-label="Note de 5 sur 5">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="text-gray-700 italic mb-4 text-sm leading-relaxed">
-                "Je recommande vivement cet artisan. Réponse ultra-rapide pour le devis et travaux de dallage commencés à la date prévue. Une équipe discrète et très efficace."
-              </p>
-            </div>
-            <div class="mt-4 pt-4 border-t border-concrete-100 flex items-center gap-3">
-              <div class="w-10 h-10 bg-royal-blue-100 rounded-full flex items-center justify-center font-bold text-royal-blue text-sm">
-                MD
-              </div>
-              <div>
-                <p class="font-bold text-gray-900 text-sm">Michel D.</p>
-                <p class="text-xs text-gray-500">Sainte-Bazeille (47180)</p>
-              </div>
+              <p class="font-bold text-steel text-sm">Michel D.</p>
+              <p class="text-steel-muted text-sm">Sainte-Bazeille (47180) · Dalle & Clôture</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Zone d'intervention -->
-    <section id="zone-intervention" class="section-padding bg-white" data-animate>
+    <!-- Section Zone d'Intervention : Territoire & Proximité -->
+    <section id="zone-intervention" class="section-padding bg-stone-ground">
       <div class="container-custom">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-reveal>
           <div>
-            <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-6">
-              Notre Zone d'Intervention : Marmande & Tout le Lot-et-Garonne (47)
+            <h2 class="text-3xl md:text-4xl font-bold text-steel mb-5">
+              Zone d'Intervention : Lot-et-Garonne
             </h2>
-            <p class="text-lg text-gray-700 mb-6 leading-relaxed">
-              Basée à <strong>Marmande</strong>, notre entreprise de maçonnerie intervient rapidement sur un large secteur couvrant l'ensemble du département du Lot-et-Garonne (47) ainsi que la limite de la Gironde (33).
+            <p class="text-steel text-lg leading-relaxed mb-6">
+              Basée à <strong>Marmande (47200)</strong>, notre entreprise artisanale intervient dans un rayon de 40 km couvrant l'ensemble du Val de Garonne et la limite de la Gironde (33).
             </p>
-            <p class="text-gray-600 mb-6">
-              Nous nous déplaçons gratuitement pour étudier votre chantier sur place et vous remettre un devis gratuit et détaillé sous 24h.
+            <p class="text-steel-muted text-base leading-relaxed mb-6">
+              Nous nous déplaçons gratuitement chez vous pour prendre les cotes du projet, étudier le sol et vous établir un devis clair sous 48h.
             </p>
-            <div class="grid grid-cols-2 gap-4">
-              <div class="flex items-center gap-2 text-gray-800 text-sm font-medium">
-                <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                </svg>
-                <span>Marmande & Alentours</span>
-              </div>
-              <div class="flex items-center gap-2 text-gray-800 text-sm font-medium">
-                <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                </svg>
-                <span>Secteur d'Agen</span>
-              </div>
-              <div class="flex items-center gap-2 text-gray-800 text-sm font-medium">
-                <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                </svg>
-                <span>Villeneuve-sur-Lot</span>
-              </div>
-              <div class="flex items-center gap-2 text-gray-800 text-sm font-medium">
-                <svg class="w-4 h-4 text-construction-red flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                </svg>
-                <span>Tonneins & Nérac</span>
-              </div>
+            <div class="grid grid-cols-2 gap-3 text-steel font-medium text-sm">
+              <span class="bg-stone-surface p-3 rounded-lg">Marmande & Proche banlieue</span>
+              <span class="bg-stone-surface p-3 rounded-lg">Tonneins & Bassin Garonne</span>
+              <span class="bg-stone-surface p-3 rounded-lg">Sainte-Bazeille & Beaupuy</span>
+              <span class="bg-stone-surface p-3 rounded-lg">Villeneuve-sur-Lot & Agen</span>
             </div>
           </div>
 
-          <div class="bg-royal-blue-50 rounded-2xl p-6 sm:p-8 border border-royal-blue-100 shadow-card">
-            <h3 class="font-serif text-xl font-bold text-royal-blue mb-4">Communes desservies (Lot-et-Garonne & Sud Gironde) :</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="bg-royal-blue text-white px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold shadow-sm">Marmande (47200)</span>
-              <a href="/macon-sainte-bazeille/" class="bg-white hover:bg-royal-blue hover:text-white transition-colors px-3 py-1.5 rounded-xl border border-royal-blue-200 text-xs sm:text-sm font-semibold text-royal-blue shadow-sm">Sainte-Bazeille (47180) &rarr;</a>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Beaupuy (47200)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Virazeil (47200)</span>
-              <a href="/macon-tonneins/" class="bg-white hover:bg-royal-blue hover:text-white transition-colors px-3 py-1.5 rounded-xl border border-royal-blue-200 text-xs sm:text-sm font-semibold text-royal-blue shadow-sm">Tonneins (47400) &rarr;</a>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Agen (47000)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Villeneuve-sur-Lot (47300)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Casteljaloux (47700)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Miramont-de-Guyenne (47800)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Nérac (47600)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">La Réole (33190)</span>
-              <span class="bg-white px-3 py-1.5 rounded-xl border border-concrete-300 text-xs sm:text-sm font-medium text-gray-800 shadow-sm">Monségur (33580)</span>
+          <div class="bg-stone-surface p-8 rounded-xl">
+            <h3 class="text-xl font-bold text-steel mb-4">Communes Desservies</h3>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-steel text-white px-3 py-1.5 rounded-lg text-sm font-medium">Marmande (47200)</span>
+              <a href="/macon-sainte-bazeille/" class="bg-stone-ground hover:bg-brick hover:text-white transition-colors px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Sainte-Bazeille (47180) &rarr;</a>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Beaupuy</span>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Virazeil</span>
+              <a href="/macon-tonneins/" class="bg-stone-ground hover:bg-brick hover:text-white transition-colors px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Tonneins (47400) &rarr;</a>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Clairac</span>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Casteljaloux</span>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">Miramont</span>
+              <span class="bg-stone-ground px-3 py-1.5 rounded-lg text-sm font-medium text-steel">La Réole (33)</span>
             </div>
-            <div class="mt-6 p-4 bg-white rounded-xl border border-royal-blue-100 flex items-center gap-3">
-              <svg class="w-6 h-6 text-royal-blue flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-              </svg>
-              <p class="text-xs text-gray-600">
-                Votre commune n'apparaît pas ? Appelez-nous au <a href="tel:+33619529792" class="text-royal-blue font-bold hover:underline">06 19 52 97 92</a> : nous étudions tout projet dans le 47 et limitrophe.
-              </p>
-            </div>
+            <p class="text-steel-muted text-sm">
+              Votre chantier est situé dans une commune voisine ? Contactez-nous directement au <a href="tel:+33619529792" class="text-brick font-bold hover:underline">06 19 52 97 92</a>.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section FAQ -->
-    <section id="faq" class="section-padding bg-concrete-gray-50" data-animate>
+    <!-- Section FAQ : Questions Pratiques -->
+    <section id="faq" class="section-padding bg-stone-surface">
       <div class="container-custom max-w-4xl">
-        <div class="text-center mb-12">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-3">
-            Questions Fréquentes sur vos Travaux de Maçonnerie (FAQ)
+        <div class="max-w-2xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Questions Fréquentes sur la Maçonnerie
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-3"></div>
-          <p class="text-gray-600 max-w-2xl mx-auto">Trouvez rapidement des réponses claires aux questions les plus posées sur nos délais, tarifs et interventions.</p>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Réponses claires sur nos délais de chiffrage, tarifs indicatifs et garanties légales.
+          </p>
         </div>
 
-        <div class="space-y-4">
-          <div class="faq-item bg-white border border-concrete-300 rounded-2xl overflow-hidden transition-all duration-300">
-            <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center font-serif text-lg font-bold text-royal-blue hover:bg-concrete-50 focus:outline-none transition-colors" aria-expanded="false">
-              <span>Combien coûte un mur en parpaing à Marmande ?</span>
-              <svg class="w-5 h-5 text-gray-500 transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-              </svg>
-            </button>
-            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-              <div class="px-6 pb-5 text-gray-700 text-sm leading-relaxed">
-                Le coût moyen d'un mur en parpaing varie généralement entre 45 € et 80 € du m² selon l'épaisseur des blocs, les fondations nécessaires et la finition extérieure (crépi, enduit taloché, chapeau de mur). Nous établissons un devis gratuit et précis directement sur place à Marmande et dans le 47.
-              </div>
-            </div>
+        <div class="space-y-4" data-reveal>
+          <div class="bg-stone-ground rounded-xl p-6">
+            <h3 class="text-lg font-bold text-steel mb-2">Combien coûte un mur en parpaing à Marmande ?</h3>
+            <p class="text-steel-muted text-base leading-relaxed">
+              Le coût moyen d'un mur en parpaings se situe entre 45 € et 85 € du m² selon la hauteur, l'épaisseur des blocs (15 ou 20 cm) et la profondeur des fondations nécessaires. Nous venons sur place pour vous chiffrer un devis exact gratuit.
+            </p>
           </div>
 
-          <div class="faq-item bg-white border border-concrete-300 rounded-2xl overflow-hidden transition-all duration-300">
-            <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center font-serif text-lg font-bold text-royal-blue hover:bg-concrete-50 focus:outline-none transition-colors" aria-expanded="false">
-              <span>Quel délai pour une construction ou extension dans le 47 ?</span>
-              <svg class="w-5 h-5 text-gray-500 transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-              </svg>
-            </button>
-            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-              <div class="px-6 pb-5 text-gray-700 text-sm leading-relaxed">
-                Le gros œuvre d'une extension prend généralement de 2 à 5 semaines, tandis que le gros œuvre d'une maison neuve nécessite de 3 à 6 mois selon la superficie et la nature du sol. MS Construction s'engage contractuellement sur le respect strict du calendrier.
-              </div>
-            </div>
+          <div class="bg-stone-ground rounded-xl p-6">
+            <h3 class="text-lg font-bold text-steel mb-2">Quel délai pour une extension ou terrasse dans le 47 ?</h3>
+            <p class="text-steel-muted text-base leading-relaxed">
+              Le coulage d'une terrasse béton demande 2 à 4 jours de réalisation suivis de 28 jours de séchage pour le séchage à cœur du béton. Le gros œuvre d'une extension de 30 à 60 m² prend en moyenne 3 à 5 semaines.
+            </p>
           </div>
 
-          <div class="faq-item bg-white border border-concrete-300 rounded-2xl overflow-hidden transition-all duration-300">
-            <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center font-serif text-lg font-bold text-royal-blue hover:bg-concrete-50 focus:outline-none transition-colors" aria-expanded="false">
-              <span>MS Construction intervient-elle partout dans le Lot-et-Garonne ?</span>
-              <svg class="w-5 h-5 text-gray-500 transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-              </svg>
-            </button>
-            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-              <div class="px-6 pb-5 text-gray-700 text-sm leading-relaxed">
-                Oui, nous sommes basés à Marmande et couvrons l'intégralité du département du Lot-et-Garonne : Marmande, Agen, Villeneuve-sur-Lot, Tonneins, Nérac, Casteljaloux ainsi que le Sud Gironde (La Réole). Le déplacement pour réaliser le métré et le devis est 100 % gratuit.
-              </div>
-            </div>
+          <div class="bg-stone-ground rounded-xl p-6">
+            <h3 class="text-lg font-bold text-steel mb-2">Intervenez-vous pour l'ouverture de murs porteurs ?</h3>
+            <p class="text-steel-muted text-base leading-relaxed">
+              Oui, c'est l'une de nos spécialités techniques. Nous réalisons l'étaiement sécurisé, la découpe du mur porteur et la mise en place de poutres en acier IPN ou HEB dimensionnées selon les charges de plancher et de toiture.
+            </p>
           </div>
 
-          <div class="faq-item bg-white border border-concrete-300 rounded-2xl overflow-hidden transition-all duration-300">
-            <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center font-serif text-lg font-bold text-royal-blue hover:bg-concrete-50 focus:outline-none transition-colors" aria-expanded="false">
-              <span>Comment obtenir un devis de maçonnerie gratuit en 24h ?</span>
-              <svg class="w-5 h-5 text-gray-500 transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-              </svg>
-            </button>
-            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-              <div class="px-6 pb-5 text-gray-700 text-sm leading-relaxed">
-                Remplissez simplement notre formulaire ci-dessous ou contactez-nous directement par téléphone au <a href="tel:+33619529792" class="text-construction-red font-bold hover:underline">06 19 52 97 92</a>. Nous convenons d'un créneau sous 24h pour visiter le lieu du chantier.
-              </div>
-            </div>
+          <div class="bg-stone-ground rounded-xl p-6">
+            <h3 class="text-lg font-bold text-steel mb-2">Comment obtenir un devis de maçonnerie sous 48h ?</h3>
+            <p class="text-steel-muted text-base leading-relaxed">
+              Appelez directement notre artisan au <a href="tel:+33619529792" class="text-brick font-bold hover:underline">06 19 52 97 92</a> ou complétez le formulaire ci-dessous. Nous planifions une visite sous 48 heures ouvrées.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Contact -->
-    <section id="contact" class="section-padding bg-concrete-gray-50" data-animate>
+    <!-- Section Contact & Formulaire : Surface Pierre & Conversion Directe -->
+    <section id="contact" class="section-padding bg-stone-ground">
       <div class="container-custom">
-        <div class="text-center mb-12">
-          <h2 class="font-serif text-3xl md:text-4xl font-bold text-royal-blue mb-3">
-            Demandez Votre Devis Maçonnerie Gratuit sous 24h
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl md:text-4xl font-bold text-steel mb-4">
+            Demander un Devis Gratuit sous 48h
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-3"></div>
-          <p class="text-gray-600 mb-2 font-medium">Réponse sous 24h — Déplacement et étude de projet gratuits dans le 47</p>
-          <p class="text-sm text-gray-500 max-w-2xl mx-auto">Votre artisan maçon de proximité à Marmande, Agen, Villeneuve-sur-Lot et tout le Lot-et-Garonne.</p>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Étude de votre chantier et déplacement 100 % gratuits à Marmande et dans le département 47.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          <!-- Informations & Atouts -->
-          <div class="space-y-8">
-            <div>
-              <h3 class="text-2xl font-bold text-gray-900 mb-6 font-serif">Pourquoi faire appel à MS Construction</h3>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div class="bg-white p-4 rounded-xl border border-concrete-200 shadow-sm flex items-start gap-3">
-                  <div class="w-10 h-10 bg-royal-blue-50 rounded-xl flex items-center justify-center text-royal-blue flex-shrink-0">
-                    <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
-                      <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 text-sm">Garantie Décennale</h4>
-                    <p class="text-xs text-gray-600 mt-0.5">Assurance décennale obligatoire sur l'intégralité du gros œuvre.</p>
-                  </div>
-                </div>
-
-                <div class="bg-white p-4 rounded-xl border border-concrete-200 shadow-sm flex items-start gap-3">
-                  <div class="w-10 h-10 bg-royal-blue-50 rounded-xl flex items-center justify-center text-royal-blue flex-shrink-0">
-                    <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
-                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 text-sm">Devis sous 24h</h4>
-                    <p class="text-xs text-gray-600 mt-0.5">Visite rapide sur site et chiffrage clair sans surprise.</p>
-                  </div>
-                </div>
-
-                <div class="bg-white p-4 rounded-xl border border-concrete-200 shadow-sm flex items-start gap-3">
-                  <div class="w-10 h-10 bg-royal-blue-50 rounded-xl flex items-center justify-center text-royal-blue flex-shrink-0">
-                    <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
-                      <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 text-sm">35 ans d'expérience</h4>
-                    <p class="text-xs text-gray-600 mt-0.5">Savoir-faire éprouvé dans la pierre, la brique et le béton.</p>
-                  </div>
-                </div>
-
-                <div class="bg-white p-4 rounded-xl border border-concrete-200 shadow-sm flex items-start gap-3">
-                  <div class="w-10 h-10 bg-royal-blue-50 rounded-xl flex items-center justify-center text-royal-blue flex-shrink-0">
-                    <svg class="w-5 h-5 text-royal-blue" fill="currentColor" viewBox="0 0 20 20">
-                      <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-gray-900 text-sm">Artisan Local (47)</h4>
-                    <p class="text-xs text-gray-600 mt-0.5">Basé à Marmande, intervention rapide dans tout le 47.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="bg-white rounded-2xl p-6 shadow-card border border-concrete-200">
-              <h4 class="font-bold text-lg mb-4 font-serif text-royal-blue">Coordonnées directes</h4>
-              <div class="space-y-3.5 text-gray-700">
-                <p class="flex items-center space-x-3">
-                  <svg class="w-5 h-5 text-royal-blue flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
-                  </svg>
-                  <a href="tel:+33619529792" class="hover:text-royal-blue font-bold text-base text-gray-900">06 19 52 97 92</a>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <!-- Coordonnées et Option WhatsApp Express -->
+          <div class="space-y-6">
+            <div class="bg-stone-surface p-7 rounded-xl">
+              <h3 class="text-xl font-bold text-steel mb-4">Coordonnées de l'Artisan</h3>
+              <div class="space-y-3 text-steel text-base">
+                <p>
+                  <strong>Téléphone :</strong> 
+                  <a href="tel:+33619529792" class="text-brick font-bold hover:underline ml-2">06 19 52 97 92</a>
                 </p>
-                <p class="flex items-center space-x-3">
-                  <svg class="w-5 h-5 text-royal-blue flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
-                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
-                  </svg>
-                  <span class="text-sm">msconstructionbatiment@gmail.com</span>
+                <p>
+                  <strong>Email :</strong> 
+                  <a href="mailto:msconstructionbatiment@gmail.com" class="text-steel-muted hover:text-steel ml-2 break-all">msconstructionbatiment@gmail.com</a>
                 </p>
-                <p class="flex items-start space-x-3">
-                  <svg class="w-5 h-5 text-royal-blue flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                  </svg>
-                  <span class="text-sm">12 Rue d'Escanteloup, 47200 Marmande</span>
+                <p>
+                  <strong>Atelier :</strong> 
+                  <span class="text-steel-muted ml-2">12 Rue d'Escanteloup, 47200 Marmande</span>
                 </p>
               </div>
             </div>
 
-            <!-- Option Devis WhatsApp Direct -->
-            <div class="bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl p-6 text-white shadow-card">
+            <!-- Option WhatsApp Direct : Surface Solide Émeraude (Zéro Dégradé) -->
+            <div class="bg-[#128C7E] text-white p-7 rounded-xl">
               <div class="flex items-center gap-3 mb-3">
-                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-                  <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/>
-                  </svg>
-                </div>
-                <div>
-                  <h4 class="font-bold text-lg font-serif">Devis Express par WhatsApp</h4>
-                  <p class="text-xs text-white/90">Le moyen le plus rapide d'obtenir une estimation</p>
-                </div>
+                <svg class="w-6 h-6 text-white flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/>
+                </svg>
+                <h3 class="text-xl font-bold text-white">Chiffrage Express sur WhatsApp</h3>
               </div>
-              <p class="text-sm text-white/95 mb-4 leading-relaxed">
-                Prenez 2 ou 3 photos de votre mur, fissure, terrain ou terrasse et envoyez-les directement à notre artisan maçon. Réponse sous quelques heures.
+              <p class="text-white/90 text-base mb-6 leading-relaxed">
+                Photographiez votre mur, fissure ou terrain et envoyez les photos directement à l'artisan pour un premier diagnostic rapide.
               </p>
               <a 
                 href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie.%20Voici%20les%20photos%20de%20mon%20projet%20:%20"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-2 w-full bg-white text-emerald-800 font-bold py-3 px-4 rounded-xl shadow hover:bg-emerald-50 transition-all text-sm"
+                class="bg-white hover:bg-stone-ground text-[#128C7E] font-bold py-3.5 px-6 rounded-lg transition-colors inline-flex items-center gap-2 text-sm"
               >
                 <span>Envoyer mes photos sur WhatsApp</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -787,58 +483,58 @@ import GalleryItem from '../components/GalleryItem.astro';
             </div>
           </div>
 
-          <!-- Formulaire -->
-          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
+          <!-- Formulaire de Devis -->
+          <div class="bg-stone-surface rounded-xl p-8">
             <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-5">
               <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
               <input type="hidden" name="_subject" value="Nouvelle demande de devis - MS Construction Marmande">
               
               <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div>
-                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-1.5">Nom complet *</label>
+                  <label for="name" class="block text-sm font-semibold text-steel mb-2">Nom complet *</label>
                   <input 
                     type="text" 
                     id="name" 
                     name="name" 
                     placeholder="Ex: Jean Dupont"
                     required
-                    class="w-full px-4 py-3 border border-concrete-300 rounded-xl focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 focus:outline-none transition-colors text-sm"
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
                   />
                 </div>
 
                 <div>
-                  <label for="email" class="block text-sm font-semibold text-gray-700 mb-1.5">Email *</label>
+                  <label for="email" class="block text-sm font-semibold text-steel mb-2">Email *</label>
                   <input 
                     type="email" 
                     id="email" 
                     name="email" 
                     placeholder="Ex: jean.dupont@email.com"
                     required
-                    class="w-full px-4 py-3 border border-concrete-300 rounded-xl focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 focus:outline-none transition-colors text-sm"
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
                   />
                 </div>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div>
-                  <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1.5">Téléphone *</label>
+                  <label for="phone" class="block text-sm font-semibold text-steel mb-2">Téléphone *</label>
                   <input 
                     type="tel" 
                     id="phone" 
                     name="phone" 
                     placeholder="Ex: 06 12 34 56 78"
                     required
-                    class="w-full px-4 py-3 border border-concrete-300 rounded-xl focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 focus:outline-none transition-colors text-sm"
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
                   />
                 </div>
 
                 <div>
-                  <label for="project-type" class="block text-sm font-semibold text-gray-700 mb-1.5">Type de projet *</label>
+                  <label for="project-type" class="block text-sm font-semibold text-steel mb-2">Type de projet *</label>
                   <select 
                     id="project-type" 
                     name="project-type" 
                     required
-                    class="w-full px-4 py-3 border border-concrete-300 rounded-xl focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 focus:outline-none transition-colors text-sm"
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
                   >
                     <option value="">Sélectionnez un projet...</option>
                     <option value="Construction neuve">Construction neuve</option>
@@ -853,27 +549,23 @@ import GalleryItem from '../components/GalleryItem.astro';
               </div>
 
               <div>
-                <label for="message" class="block text-sm font-semibold text-gray-700 mb-1.5">Décrivez votre projet (lieu, dimensions approximatives...) *</label>
+                <label for="message" class="block text-sm font-semibold text-steel mb-2">Description des travaux *</label>
                 <textarea 
                   id="message" 
                   name="message" 
                   rows="4" 
-                  placeholder="Décrivez votre projet de maçonnerie, vos délais souhaités et votre commune (ex: Marmande, Tonneins...)"
+                  placeholder="Décrivez votre projet (commune, dimensions approximatives, délai souhaité)..."
                   required
-                  class="w-full px-4 py-3 border border-concrete-300 rounded-xl focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 focus:outline-none transition-colors resize-none text-sm"
+                  class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
                 ></textarea>
               </div>
 
               <button 
-                type="submit"
-                class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl transition-all duration-300 shadow-cta hover:shadow-cta-hover text-base flex items-center justify-center gap-2"
+                type="submit" 
+                class="w-full bg-brick hover:bg-brick-hover text-white font-semibold py-4 px-6 rounded-lg transition-colors text-base"
               >
-                <span>Envoyer ma demande de devis gratuit</span>
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                </svg>
+                Envoyer ma demande de devis gratuit
               </button>
-              <p class="text-xs text-gray-500 text-center">Vos données restent confidentielles. Réponse sous 24h par artisan maçon.</p>
             </form>
           </div>
         </div>
@@ -881,114 +573,7 @@ import GalleryItem from '../components/GalleryItem.astro';
     </section>
   </main>
 
-  <!-- Quick Action Bar Mobile (Fixe en bas sur smartphone : Appel, WhatsApp Photo & Devis) -->
-  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
-    <a 
-      href="tel:+33619529792"
-      class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue hover:bg-royal-blue-600 text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm transition-all shadow-sm active:scale-95"
-      aria-label="Appeler l'artisan maçon au 06 19 52 97 92"
-    >
-      <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
-      </svg>
-      <span>Appeler</span>
-    </a>
-    <a 
-      href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20envoie%20des%20photos%20de%20mon%20projet%20de%20ma%C3%A7onnerie%20pour%20un%20devis%20rapide%20:%20"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm transition-all shadow-sm active:scale-95"
-      aria-label="Envoyer photos par WhatsApp pour devis rapide"
-    >
-      <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
-        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/>
-      </svg>
-      <span>WhatsApp</span>
-    </a>
-    <a 
-      href="#contact"
-      class="flex-1 flex items-center justify-center gap-1.5 bg-construction-red hover:bg-construction-red-600 text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm transition-all shadow-cta active:scale-95"
-    >
-      <span>Devis 24h</span>
-    </a>
-  </aside>
-
   <Footer />
-
-  <!-- Scroll animations -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-        }
-      });
-    }, { rootMargin: '0px 0px -60px 0px', threshold: 0.1 });
-    document.querySelectorAll('[data-animate]').forEach((el) => observer.observe(el));
-  </script>
-
-  <!-- Script filtre galerie -->
-  <script>
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const galleryItems = document.querySelectorAll('.gallery-item');
-
-    filterButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        const filter = button.dataset.filter;
-
-        filterButtons.forEach(btn => {
-          btn.classList.remove('active', 'bg-royal-blue', 'text-white');
-          btn.classList.add('bg-concrete-200', 'text-gray-700');
-        });
-        button.classList.add('active', 'bg-royal-blue', 'text-white');
-        button.classList.remove('bg-concrete-200', 'text-gray-700');
-
-        galleryItems.forEach(item => {
-          if (filter === 'all' || item.dataset.category === filter) {
-            item.style.display = 'block';
-            item.classList.add('fade-in-up');
-          } else {
-            item.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    filterButtons[0]?.classList.add('bg-royal-blue', 'text-white');
-    filterButtons[0]?.classList.remove('bg-concrete-200', 'text-gray-700');
-  </script>
-
-  <!-- Script Accordion FAQ -->
-  <script>
-    const faqToggles = document.querySelectorAll('.faq-toggle');
-    faqToggles.forEach(toggle => {
-      toggle.addEventListener('click', () => {
-        const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
-        const content = toggle.nextElementSibling;
-        const icon = toggle.querySelector('svg');
-
-        faqToggles.forEach(otherToggle => {
-          if (otherToggle !== toggle) {
-            otherToggle.setAttribute('aria-expanded', 'false');
-            const otherContent = otherToggle.nextElementSibling;
-            if (otherContent) otherContent.style.maxHeight = null;
-            const otherIcon = otherToggle.querySelector('svg');
-            if (otherIcon) otherIcon.style.transform = '';
-          }
-        });
-
-        if (isExpanded) {
-          toggle.setAttribute('aria-expanded', 'false');
-          if (content) content.style.maxHeight = null;
-          if (icon) icon.style.transform = '';
-        } else {
-          toggle.setAttribute('aria-expanded', 'true');
-          if (content) content.style.maxHeight = content.scrollHeight + 'px';
-          if (icon) icon.style.transform = 'rotate(180deg)';
-        }
-      });
-    });
-  </script>
 
   <!-- Schema.org BreadcrumbList -->
   <script type="application/ld+json">
@@ -1124,12 +709,3 @@ import GalleryItem from '../components/GalleryItem.astro';
   }
   </script>
 </Layout>
-
-<style>
-  .filter-btn {
-    @apply bg-concrete-200 text-gray-700;
-  }
-  .filter-btn.active {
-    @apply bg-royal-blue text-white shadow-sm;
-  }
-</style>

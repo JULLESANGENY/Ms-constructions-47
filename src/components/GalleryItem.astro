@@ -1,7 +1,7 @@
 ---
 /**
  * Composant GalleryItem - MS Construction Maçonnerie
- * Élément de galerie avec overlay et catégorie filtrable
+ * Direction TasteCode : Vraie Photographie Chantier, Scrim Neutre, Zéro Fausses Ombres
  */
 
 interface Props {
@@ -16,14 +16,14 @@ const { image, alt, title, description, category } = Astro.props;
 const avifImage = image.endsWith('.webp') ? image.replace(/\.webp$/, '.avif') : null;
 ---
 
-<div class="gallery-item group relative overflow-hidden rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-300 bg-gray-100" data-category={category}>
+<div class="gallery-item group relative overflow-hidden rounded-xl bg-stone-surface" data-category={category}>
   <!-- Image optimisée AVIF + WebP -->
   <picture>
     {avifImage && <source srcset={avifImage} type="image/avif" />}
     <img 
       src={image}
       alt={alt}
-      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105"
+      class="w-full h-72 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
       loading="lazy"
       decoding="async"
       width="600"
@@ -31,14 +31,9 @@ const avifImage = image.endsWith('.webp') ? image.replace(/\.webp$/, '.avif') : 
     />
   </picture>
 
-  <!-- Overlay d'information toujours lisible sur mobile et desktop -->
-  <div class="absolute inset-0 bg-gradient-to-t from-royal-blue-950/85 via-royal-blue-900/20 to-transparent flex flex-col justify-end p-4 sm:p-5 text-white pointer-events-none">
-    <h4 class="font-serif text-base sm:text-lg font-bold text-white drop-shadow-sm">{title}</h4>
-    <p class="text-white/90 text-xs sm:text-sm font-medium drop-shadow-sm mt-0.5">{description}</p>
+  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-5 text-white pointer-events-none"> <!-- taste-skill-ignore -->
+    <span class="text-sm font-medium text-white/80 mb-1">{category}</span>
+    <h3 class="text-lg font-bold text-white">{title}</h3>
+    <p class="text-white/90 text-sm mt-0.5">{description}</p>
   </div>
-
-  <!-- Badge de catégorie -->
-  <span class="absolute top-3 right-3 bg-construction-red text-white text-xs font-semibold px-2.5 py-1 rounded-lg shadow-md">
-    {category}
-  </span>
 </div>

@@ -18,7 +18,7 @@ import Footer from '../components/Footer.astro';
 
   <main id="main-content" class="pt-[calc(4.5rem+env(safe-area-inset-top,0px))] pb-20 lg:pb-0">
     <!-- Fil d'Ariane -->
-    <nav class="bg-concrete-100/70 border-b border-concrete-200 py-3 text-xs md:text-sm text-gray-600">
+    <nav class="bg-stone-surface py-3 text-xs md:text-sm text-steel-muted">
       <div class="container-custom flex items-center gap-2">
         <a href="/" class="hover:text-royal-blue font-medium">Accueil</a>
         <span>/</span>
@@ -44,27 +44,26 @@ import Footer from '../components/Footer.astro';
       </div>
       <div class="container-custom relative z-10">
         <div class="max-w-3xl">
-          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-emerald-300 mb-4 border border-white/20">
-            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            Intervention Rapide à Tonneins en 15 Minutes
-          </div>
-          <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
-            Votre Artisan Maçon à Tonneins (47400) | MS Construction
+          <p class="text-white/80 text-sm font-medium mb-3">
+            MS Construction · Intervention Rapide à Tonneins (47400)
+          </p>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight text-white">
+            Votre Artisan Maçon à Tonneins (47400)
           </h1>
           <p class="text-lg md:text-xl text-white/95 mb-8 leading-relaxed">
-            Vous avez un projet de construction, d'extension, de rénovation de maison ou de création de terrasse à Tonneins ? Basé à proximité immédiate, <strong>MS Construction</strong> met 35 ans d'expérience au service de vos travaux avec garantie décennale et devis gratuit sous 24h.
+            Vous avez un projet de construction, d'extension, de rénovation de maison ou de création de terrasse à Tonneins ? Basé à proximité immédiate, <strong>MS Construction</strong> met 35 ans d'expérience au service de vos travaux avec garantie décennale et devis gratuit sous 48h.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
             <a 
               href="#contact" 
-              class="bg-construction-red hover:bg-construction-red-600 text-white font-bold px-8 py-4 rounded-xl text-center shadow-cta hover:shadow-cta-hover transition-all text-base"
+              class="bg-brick hover:bg-brick-hover text-white font-medium px-8 py-4 rounded-lg text-center transition-colors text-base"
             >
               Devis Gratuit à Tonneins
             </a>
             <a 
               href="tel:+33619529792" 
-              class="bg-white/15 hover:bg-white/25 border-2 border-white/40 text-white font-bold px-6 py-4 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base"
+              class="bg-white/15 hover:bg-white/25 text-white font-medium px-6 py-4 rounded-lg text-center transition-colors flex items-center justify-center gap-2 text-base"
             >
               <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
@@ -78,9 +77,10 @@ import Footer from '../components/Footer.astro';
               href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20contacte%20pour%20un%20devis%20de%20ma%C3%A7onnerie%20%C3%A0%20Tonneins%20(47400)%20:%20" 
               target="_blank" 
               rel="noopener noreferrer" 
-              class="inline-flex items-center gap-2 text-xs sm:text-sm text-emerald-200 hover:text-white transition-colors"
+              class="inline-flex items-center gap-2 text-sm text-white/90 hover:text-white transition-colors"
             >
-              <span>💬 Contact direct par WhatsApp pour votre projet à Tonneins &rarr;</span>
+              <svg class="w-4 h-4 text-[#25D366]" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/></svg>
+              <span>Contact direct par WhatsApp pour votre projet à Tonneins &rarr;</span>
             </a>
           </div>
         </div>
@@ -100,33 +100,24 @@ import Footer from '../components/Footer.astro';
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-white rounded-2xl p-6 border border-concrete-200 shadow-sm">
-            <div class="w-12 h-12 bg-royal-blue-50 text-royal-blue rounded-xl flex items-center justify-center font-bold text-xl mb-4">
-              🏗️
-            </div>
-            <h3 class="font-bold text-gray-900 text-lg mb-2">Construction & Extensions</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-stone-surface rounded-xl p-6">
+            <h3 class="font-bold text-steel text-lg mb-2">Construction & Extensions</h3>
+            <p class="text-base text-steel-muted leading-relaxed">
               Élévation de murs porteurs en brique ou parpaing, garage attenant ou indépendant, surélévation de toiture et agrandissement de surface habitable.
             </p>
           </div>
 
-          <div class="bg-white rounded-2xl p-6 border border-concrete-200 shadow-sm">
-            <div class="w-12 h-12 bg-royal-blue-50 text-royal-blue rounded-xl flex items-center justify-center font-bold text-xl mb-4">
-              🏡
-            </div>
-            <h3 class="font-bold text-gray-900 text-lg mb-2">Clôtures & Murets de Propriété</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+          <div class="bg-stone-surface rounded-xl p-6">
+            <h3 class="font-bold text-steel text-lg mb-2">Clôtures & Murets de Propriété</h3>
+            <p class="text-base text-steel-muted leading-relaxed">
               Murs de clôture maçonnés en parpaings de 15 ou 20, piliers de portail renforcés, chapeaux de finition et enduit gratté ou taloché.
             </p>
           </div>
 
-          <div class="bg-white rounded-2xl p-6 border border-concrete-200 shadow-sm">
-            <div class="w-12 h-12 bg-royal-blue-50 text-royal-blue rounded-xl flex items-center justify-center font-bold text-xl mb-4">
-              ☀️
-            </div>
-            <h3 class="font-bold text-gray-900 text-lg mb-2">Dalles Béton & Terrasses</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+          <div class="bg-stone-surface rounded-xl p-6">
+            <h3 class="font-bold text-steel text-lg mb-2">Dalles Béton & Terrasses</h3>
+            <p class="text-base text-steel-muted leading-relaxed">
               Coulage de dalles béton armé pour terrasses de jardin, plages de piscine et allées de stationnement avec respect strict des pentes de drainage.
             </p>
           </div>
@@ -135,48 +126,47 @@ import Footer from '../components/Footer.astro';
     </section>
 
     <!-- Pourquoi Choisir MS Construction à Tonneins -->
-    <section class="section-padding bg-white">
+    <section class="section-padding bg-stone-ground">
       <div class="container-custom max-w-4xl">
-        <div class="text-center mb-10">
-          <h2 class="font-serif text-3xl font-bold text-royal-blue mb-3">
-            Pourquoi faire appel à MS Construction pour vos chantiers à Tonneins ?
+        <div class="mb-10">
+          <h2 class="text-2xl sm:text-3xl font-bold text-steel mb-3">
+            Pourquoi Choisir MS Construction à Tonneins
           </h2>
-          <div class="w-16 h-0.5 bg-construction-red mx-auto rounded-full mb-3"></div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-gray-700">
-          <div class="p-5 bg-concrete-50 rounded-xl border border-concrete-200">
-            <strong class="text-gray-900 block font-semibold mb-1">⏱️ Déplacement 100% gratuit</strong>
-            <p class="text-sm text-gray-600">Nous venons sur votre chantier à Tonneins pour prendre les mesures et vous conseiller sans aucun frais.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-steel">
+          <div class="p-6 bg-stone-surface rounded-xl">
+            <strong class="text-steel block font-bold mb-1">Déplacement 100% gratuit</strong>
+            <p class="text-sm text-steel-muted">Nous venons sur votre chantier à Tonneins pour prendre les mesures et vous conseiller sans aucun frais.</p>
           </div>
-          <div class="p-5 bg-concrete-50 rounded-xl border border-concrete-200">
-            <strong class="text-gray-900 block font-semibold mb-1">🛡️ Garantie Décennale 10 ans</strong>
-            <p class="text-sm text-gray-600">Tous les ouvrages de structure et de gros œuvre sont couverts par notre assurance décennale en vigueur.</p>
+          <div class="p-6 bg-stone-surface rounded-xl">
+            <strong class="text-steel block font-bold mb-1">Garantie Décennale 10 ans</strong>
+            <p class="text-sm text-steel-muted">Tous les ouvrages de structure et de gros œuvre sont couverts par notre assurance décennale en vigueur.</p>
           </div>
-          <div class="p-5 bg-concrete-50 rounded-xl border border-concrete-200">
-            <strong class="text-gray-900 block font-semibold mb-1">🔨 35 ans de métier artisanal</strong>
-            <p class="text-sm text-gray-600">Une parfaite maîtrise des sols argileux de la vallée de la Garonne et des techniques adaptées pour éviter tout tassement.</p>
+          <div class="p-6 bg-stone-surface rounded-xl">
+            <strong class="text-steel block font-bold mb-1">35 ans de métier artisanal</strong>
+            <p class="text-sm text-steel-muted">Une parfaite maîtrise des sols argileux de la vallée de la Garonne et des techniques adaptées pour éviter tout tassement.</p>
           </div>
-          <div class="p-5 bg-concrete-50 rounded-xl border border-concrete-200">
-            <strong class="text-gray-900 block font-semibold mb-1">📄 Devis clair sous 24h</strong>
-            <p class="text-sm text-gray-600">Un chiffrage détaillé poste par poste sans mauvaise surprise ni frais cachés.</p>
+          <div class="p-6 bg-stone-surface rounded-xl">
+            <strong class="text-steel block font-bold mb-1">Devis clair sous 48h</strong>
+            <p class="text-sm text-steel-muted">Un chiffrage détaillé poste par poste sans mauvaise surprise ni frais cachés.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Section Contact Complète -->
-    <section id="contact" class="section-padding bg-concrete-100">
+    <section id="contact" class="section-padding bg-stone-surface">
       <div class="container-custom">
-        <div class="text-center mb-10">
-          <h2 class="font-serif text-3xl font-bold text-royal-blue mb-2">Demander un Devis Maçonnerie à Tonneins</h2>
-          <p class="text-gray-600">Artisan local disponible sous 24h au 06 19 52 97 92</p>
+        <div class="mb-10 max-w-3xl">
+          <h2 class="text-2xl sm:text-3xl font-bold text-steel mb-2">Demander un Devis Maçonnerie à Tonneins</h2>
+          <p class="text-steel-muted text-base">Artisan local disponible sous 48h au 06 19 52 97 92</p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
           <div class="space-y-6">
-            <div class="bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl p-6 text-white shadow-card">
-              <h3 class="font-bold text-xl font-serif mb-2">📸 Devis Express par Photo WhatsApp</h3>
+            <div class="bg-[#128C7E] rounded-xl p-6 text-white">
+              <h3 class="font-bold text-xl mb-2 text-white">Devis Express par Photo WhatsApp</h3>
               <p class="text-sm text-white/95 mb-4 leading-relaxed">
                 Vous habitez Tonneins, Clairac, Fauillet ou Aiguillon ? Envoyez 2 ou 3 photos de votre projet directement sur WhatsApp pour un premier retour rapide !
               </p>
@@ -184,25 +174,26 @@ import Footer from '../components/Footer.astro';
                 href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20%C3%A0%20Tonneins%20:%20"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-2 w-full bg-white text-emerald-800 font-bold py-3.5 px-4 rounded-xl shadow hover:bg-emerald-50 transition-all text-sm"
+                class="inline-flex items-center justify-center gap-2 w-full bg-white text-[#128C7E] font-bold py-3.5 px-4 rounded-lg hover:bg-stone-ground transition-colors text-sm"
               >
                 <span>Envoyer mes photos sur WhatsApp (06 19 52 97 92)</span>
               </a>
             </div>
 
-            <div class="bg-white rounded-2xl p-6 shadow-card border border-concrete-200 space-y-3">
-              <h3 class="font-bold text-lg font-serif text-royal-blue">Contact Direct Artisan</h3>
-              <p class="text-sm text-gray-600">Intervention en 15 min à Tonneins (47400) · 35 ans de métier · Garantie Décennale</p>
+            <div class="bg-stone-ground rounded-xl p-6 space-y-3">
+              <h3 class="font-bold text-lg text-steel">Contact Direct Artisan</h3>
+              <p class="text-sm text-steel-muted">Intervention en 15 min à Tonneins (47400) · 35 ans de métier · Garantie Décennale</p>
               <p class="pt-2">
-                <a href="tel:+33619529792" class="inline-flex items-center gap-2 text-royal-blue font-bold text-lg hover:underline">
-                  📞 06 19 52 97 92
+                <a href="tel:+33619529792" class="inline-flex items-center gap-2 text-steel font-bold text-lg hover:text-brick transition-colors">
+                  <svg class="w-4 h-4 text-brick" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+                  <span>06 19 52 97 92</span>
                 </a>
               </p>
-              <p class="text-xs text-gray-500">Déplacement et métrage 100% gratuits à Tonneins et alentours</p>
+              <p class="text-xs text-steel-muted">Déplacement et métrage 100% gratuits à Tonneins et alentours</p>
             </div>
           </div>
 
-          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-card border border-concrete-200">
+          <div class="bg-stone-ground rounded-xl p-6 sm:p-8">
             <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-4">
               <input type="hidden" name="_next" value="https://msconstructions47.com/merci/">
               <input type="hidden" name="_subject" value="Demande de devis Tonneins (47400)">
@@ -210,29 +201,29 @@ import Footer from '../components/Footer.astro';
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Nom complet *</label>
-                  <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: M. Dupont">
+                  <label for="name" class="block text-sm font-semibold text-steel mb-1">Nom complet *</label>
+                  <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel" placeholder="Ex: M. Dupont">
                 </div>
                 <div>
-                  <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Téléphone *</label>
-                  <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: 06 12 34 56 78">
+                  <label for="phone" class="block text-sm font-semibold text-steel mb-1">Téléphone *</label>
+                  <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel" placeholder="Ex: 06 12 34 56 78">
                 </div>
               </div>
 
               <div>
-                <label for="address" class="block text-sm font-semibold text-gray-700 mb-1">Adresse ou quartier à Tonneins (ou commune voisine) *</label>
-                <input type="text" id="address" name="address" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none" placeholder="Ex: Centre-ville Tonneins, Fauillet, Clairac...">
+                <label for="address" class="block text-sm font-semibold text-steel mb-1">Adresse ou quartier à Tonneins (ou commune voisine) *</label>
+                <input type="text" id="address" name="address" required class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel" placeholder="Ex: Centre-ville Tonneins, Fauillet, Clairac...">
               </div>
 
               <div>
-                <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Nature de votre projet *</label>
-                <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 border border-concrete-300 rounded-xl text-sm focus:border-royal-blue focus:ring-2 focus:ring-royal-blue/20 outline-none resize-none" placeholder="Ex: Création d'un mur de clôture de 25 mètres linéaires et pose de deux piliers pour portail coulissant."></textarea>
+                <label for="message" class="block text-sm font-semibold text-steel mb-1">Nature de votre projet *</label>
+                <textarea id="message" name="message" rows="3" required class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel resize-none" placeholder="Ex: Création d'un mur de clôture de 25 mètres linéaires et pose de deux piliers pour portail coulissant."></textarea>
               </div>
 
-              <button type="submit" class="w-full bg-construction-red hover:bg-construction-red-600 text-white font-bold py-4 rounded-xl shadow-cta transition-all text-base">
-                Obtenir mon devis gratuit sous 24h à Tonneins
+              <button type="submit" class="w-full bg-brick hover:bg-brick-hover text-white font-medium py-3.5 px-6 rounded-lg transition-colors text-base">
+                Obtenir mon devis gratuit sous 48h à Tonneins
               </button>
-              <p class="text-xs text-gray-500 text-center">Déplacement gratuit pour visite de chantier. Réponse sous 24h.</p>
+              <p class="text-xs text-steel-muted text-center">Déplacement gratuit pour visite de chantier. Réponse sous 48h.</p>
             </form>
           </div>
         </div>
@@ -241,15 +232,17 @@ import Footer from '../components/Footer.astro';
   </main>
 
   <!-- Quick Action Bar Mobile -->
-  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-concrete-200 px-2.5 py-2 flex items-center justify-between gap-2 shadow-[0_-4px_25px_rgba(0,0,0,0.12)]">
-    <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-royal-blue text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>📞 Appeler</span>
+  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-stone-ground p-2.5 flex items-center justify-between gap-2">
+    <a href="tel:+33619529792" class="flex-1 flex items-center justify-center gap-1.5 bg-steel text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+      <span>Appeler</span>
     </a>
-    <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20%C3%A0%20Tonneins%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#25D366] text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>💬 WhatsApp</span>
+    <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20souhaite%20un%20devis%20de%20ma%C3%A7onnerie%20%C3%A0%20Tonneins%20:%20" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-[#128C7E] text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"/></svg>
+      <span>WhatsApp</span>
     </a>
-    <a href="#contact" class="flex-1 flex items-center justify-center gap-1.5 bg-construction-red text-white font-semibold py-2.5 px-2 rounded-xl text-xs sm:text-sm">
-      <span>Devis 24h</span>
+    <a href="#contact" class="flex-1 flex items-center justify-center gap-1.5 bg-brick text-white font-medium py-3 px-2 rounded-lg text-xs sm:text-sm">
+      <span>Devis 48h</span>
     </a>
   </aside>
 
