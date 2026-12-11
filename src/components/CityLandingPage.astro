@@ -1,0 +1,403 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { BUSINESS, buildWhatsAppUrl } from '../data/business';
+
+export interface CityServiceItem {
+  title: string;
+  description: string;
+  link?: string;
+}
+
+export interface CityHighlightItem {
+  title: string;
+  description: string;
+}
+
+export interface CityFaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface CityAreaServed {
+  name: string;
+  postalCode: string;
+}
+
+export interface Props {
+  slug: string;
+  cityLabel: string;
+  postalLabel: string;
+  breadcrumbLabel: string;
+  title: string;
+  description: string;
+  keywords: string;
+  heroImage: string;
+  heroImageAlt: string;
+  h1: string;
+  heroIntro: string;
+  whatsappText: string;
+  servicesHeading: string;
+  servicesIntro: string;
+  services: CityServiceItem[];
+  localContextHeading: string;
+  localContextIntro: string;
+  highlights: CityHighlightItem[];
+  faqHeading: string;
+  faqs: CityFaqItem[];
+  contactHeading: string;
+  contactSubtitle: string;
+  whatsappCardText: string;
+  distanceNote: string;
+  nearbyTownsNote: string;
+  formSubject: string;
+  formSector: string;
+  addressPlaceholder: string;
+  messagePlaceholder: string;
+  submitLabel: string;
+  schemaName: string;
+  schemaDescription: string;
+  areasServed: CityAreaServed[];
+}
+
+const props = Astro.props;
+const pageUrl = `${BUSINESS.siteUrl}/${props.slug}/`;
+const whatsappUrl = buildWhatsAppUrl(props.whatsappText);
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Accueil', item: `${BUSINESS.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: props.breadcrumbLabel, item: pageUrl },
+      ],
+    },
+    {
+      '@type': 'MasonryContractor',
+      '@id': `${BUSINESS.siteUrl}/#localbusiness`,
+      name: props.schemaName,
+      telephone: BUSINESS.phoneSchema,
+      url: pageUrl,
+      image: `${BUSINESS.siteUrl}${props.heroImage}`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: BUSINESS.streetAddress,
+        addressLocality: BUSINESS.city,
+        postalCode: BUSINESS.postalCode,
+        addressRegion: BUSINESS.region,
+        addressCountry: BUSINESS.country,
+      },
+      areaServed: props.areasServed.map((area) => ({
+        '@type': 'City',
+        name: area.name,
+        postalCode: area.postalCode,
+      })),
+      description: props.schemaDescription,
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: props.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.answer,
+        },
+      })),
+    },
+  ],
+};
+---
+
+<Layout
+  title={props.title}
+  description={props.description}
+  keywords={props.keywords}
+  image={props.heroImage}
+>
+  <Header />
+
+  <main id="main-content" class="pt-20 pb-20 lg:pb-0">
+    <!-- Fil d'Ariane -->
+    <nav class="bg-stone-surface py-3 text-sm text-steel-muted" aria-label="Fil d'Ariane">
+      <div class="container-custom flex items-center gap-2 flex-wrap">
+        <a href="/" class="hover:text-brick font-medium transition-colors">Accueil</a>
+        <span>/</span>
+        <a href="/#zone-intervention" class="hover:text-brick font-medium transition-colors">Zone d'intervention</a>
+        <span>/</span>
+        <span class="text-steel font-semibold">{props.breadcrumbLabel}</span>
+      </div>
+    </nav>
+
+    <!-- Hero Ville -->
+    <section class="relative bg-steel text-white py-14 md:py-20 overflow-hidden">
+      <div class="absolute inset-0 opacity-20">
+        <img
+          src={props.heroImage}
+          alt={props.heroImageAlt}
+          class="w-full h-full object-cover"
+          width="1200"
+          height="800"
+          fetchpriority="high"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+      <div class="container-custom relative z-10">
+        <div class="max-w-3xl hero-enter">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight text-white">
+            {props.h1}
+          </h1>
+          <p class="text-lg md:text-xl text-white/95 mb-8 leading-relaxed">
+            {props.heroIntro}
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+            <a
+              href="#contact"
+              class="bg-brick hover:bg-brick-hover text-white font-semibold px-8 py-4 rounded-lg text-center transition-colors text-base"
+            >
+              Devis Gratuit sous 48h
+            </a>
+            <a
+              href={BUSINESS.phoneHref}
+              class="bg-white/15 hover:bg-white/25 text-white font-semibold px-6 py-4 rounded-lg text-center transition-colors flex items-center justify-center gap-2 text-base"
+            >
+              <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+              </svg>
+              <span>{BUSINESS.phoneDisplay}</span>
+            </a>
+          </div>
+
+          <div class="mt-5">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 text-sm text-white/90 hover:text-white transition-colors"
+            >
+              <svg class="w-4 h-4 text-[#25D366] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z" />
+              </svg>
+              <span>Envoyez des photos de votre chantier à {props.cityLabel} sur WhatsApp &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prestations Locales -->
+    <section class="section-padding bg-stone-ground">
+      <div class="container-custom">
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl font-bold text-steel mb-3">{props.servicesHeading}</h2>
+          <p class="text-steel-muted text-lg leading-relaxed">{props.servicesIntro}</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
+          {props.services.map((service) => (
+            <div class="bg-stone-surface rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <h3 class="font-bold text-steel text-xl mb-2">{service.title}</h3>
+                <p class="text-base text-steel-muted leading-relaxed mb-4">{service.description}</p>
+              </div>
+              {service.link && (
+                <a href={service.link} class="text-brick font-semibold text-sm hover:underline inline-block">
+                  Voir les détails techniques &rarr;
+                </a>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Spécificités Locales & Engagements -->
+    <section class="section-padding bg-stone-surface">
+      <div class="container-custom max-w-5xl">
+        <div class="max-w-3xl mb-10" data-reveal>
+          <h2 class="text-2xl sm:text-3xl font-bold text-steel mb-3">{props.localContextHeading}</h2>
+          <p class="text-steel-muted text-base leading-relaxed">{props.localContextIntro}</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-steel" data-reveal>
+          {props.highlights.map((item) => (
+            <div class="p-6 bg-stone-ground rounded-xl">
+              <h3 class="text-steel font-bold text-lg mb-2">{item.title}</h3>
+              <p class="text-base text-steel-muted leading-relaxed">{item.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Locale -->
+    <section class="section-padding bg-stone-ground">
+      <div class="container-custom max-w-4xl">
+        <div class="mb-10" data-reveal>
+          <h2 class="text-2xl sm:text-3xl font-bold text-steel mb-3">{props.faqHeading}</h2>
+        </div>
+
+        <div class="space-y-4" data-reveal>
+          {props.faqs.map((faq) => (
+            <div class="p-6 bg-stone-surface rounded-xl">
+              <h3 class="font-bold text-steel text-lg mb-2">{faq.question}</h3>
+              <p class="text-base text-steel-muted leading-relaxed">{faq.answer}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Direct & Formulaire -->
+    <section id="contact" class="section-padding bg-stone-surface">
+      <div class="container-custom">
+        <div class="mb-10 max-w-3xl" data-reveal>
+          <h2 class="text-2xl sm:text-3xl font-bold text-steel mb-2">{props.contactHeading}</h2>
+          <p class="text-steel-muted text-base">{props.contactSubtitle}</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+          <div class="space-y-6">
+            <div class="bg-[#128C7E] rounded-xl p-6 text-white">
+              <h3 class="font-bold text-xl mb-2 text-white">Devis Express par Photo WhatsApp</h3>
+              <p class="text-sm text-white/95 mb-4 leading-relaxed">{props.whatsappCardText}</p>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 w-full bg-white text-[#128C7E] font-bold py-3.5 px-4 rounded-lg hover:bg-stone-ground transition-colors text-sm"
+              >
+                <span>Envoyer mes photos sur WhatsApp ({BUSINESS.phoneDisplay})</span>
+              </a>
+            </div>
+
+            <div class="bg-stone-ground rounded-xl p-6 space-y-3">
+              <h3 class="font-bold text-lg text-steel">Contact Direct Artisan</h3>
+              <p class="text-sm text-steel-muted">{props.distanceNote}</p>
+              <p class="pt-2">
+                <a
+                  href={BUSINESS.phoneHref}
+                  class="inline-flex items-center gap-2 text-steel font-bold text-lg hover:text-brick transition-colors"
+                >
+                  <svg class="w-4 h-4 text-brick" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                  </svg>
+                  <span>{BUSINESS.phoneDisplay}</span>
+                </a>
+              </p>
+              <p class="text-sm text-steel-muted">{props.nearbyTownsNote}</p>
+            </div>
+          </div>
+
+          <div class="bg-stone-ground rounded-xl p-6 sm:p-8">
+            <form action={BUSINESS.formspreeAction} method="POST" class="space-y-4">
+              <input type="hidden" name="_next" value={BUSINESS.thankYouUrl} />
+              <input type="hidden" name="_subject" value={props.formSubject} />
+              <input type="hidden" name="secteur" value={props.formSector} />
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-steel mb-1">Nom complet *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel"
+                    placeholder="Ex: Jean Dupont"
+                  />
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-steel mb-1">Téléphone *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    required
+                    class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel"
+                    placeholder="Ex: 06 12 34 56 78"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="address" class="block text-sm font-semibold text-steel mb-1">
+                  Commune ou quartier du chantier *
+                </label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  required
+                  class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel"
+                  placeholder={props.addressPlaceholder}
+                />
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-semibold text-steel mb-1">Nature de votre projet *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  required
+                  class="w-full px-4 py-3 bg-stone-surface rounded-lg text-sm text-steel outline-none focus:ring-2 focus:ring-steel resize-none"
+                  placeholder={props.messagePlaceholder}
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-brick hover:bg-brick-hover text-white font-semibold py-3.5 px-6 rounded-lg transition-colors text-base"
+              >
+                {props.submitLabel}
+              </button>
+              <p class="text-sm text-steel-muted text-center">
+                Déplacement gratuit pour visite technique. Garantie Décennale {BUSINESS.insurance}.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barre d'action rapide mobile -->
+  <aside class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-stone-ground p-2.5 flex items-center justify-between gap-2">
+    <a
+      href={BUSINESS.phoneHref}
+      class="flex-1 flex items-center justify-center gap-1.5 bg-steel text-white font-medium py-3 px-2 rounded-lg text-sm"
+    >
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+      </svg>
+      <span>Appeler</span>
+    </a>
+    <a
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex-1 flex items-center justify-center gap-1.5 bg-[#128C7E] text-white font-medium py-3 px-2 rounded-lg text-sm"
+    >
+      <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a
+      href="#contact"
+      class="flex-1 flex items-center justify-center gap-1.5 bg-brick text-white font-medium py-3 px-2 rounded-lg text-sm"
+    >
+      <span>Devis 48h</span>
+    </a>
+  </aside>
+
+  <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+</Layout>
