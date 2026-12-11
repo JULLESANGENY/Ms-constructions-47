@@ -43,6 +43,12 @@ ErrorDocument 500 /404.html
     RewriteEngine On
     RewriteBase /
     DirectoryIndex index.html
+
+    # Redirection 301 permanente : .com et www -> https://msconstructions47.fr/
+    RewriteCond %{HTTP_HOST} ^(www\.)?msconstructions47\.com$ [NC,OR]
+    RewriteCond %{HTTP_HOST} ^www\.msconstructions47\.fr$ [NC]
+    RewriteRule ^(.*)$ https://msconstructions47.fr/$1 [R=301,L]
+
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_URI} !.*/$
     RewriteRule ^(.*)$ /$1/ [R=301,L]

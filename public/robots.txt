@@ -5,7 +5,7 @@ User-agent: *
 Allow: /
 
 # Sitemap (obligatoire pour un bon référencement)
-Sitemap: https://msconstructions47.com/sitemap.xml
+Sitemap: https://msconstructions47.fr/sitemap.xml
 
 # Ne pas indexer la page de remerciement (contenu non utile pour la recherche)
 Disallow: /merci/
