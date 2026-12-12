@@ -42,7 +42,7 @@ ErrorDocument 500 /404.html
 
     # RFC 8288 Link headers pour la découverte des ressources IA/agents
     <Files "index.html">
-        Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+        Header always set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate; type=text/markdown, </.well-known/mcp/server-card.json>; rel=service-desc"
     </Files>
 
     <Files "server-card.json">
@@ -72,6 +72,9 @@ ErrorDocument 500 /404.html
     RewriteCond %{HTTP_HOST} ^(www\.)?msconstructions47\.com$ [NC,OR]
     RewriteCond %{HTTP_HOST} ^www\.msconstructions47\.fr$ [NC]
     RewriteRule ^(.*)$ https://msconstructions47.fr/$1 [R=301,L]
+
+    # Ancienne URL /a-propos/ -> /about/
+    RewriteRule ^a-propos/?$ /about/ [R=301,L]
 
     # Négociation de contenu Markdown pour agents IA (Accept: text/markdown)
     RewriteCond %{HTTP:Accept} text/markdown [NC]
