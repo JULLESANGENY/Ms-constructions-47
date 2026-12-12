@@ -5,7 +5,7 @@
 ## Informations de contact & Identité
 - **Site officiel** : https://msconstructions47.fr/
 - **Version Markdown de l'accueil** : https://msconstructions47.fr/index.md
-- **À propos de l'artisan** : https://msconstructions47.fr/a-propos/
+- **À propos de l'artisan** : https://msconstructions47.fr/about/
 - **Demande de devis & Contact** : https://msconstructions47.fr/contact/
 - **Téléphone direct** : +33 6 19 52 97 92 (06 19 52 97 92)
 - **WhatsApp devis photo** : https://wa.me/33619529792

@@ -64,7 +64,7 @@ Appelez le **06 19 52 97 92**, envoyez vos photos sur WhatsApp ou utilisez le fo
 ---
 
 ## Liens Utiles
-- [À propos de MS Construction 47](https://msconstructions47.fr/a-propos/)
+- [À propos de MS Construction 47](https://msconstructions47.fr/about/)
 - [Contact & Devis gratuit](https://msconstructions47.fr/contact/)
 - [Guides & Tarifs Maçonnerie](https://msconstructions47.fr/blog/)
 - [Mentions légales](https://msconstructions47.fr/mentions-legales/)

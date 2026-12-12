@@ -4,7 +4,7 @@
 </style><script type="module">const s=document.getElementById("mobile-menu-btn"),n=document.getElementById("mobile-menu"),l=document.getElementById("mobile-menu-close"),r=document.querySelectorAll(".mobile-menu-link"),t=s?.querySelectorAll(".burger-line");function d(){!n||!s||(n.classList.remove("hidden"),document.body.style.overflow="hidden",s.setAttribute("aria-expanded","true"),t&&t.length>=3&&(t[0].style.transform="rotate(45deg) translateY(8px)",t[1].style.opacity="0",t[2].style.transform="rotate(-45deg) translateY(-8px)"))}function o(){!n||!s||(n.classList.add("hidden"),document.body.style.overflow="",s.setAttribute("aria-expanded","false"),t&&t.length>=3&&(t[0].style.transform="",t[1].style.opacity="1",t[2].style.transform=""))}s?.addEventListener("click",()=>{n?.classList.contains("hidden")??!0?d():o()});l?.addEventListener("click",o);n?.addEventListener("click",e=>{const i=e.target;(i===n||i.classList.contains("mobile-menu-overlay"))&&o()});r.forEach(e=>{e.addEventListener("click",o)});const a=50;window.addEventListener("scroll",()=>{const e=document.getElementById("header");e&&(window.pageYOffset>a?(e.classList.add("bg-stone-surface"),e.classList.remove("bg-stone-ground/95")):(e.classList.remove("bg-stone-surface"),e.classList.add("bg-stone-ground/95")))},{passive:!0});
 </script></head> <body class="antialiased bg-stone text-steel selection:bg-brick selection:text-white"> <a href="#main-content" class="skip-to-content">Aller au contenu</a> <!-- Menu Mobile (en dehors du header pour éviter le clipping) --> <div id="mobile-menu" class="hidden lg:hidden fixed inset-0 z-50"> <!-- Overlay sombre cliquable --> <div class="mobile-menu-overlay absolute inset-0 bg-black/60"></div> <!-- Panel du menu --> <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-stone-ground z-10 p-6 overflow-y-auto"> <div class="space-y-6 h-full pb-24"> <!-- Close Button --> <button id="mobile-menu-close" class="absolute top-4 right-4 text-steel-muted hover:text-steel z-20 p-2" aria-label="Fermer le menu"> <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path> </svg> </button> <!-- CTA Mobile --> <div class="space-y-2.5 pt-8"> <a href="tel:+33619529792" class="flex items-center justify-center gap-2 bg-steel text-white font-medium px-5 py-3 rounded-lg w-full hover:bg-steel-surface transition-colors text-sm"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"> <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path> </svg> <span>06 19 52 97 92</span> </a> <a href="https://wa.me/33619529792?text=Bonjour%20MS%20Construction,%20je%20vous%20envoie%20des%20photos%20de%20mon%20projet%20de%20ma%C3%A7onnerie%20pour%20un%20devis%20rapide%20:%20" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-[#128C7E] text-white font-medium px-5 py-3 rounded-lg w-full hover:bg-[#0f7a6e] transition-colors text-sm"> <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"> <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.54 1.861.855 2.796.856 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.643-5.769-5.643zm3.377 8.21c-.14.393-.715.734-1.009.77-.282.036-.639.06-1.05-.074-.242-.079-.556-.182-1.002-.375-1.928-.834-3.178-2.825-3.275-2.955-.096-.131-.786-1.046-.786-1.992 0-.946.496-1.412.673-1.605.176-.193.385-.242.513-.242.128 0 .256.002.368.007.118.006.277-.045.433.332.16.386.545 1.332.593 1.43.048.098.08.213.016.34-.064.128-.096.208-.192.32-.096.112-.203.25-.29.336-.097.096-.198.201-.085.395.112.193.5 0.824 1.073 1.334.738.657 1.359.86 1.552.956.193.097.305.08.417-.048.113-.129.482-.562.61-.755.128-.193.257-.16.434-.096.176.064 1.123.53 1.316.626.192.096.32.144.368.225.048.08.048.466-.092.859z"></path> </svg> <span>Devis WhatsApp</span> </a> <a href="#contact" class="block text-center bg-brick text-white font-medium px-5 py-3 rounded-lg w-full hover:bg-brick-hover transition-colors mobile-menu-link text-sm">
 Devis Gratuit sous 48h
-</a> </div> <!-- Navigation Mobile --> <nav class="flex flex-col space-y-4 pt-6" aria-label="Menu principal mobile"> <a href="/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Accueil</a> <a href="/#services" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Prestations Maçonnerie</a> <div class="pl-4 space-y-2 py-1 bg-stone-surface rounded-lg"> <a href="/ouverture-mur-porteur-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Ouverture mur porteur & IPN</a> <a href="/terrasse-dalle-beton-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Terrasse & Dalle béton</a> <a href="/renovation-pierre-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Rénovation mur en pierre</a> <a href="/mur-cloture-parpaing-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Mur de clôture & Parpaing</a> </div> <a href="/#realisations" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Chantiers Réalisés</a> <div class="pl-4 space-y-2 py-1 bg-stone-surface rounded-lg"> <span class="block text-sm font-medium text-steel">Secteurs d'intervention</span> <a href="/macon-tonneins/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Tonneins (47400)</a> <a href="/macon-sainte-bazeille/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Sainte-Bazeille (47180)</a> <a href="/macon-casteljaloux/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Casteljaloux (47700)</a> <a href="/macon-clairac-aiguillon/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Clairac & Aiguillon (47)</a> <a href="/macon-la-reole/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon La Réole (33190)</a> </div> <a href="/a-propos/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">À propos</a> <a href="/blog/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Guides & Prix</a> <a href="/contact/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Contact & Devis</a> </nav> </div> </div> </div>  <header class="fixed top-0 left-0 right-0 bg-stone-ground/95 backdrop-blur-md z-50 transition-colors duration-200 pt-[env(safe-area-inset-top,0px)]" id="header"> <div class="container-custom"> <div class="flex items-center justify-between py-3 md:py-4"> <!-- Logo --> <div class="flex-shrink-0"> <a href="/" class="block" aria-label="MS Construction Maçonnerie Marmande - Accueil"> <img src="/logo-ms-construction.png" alt="Logo MS Construction Maçonnerie Marmande (47)" class="h-11 md:h-14 w-auto" width="150" height="64"> </a> </div> <!-- Navigation Desktop --> <nav class="hidden lg:flex items-center space-x-7" aria-label="Navigation principale"> <a href="/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Accueil</a> <div class="relative group"> <a href="/#services" class="text-steel hover:text-brick font-medium transition-colors inline-flex items-center gap-1 text-sm xl:text-base py-2"> <span>Prestations</span> <svg class="w-4 h-4 text-steel-muted group-hover:text-brick transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path> </svg> </a> <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-150 z-50 w-64" aria-hidden="true"> <div class="bg-stone-surface rounded-lg p-2 space-y-1"> <a href="/ouverture-mur-porteur-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Ouverture mur porteur & IPN</a> <a href="/terrasse-dalle-beton-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Terrasse & Dalle béton</a> <a href="/renovation-pierre-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Rénovation mur en pierre</a> <a href="/mur-cloture-parpaing-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Mur de clôture & Parpaing</a> </div> </div> </div> <a href="/#realisations" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Chantiers</a> <a href="/a-propos/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">À propos</a> <a href="/blog/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Guides & Prix</a> <a href="/contact/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Contact</a> </nav> <!-- Actions Desktop --> <div class="hidden lg:flex items-center space-x-4"> <a href="tel:+33619529792" class="flex items-center space-x-2 text-steel font-bold hover:text-brick transition-colors px-3 py-2"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"> <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path> </svg> <span>06 19 52 97 92</span> </a> <a href="/#contact" class="bg-brick hover:bg-brick-hover text-white font-medium px-5 py-2.5 rounded-lg transition-colors text-sm xl:text-base">
+</a> </div> <!-- Navigation Mobile --> <nav class="flex flex-col space-y-4 pt-6" aria-label="Menu principal mobile"> <a href="/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Accueil</a> <a href="/#services" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Prestations Maçonnerie</a> <div class="pl-4 space-y-2 py-1 bg-stone-surface rounded-lg"> <a href="/ouverture-mur-porteur-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Ouverture mur porteur & IPN</a> <a href="/terrasse-dalle-beton-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Terrasse & Dalle béton</a> <a href="/renovation-pierre-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Rénovation mur en pierre</a> <a href="/mur-cloture-parpaing-marmande/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Mur de clôture & Parpaing</a> </div> <a href="/#realisations" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Chantiers Réalisés</a> <div class="pl-4 space-y-2 py-1 bg-stone-surface rounded-lg"> <span class="block text-sm font-medium text-steel">Secteurs d'intervention</span> <a href="/macon-tonneins/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Tonneins (47400)</a> <a href="/macon-sainte-bazeille/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Sainte-Bazeille (47180)</a> <a href="/macon-casteljaloux/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Casteljaloux (47700)</a> <a href="/macon-clairac-aiguillon/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Clairac & Aiguillon (47)</a> <a href="/macon-la-reole/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon La Réole (33190)</a> </div> <a href="/about/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">À propos</a> <a href="/blog/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Guides & Prix</a> <a href="/contact/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Contact & Devis</a> </nav> </div> </div> </div>  <header class="fixed top-0 left-0 right-0 bg-stone-ground/95 backdrop-blur-md z-50 transition-colors duration-200 pt-[env(safe-area-inset-top,0px)]" id="header"> <div class="container-custom"> <div class="flex items-center justify-between py-3 md:py-4"> <!-- Logo --> <div class="flex-shrink-0"> <a href="/" class="block" aria-label="MS Construction Maçonnerie Marmande - Accueil"> <img src="/logo-ms-construction.png" alt="Logo MS Construction Maçonnerie Marmande (47)" class="h-11 md:h-14 w-auto" width="150" height="64"> </a> </div> <!-- Navigation Desktop --> <nav class="hidden lg:flex items-center space-x-7" aria-label="Navigation principale"> <a href="/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Accueil</a> <div class="relative group"> <a href="/#services" class="text-steel hover:text-brick font-medium transition-colors inline-flex items-center gap-1 text-sm xl:text-base py-2"> <span>Prestations</span> <svg class="w-4 h-4 text-steel-muted group-hover:text-brick transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path> </svg> </a> <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-150 z-50 w-64" aria-hidden="true"> <div class="bg-stone-surface rounded-lg p-2 space-y-1"> <a href="/ouverture-mur-porteur-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Ouverture mur porteur & IPN</a> <a href="/terrasse-dalle-beton-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Terrasse & Dalle béton</a> <a href="/renovation-pierre-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Rénovation mur en pierre</a> <a href="/mur-cloture-parpaing-marmande/" class="block px-3 py-2 text-sm text-steel hover:bg-stone-dark rounded font-medium transition-colors">Mur de clôture & Parpaing</a> </div> </div> </div> <a href="/#realisations" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Chantiers</a> <a href="/about/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">À propos</a> <a href="/blog/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Guides & Prix</a> <a href="/contact/" class="text-steel hover:text-brick font-medium transition-colors text-sm xl:text-base">Contact</a> </nav> <!-- Actions Desktop --> <div class="hidden lg:flex items-center space-x-4"> <a href="tel:+33619529792" class="flex items-center space-x-2 text-steel font-bold hover:text-brick transition-colors px-3 py-2"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"> <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path> </svg> <span>06 19 52 97 92</span> </a> <a href="/#contact" class="bg-brick hover:bg-brick-hover text-white font-medium px-5 py-2.5 rounded-lg transition-colors text-sm xl:text-base">
 Devis Gratuit 48h
 </a> </div> <!-- Actions Mobile Header --> <div class="flex items-center gap-2 lg:hidden"> <a href="tel:+33619529792" class="flex items-center gap-1.5 bg-brick text-white font-medium text-sm px-3.5 py-2 rounded-lg transition-colors" aria-label="Appeler le 06 19 52 97 92"> <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"> <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path> </svg> <span>Appeler</span> </a> <!-- Menu Mobile Button --> <button id="mobile-menu-btn" class="flex flex-col space-y-1.5 p-2 rounded-lg" aria-label="Menu de navigation mobile" aria-expanded="false" aria-controls="mobile-menu"> <span class="burger-line block w-6 h-0.5 bg-steel transition-transform duration-200"></span> <span class="burger-line block w-6 h-0.5 bg-steel transition-opacity duration-200"></span> <span class="burger-line block w-6 h-0.5 bg-steel transition-transform duration-200"></span> </button> </div> </div> </div> </header>  <main class="pt-20"> <section class="section-padding bg-concrete-gray-50"> <div class="container-custom max-w-4xl"> <h1 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-8">Politique de Confidentialité</h1> <div class="prose prose-lg max-w-none"> <p class="text-gray-700 mb-6 text-lg">
 MS Construction Maçonnerie s'engage à protéger la confidentialité de vos données personnelles. 
@@ -69,7 +69,7 @@ Terrasse & dalle béton Marmande
 Rénovation mur en pierre Marmande
 </a> <a href="/mur-cloture-parpaing-marmande/" class="hover:text-white transition-colors">
 Mur de clôture & parpaings 47
-</a> </div> </div> <!-- Mentions légales & copyright --> <div class="flex flex-col sm:flex-row justify-between items-center text-white/60 text-sm gap-4"> <p>&copy; 2026 MS Construction Maçonnerie. 12 Rue d'Escanteloup, 47200 Marmande.</p> <div class="flex flex-wrap gap-6"> <a href="/a-propos/" class="hover:text-white transition-colors">À propos</a> <a href="/contact/" class="hover:text-white transition-colors">Contact</a> <a href="/blog/" class="hover:text-white transition-colors">Guides & Tarifs</a> <a href="/mentions-legales/" class="hover:text-white transition-colors">Mentions légales</a> <a href="/politique-confidentialite/" class="hover:text-white transition-colors">Confidentialité</a> </div> </div> </div> </footer>  <script>
+</a> </div> </div> <!-- Mentions légales & copyright --> <div class="flex flex-col sm:flex-row justify-between items-center text-white/60 text-sm gap-4"> <p>&copy; 2026 MS Construction Maçonnerie. 12 Rue d'Escanteloup, 47200 Marmande.</p> <div class="flex flex-wrap gap-6"> <a href="/about/" class="hover:text-white transition-colors">À propos</a> <a href="/contact/" class="hover:text-white transition-colors">Contact</a> <a href="/blog/" class="hover:text-white transition-colors">Guides & Tarifs</a> <a href="/mentions-legales/" class="hover:text-white transition-colors">Mentions légales</a> <a href="/politique-confidentialite/" class="hover:text-white transition-colors">Confidentialité</a> </div> </div> </div> </footer>  <script>
     // Reveal motion observer (TasteCode standard)
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((entries) => {
@@ -85,107 +85,116 @@ Mur de clôture & parpaings 47
 
     // WebMCP : Exposition des outils artisan aux agents navigateur
     (function registerWebMcpTools() {
-      const modelContext =
-        (typeof navigator !== 'undefined' && navigator.modelContext) ||
-        (typeof document !== 'undefined' && document.modelContext);
-      if (!modelContext || typeof modelContext.registerTool !== 'function') return;
+      try {
+        const modelContext =
+          (typeof navigator !== 'undefined' && navigator.modelContext) ||
+          (typeof document !== 'undefined' && document.modelContext);
+        if (!modelContext || typeof modelContext.registerTool !== 'function') return;
 
-      const businessInfo = {
-        name: 'MS Construction 47',
-        phone: '+33619529792',
-        phoneDisplay: '06 19 52 97 92',
-        email: 'msconstructionbatiment@gmail.com',
-        whatsapp: 'https://wa.me/33619529792',
-        address: "12 Rue d'Escanteloup, 47200 Marmande, France",
-        experienceYears: 35,
-        insurance: 'Garantie Décennale SMABTP (10 ans)',
-        quoteTurnaround: 'Devis gratuit sur place sous 48h',
-        hours: 'Lun-Ven 08:00-18:00, Sam 08:00-12:00',
-        serviceAreaKm: 40,
-        mainCities: ['Marmande', 'Sainte-Bazeille', 'Tonneins', 'Casteljaloux', 'Clairac', 'Aiguillon', 'La Réole'],
-      };
+        const businessInfo = {
+          name: 'MS Construction 47',
+          phone: '+33619529792',
+          phoneDisplay: '06 19 52 97 92',
+          email: 'msconstructionbatiment@gmail.com',
+          whatsapp: 'https://wa.me/33619529792',
+          address: "12 Rue d'Escanteloup, 47200 Marmande, France",
+          experienceYears: 35,
+          insurance: 'Garantie Décennale SMABTP (10 ans)',
+          quoteTurnaround: 'Devis gratuit sur place sous 48h',
+          hours: 'Lun-Ven 08:00-18:00, Sam 08:00-12:00',
+          serviceAreaKm: 40,
+          mainCities: ['Marmande', 'Sainte-Bazeille', 'Tonneins', 'Casteljaloux', 'Clairac', 'Aiguillon', 'La Réole'],
+        };
 
-      const services = [
-        {
-          id: 'ouverture-mur-porteur',
-          name: 'Ouverture de mur porteur & Pose IPN / HEB',
-          url: 'https://msconstructions47.fr/ouverture-mur-porteur-marmande/',
-        },
-        {
-          id: 'renovation-pierre',
-          name: 'Rénovation de mur en pierre & Jointoiement à la chaux',
-          url: 'https://msconstructions47.fr/renovation-pierre-marmande/',
-        },
-        {
-          id: 'terrasse-dalle-beton',
-          name: 'Terrasse & Dalle béton armé (350 kg/m³, ST25C)',
-          url: 'https://msconstructions47.fr/terrasse-dalle-beton-marmande/',
-        },
-        {
-          id: 'mur-cloture-parpaing',
-          name: 'Mur de clôture en parpaings, piliers de portail & soutènement',
-          indicativePricePerSqmEur: '45-85 EUR TTC/m² hors enduit',
-          url: 'https://msconstructions47.fr/mur-cloture-parpaing-marmande/',
-        },
-        {
-          id: 'construction-extension',
-          name: 'Construction neuve, extensions & gros œuvre',
-          url: 'https://msconstructions47.fr/contact/',
-        },
-      ];
-
-      modelContext.registerTool({
-        name: 'get_business_info',
-        description: 'Retourne les coordonnées, horaires, garanties SMABTP et zones desservies par MS Construction 47 à Marmande.',
-        inputSchema: { type: 'object', properties: {} },
-        annotations: { readOnlyHint: true },
-        execute: async () => businessInfo,
-      });
-
-      modelContext.registerTool({
-        name: 'list_masonry_services',
-        description: 'Liste toutes les prestations de maçonnerie proposées par MS Construction 47 avec URLs et tarifs indicatifs.',
-        inputSchema: { type: 'object', properties: {} },
-        annotations: { readOnlyHint: true },
-        execute: async () => ({ services }),
-      });
-
-      modelContext.registerTool({
-        name: 'prepare_quote_request',
-        description: 'Pré-remplit le formulaire de demande de devis ou génère un lien WhatsApp direct vers MS Construction 47.',
-        inputSchema: {
-          type: 'object',
-          properties: {
-            name: { type: 'string', description: 'Nom du client' },
-            phone: { type: 'string', description: 'Téléphone du client' },
-            city: { type: 'string', description: 'Commune du chantier (ex: Marmande, Tonneins, La Réole)' },
-            projectType: { type: 'string', description: 'Type de travaux (terrasse, IPN, pierre, clôture, extension)' },
-            details: { type: 'string', description: 'Détails et dimensions approximatives du chantier' },
+        const services = [
+          {
+            id: 'ouverture-mur-porteur',
+            name: 'Ouverture de mur porteur & Pose IPN / HEB',
+            url: 'https://msconstructions47.fr/ouverture-mur-porteur-marmande/',
           },
-          required: ['city', 'projectType'],
-        },
-        execute: async (args) => {
-          const summary = [
-            'Bonjour MS Construction, je souhaite un devis gratuit',
-            args.projectType ? 'pour : ' + args.projectType : '',
-            args.city ? 'à ' + args.city : '',
-            args.details ? '(' + args.details + ')' : '',
-          ].filter(Boolean).join(' ');
+          {
+            id: 'renovation-pierre',
+            name: 'Rénovation de mur en pierre & Jointoiement à la chaux',
+            url: 'https://msconstructions47.fr/renovation-pierre-marmande/',
+          },
+          {
+            id: 'terrasse-dalle-beton',
+            name: 'Terrasse & Dalle béton armé (350 kg/m³, ST25C)',
+            url: 'https://msconstructions47.fr/terrasse-dalle-beton-marmande/',
+          },
+          {
+            id: 'mur-cloture-parpaing',
+            name: 'Mur de clôture en parpaings, piliers de portail & soutènement',
+            indicativePricePerSqmEur: '45-85 EUR TTC/m² hors enduit',
+            url: 'https://msconstructions47.fr/mur-cloture-parpaing-marmande/',
+          },
+          {
+            id: 'construction-extension',
+            name: 'Construction neuve, extensions & gros œuvre',
+            url: 'https://msconstructions47.fr/contact/',
+          },
+        ];
 
-          const nameField = document.querySelector('#contact-form [name="name"]');
-          const phoneField = document.querySelector('#contact-form [name="phone"]');
-          const msgField = document.querySelector('#contact-form [name="message"]');
-          if (nameField && args.name) nameField.value = args.name;
-          if (phoneField && args.phone) phoneField.value = args.phone;
-          if (msgField) msgField.value = summary;
+        const safeRegister = (tool) => {
+          try {
+            const res = modelContext.registerTool(tool);
+            if (res && typeof res.catch === 'function') res.catch(() => {});
+          } catch {}
+        };
 
-          return {
-            contactPage: 'https://msconstructions47.fr/contact/',
-            phone: businessInfo.phoneDisplay,
-            whatsappUrl: 'https://wa.me/33619529792?text=' + encodeURIComponent(summary),
-            formPrefilled: Boolean(msgField),
-          };
-        },
-      });
+        safeRegister({
+          name: 'get_business_info',
+          description: 'Retourne les coordonnées, horaires, garanties SMABTP et zones desservies par MS Construction 47 à Marmande.',
+          inputSchema: { type: 'object', properties: {} },
+          annotations: { readOnlyHint: true },
+          execute: async () => businessInfo,
+        });
+
+        safeRegister({
+          name: 'list_masonry_services',
+          description: 'Liste toutes les prestations de maçonnerie proposées par MS Construction 47 avec URLs et tarifs indicatifs.',
+          inputSchema: { type: 'object', properties: {} },
+          annotations: { readOnlyHint: true },
+          execute: async () => ({ services }),
+        });
+
+        safeRegister({
+          name: 'prepare_quote_request',
+          description: 'Pré-remplit le formulaire de demande de devis ou génère un lien WhatsApp direct vers MS Construction 47.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              name: { type: 'string', description: 'Nom du client' },
+              phone: { type: 'string', description: 'Téléphone du client' },
+              city: { type: 'string', description: 'Commune du chantier (ex: Marmande, Tonneins, La Réole)' },
+              projectType: { type: 'string', description: 'Type de travaux (terrasse, IPN, pierre, clôture, extension)' },
+              details: { type: 'string', description: 'Détails et dimensions approximatives du chantier' },
+            },
+            required: ['city', 'projectType'],
+          },
+          execute: async (args) => {
+            const summary = [
+              'Bonjour MS Construction, je souhaite un devis gratuit',
+              args.projectType ? 'pour : ' + args.projectType : '',
+              args.city ? 'à ' + args.city : '',
+              args.details ? '(' + args.details + ')' : '',
+            ].filter(Boolean).join(' ');
+
+            const nameField = document.querySelector('#contact-form [name="name"]');
+            const phoneField = document.querySelector('#contact-form [name="phone"]');
+            const msgField = document.querySelector('#contact-form [name="message"]');
+            if (nameField && args.name) nameField.value = args.name;
+            if (phoneField && args.phone) phoneField.value = args.phone;
+            if (msgField) msgField.value = summary;
+
+            return {
+              contactPage: 'https://msconstructions47.fr/contact/',
+              phone: businessInfo.phoneDisplay,
+              whatsappUrl: 'https://wa.me/33619529792?text=' + encodeURIComponent(summary),
+              formPrefilled: Boolean(msgField),
+            };
+          },
+        });
+      } catch {}
     })();
   </script> </body> </html>
