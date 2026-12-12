@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "fr.msconstructions47.website",
+  "version": "1.0.0",
+  "title": "MS Construction 47 — Artisan Maçon Marmande",
+  "description": "Informations officielles, prestations de maçonnerie générale (gros œuvre, rénovation pierre à la chaux, terrasses béton, ouvertures murs porteurs IPN, clôtures) et demande de devis gratuit à Marmande et dans le Lot-et-Garonne (47).",
+  "websiteUrl": "https://msconstructions47.fr/",
+  "endpoint": "https://msconstructions47.fr/llms.txt",
+  "serverInfo": {
+    "name": "fr.msconstructions47.website",
+    "version": "1.0.0",
+    "title": "MS Construction 47 — Artisan Maçon Marmande"
+  },
+  "transport": {
+    "type": "webmcp",
+    "endpoint": "https://msconstructions47.fr/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_business_info",
+      "description": "Retourne les coordonnées, horaires, garanties (SMABTP) et la zone d'intervention de MS Construction 47 à Marmande."
+    },
+    {
+      "name": "list_masonry_services",
+      "description": "Liste les prestations de maçonnerie proposées par MS Construction 47 avec liens et fourchettes de prix."
+    },
+    {
+      "name": "request_masonry_quote",
+      "description": "Prépare ou soumet une demande de devis gratuit sous 48h auprès de MS Construction 47 (formulaire ou WhatsApp)."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://msconstructions47.fr/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/plain",
+      "description": "Index complet du site MS Construction 47 pour agents IA"
+    },
+    {
+      "uri": "https://msconstructions47.fr/index.md",
+      "name": "Homepage Markdown",
+      "mimeType": "text/markdown",
+      "description": "Version Markdown légère de la page d'accueil"
+    }
+  ]
+}

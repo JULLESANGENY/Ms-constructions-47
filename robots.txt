@@ -1,11 +1,9 @@
-# robots.txt - MS Construction Maçonnerie
-# SEO local : attirer des clients (Marmande, 47)
+# robots.txt - MS Construction 47 Maçonnerie (Marmande, Lot-et-Garonne)
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
-
-# Sitemap (obligatoire pour un bon référencement)
-Sitemap: https://msconstructions47.fr/sitemap.xml
-
-# Ne pas indexer la page de remerciement (contenu non utile pour la recherche)
 Disallow: /merci/
+
+# Sitemap & Agent Discovery
+Sitemap: https://msconstructions47.fr/sitemap.xml
