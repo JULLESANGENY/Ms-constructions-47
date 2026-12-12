@@ -1,0 +1,223 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { BUSINESS, buildWhatsAppUrl } from '../data/business';
+
+const whatsappUrl = buildWhatsAppUrl(
+  'Bonjour MS Construction, je souhaite un devis de maçonnerie. Voici les détails de mon projet : '
+);
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Accueil', item: `${BUSINESS.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'Contact & Devis', item: `${BUSINESS.siteUrl}/contact/` },
+      ],
+    },
+    {
+      '@type': 'ContactPage',
+      name: 'Contact et Demande de Devis — MS Construction 47',
+      url: `${BUSINESS.siteUrl}/contact/`,
+      mainEntity: {
+        '@type': ['LocalBusiness', 'Organization', 'MasonryContractor'],
+        '@id': `${BUSINESS.siteUrl}/#localbusiness`,
+        name: BUSINESS.name,
+        url: `${BUSINESS.siteUrl}/`,
+        telephone: BUSINESS.phoneSchema,
+        email: BUSINESS.email,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: BUSINESS.streetAddress,
+          addressLocality: BUSINESS.city,
+          postalCode: BUSINESS.postalCode,
+          addressRegion: BUSINESS.region,
+          addressCountry: BUSINESS.country,
+        },
+      },
+    },
+  ],
+};
+---
+
+<Layout
+  title="Contact & Devis Gratuit | MS Construction 47 Marmande"
+  description="Demandez un devis gratuit de maçonnerie sous 48h à Marmande et dans le 47. Appel direct au 06 19 52 97 92, WhatsApp devis photo ou formulaire en ligne."
+  keywords="contact maçon Marmande, devis maçonnerie gratuit 47, téléphone MS Construction Marmande, devis terrasse béton Marmande, devis mur porteur IPN 47"
+  image="/images/chantier/hero-accueil.webp"
+>
+  <Header />
+
+  <main id="main-content" class="pt-20 pb-16">
+    <!-- Fil d'Ariane -->
+    <nav class="bg-stone-surface py-3 text-sm text-steel-muted" aria-label="Fil d'Ariane">
+      <div class="container-custom flex items-center gap-2">
+        <a href="/" class="hover:text-brick font-medium transition-colors">Accueil</a>
+        <span>/</span>
+        <span class="text-steel font-semibold">Contact & Devis</span>
+      </div>
+    </nav>
+
+    <section class="section-padding bg-stone-ground">
+      <div class="container-custom">
+        <div class="max-w-3xl mb-12 hero-enter">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-steel mb-4 leading-tight">
+            Contacter MS Construction 47 & Demander un Devis Gratuit
+          </h1>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Visite technique et chiffrage 100 % gratuits sous 48h à Marmande, Sainte-Bazeille, Tonneins, Casteljaloux, Clairac, Aiguillon et La Réole.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <!-- Coordonnées & WhatsApp -->
+          <div class="space-y-6">
+            <div class="bg-stone-surface p-7 rounded-xl space-y-4">
+              <h2 class="text-2xl font-bold text-steel">Coordonnées Directes</h2>
+              <div class="space-y-3 text-steel text-base">
+                <p>
+                  <strong>Téléphone :</strong>
+                  <a href={BUSINESS.phoneHref} class="text-brick font-bold hover:underline ml-2">
+                    {BUSINESS.phoneDisplay}
+                  </a>
+                </p>
+                <p>
+                  <strong>Email :</strong>
+                  <a href={`mailto:${BUSINESS.email}`} class="text-steel-muted hover:text-steel ml-2 break-all">
+                    {BUSINESS.email}
+                  </a>
+                </p>
+                <p>
+                  <strong>Atelier :</strong>
+                  <span class="text-steel-muted ml-2">
+                    {BUSINESS.streetAddress}, {BUSINESS.postalCode} {BUSINESS.city}
+                  </span>
+                </p>
+                <p>
+                  <strong>Horaires :</strong>
+                  <span class="text-steel-muted ml-2">Lun–Ven 8h00–18h00 · Sam 8h00–12h00</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-[#128C7E] text-white p-7 rounded-xl">
+              <h2 class="text-xl font-bold text-white mb-3">Chiffrage Express par Photo WhatsApp</h2>
+              <p class="text-white/95 text-base mb-6 leading-relaxed">
+                Envoyez-nous 2 ou 3 photos de votre mur, terrain ou façade avec les dimensions approximatives pour recevoir un premier retour rapide de l'artisan.
+              </p>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bg-white hover:bg-stone-ground text-[#128C7E] font-bold py-3.5 px-6 rounded-lg transition-colors inline-flex items-center gap-2 text-sm"
+              >
+                <span>Envoyer mes photos sur WhatsApp ({BUSINESS.phoneDisplay}) &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulaire de Devis (WebMCP declaratif) -->
+          <div class="bg-stone-surface p-7 md:p-8 rounded-xl">
+            <form
+              id="contact-form"
+              action={BUSINESS.formspreeAction}
+              method="POST"
+              class="space-y-5"
+              toolname="request_masonry_quote"
+              tooldescription="Demander un devis gratuit de maçonnerie générale, rénovation pierre, terrasse béton, ouverture mur porteur IPN ou mur de clôture auprès de MS Construction 47 à Marmande."
+            >
+              <input type="hidden" name="_next" value={BUSINESS.thankYouUrl} />
+              <input type="hidden" name="_subject" value="Nouvelle demande de devis - Page Contact MS Construction 47" />
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-steel mb-2">Nom complet *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Ex: Jean Dupont"
+                    required
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
+                  />
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-semibold text-steel mb-2">Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ex: jean.dupont@email.com"
+                    required
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-steel mb-2">Téléphone *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Ex: 06 12 34 56 78"
+                    required
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
+                  />
+                </div>
+                <div>
+                  <label for="project-type" class="block text-sm font-semibold text-steel mb-2">Type de projet *</label>
+                  <select
+                    id="project-type"
+                    name="project-type"
+                    required
+                    class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
+                  >
+                    <option value="">Sélectionnez un projet...</option>
+                    <option value="Construction neuve">Construction neuve</option>
+                    <option value="Extension / Agrandissement">Extension / Agrandissement</option>
+                    <option value="Rénovation / Pierres">Rénovation / Pierres</option>
+                    <option value="Terrasse / Dalles béton">Terrasse / Dalles béton</option>
+                    <option value="Ouverture mur porteur IPN">Ouverture mur porteur (IPN)</option>
+                    <option value="Clôture / Muret">Clôture / Muret</option>
+                    <option value="Autre maçonnerie">Autre projet de maçonnerie</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-semibold text-steel mb-2">Description des travaux *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Décrivez votre projet (commune, dimensions approximatives, délai souhaité)..."
+                  required
+                  class="w-full px-4 py-3 bg-stone-ground rounded-lg text-steel text-base focus:outline-none focus:ring-2 focus:ring-steel"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-brick hover:bg-brick-hover text-white font-semibold py-4 px-6 rounded-lg transition-colors text-base"
+              >
+                Envoyer ma demande de devis gratuit
+              </button>
+              <p class="text-sm text-steel-muted text-center">
+                Déplacement gratuit sur place · Garantie Décennale {BUSINESS.insurance}
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+</Layout>

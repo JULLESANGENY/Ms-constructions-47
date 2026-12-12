@@ -485,7 +485,14 @@ import GalleryItem from '../components/GalleryItem.astro';
 
           <!-- Formulaire de Devis -->
           <div class="bg-stone-surface rounded-xl p-8">
-            <form action="https://formspree.io/f/xrbykgjd" method="POST" class="space-y-5">
+            <form
+              id="contact-form"
+              action="https://formspree.io/f/xrbykgjd"
+              method="POST"
+              class="space-y-5"
+              toolname="request_masonry_quote"
+              tooldescription="Demander un devis gratuit de maçonnerie générale, rénovation pierre, terrasse béton, ouverture mur porteur IPN ou mur de clôture à Marmande (47) auprès de MS Construction 47."
+            >
               <input type="hidden" name="_next" value="https://msconstructions47.fr/merci/">
               <input type="hidden" name="_subject" value="Nouvelle demande de devis - MS Construction Marmande">
               
@@ -595,14 +602,23 @@ import GalleryItem from '../components/GalleryItem.astro';
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["MasonryContractor", "GeneralContractor", "HomeAndConstructionBusiness"],
+    "@type": ["LocalBusiness", "Organization", "MasonryContractor", "GeneralContractor", "HomeAndConstructionBusiness"],
     "@id": "https://msconstructions47.fr/#localbusiness",
     "name": "MS Construction - Maçonnerie Marmande",
+    "legalName": "MS Construction 47",
     "alternateName": ["MS Construction Maçonnerie", "MS Construction 47"],
     "description": "Artisan maçon à Marmande (47) et Lot-et-Garonne depuis 35 ans. Travaux de maçonnerie générale, construction neuve, extensions, rénovation de murs en pierre, coulage de terrasses béton, ouvertures de murs porteurs IPN. Devis gratuit sous 24h et garantie décennale.",
-    "url": "https://msconstructions47.fr",
+    "url": "https://msconstructions47.fr/",
     "telephone": "+33619529792",
     "email": "msconstructionbatiment@gmail.com",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+33619529792",
+      "email": "msconstructionbatiment@gmail.com",
+      "contactType": "customer service",
+      "areaServed": "FR",
+      "availableLanguage": ["French"]
+    },
     "image": [
       "https://msconstructions47.fr/images/chantier/hero-accueil.webp",
       "https://msconstructions47.fr/logo-ms-construction.png",

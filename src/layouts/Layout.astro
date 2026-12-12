@@ -27,6 +27,8 @@ const socialImageURL = new URL(image, Astro.site);
   <meta name="description" content={description}>
   {keywords && <meta name="keywords" content={keywords} />}
   <link rel="canonical" href={canonicalURL}>
+  <link rel="alternate" type="text/markdown" href="/index.md" title="Version Markdown pour agents IA">
+  <link rel="describedby" type="text/plain" href="/llms.txt" title="Index llms.txt">
   {noindex && <meta name="robots" content="noindex, nofollow" />}
   
   <!-- SEO local : géolocalisation Marmande Lot-et-Garonne -->
@@ -145,8 +147,9 @@ const socialImageURL = new URL(image, Astro.site);
             <a href="/macon-clairac-aiguillon/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon Clairac & Aiguillon (47)</a>
             <a href="/macon-la-reole/" class="block text-steel-muted hover:text-steel text-sm font-medium mobile-menu-link">Maçon La Réole (33190)</a>
           </div>
+          <a href="/a-propos/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">À propos</a>
           <a href="/blog/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Guides & Prix</a>
-          <a href="/#contact" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Contact & Devis</a>
+          <a href="/contact/" class="text-steel hover:text-brick font-medium text-base mobile-menu-link">Contact & Devis</a>
         </nav>
       </div>
     </div>
@@ -167,6 +170,112 @@ const socialImageURL = new URL(image, Astro.site);
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
       document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
     }
+
+    // WebMCP : Exposition des outils artisan aux agents navigateur
+    (function registerWebMcpTools() {
+      const modelContext =
+        (typeof navigator !== 'undefined' && navigator.modelContext) ||
+        (typeof document !== 'undefined' && document.modelContext);
+      if (!modelContext || typeof modelContext.registerTool !== 'function') return;
+
+      const businessInfo = {
+        name: 'MS Construction 47',
+        phone: '+33619529792',
+        phoneDisplay: '06 19 52 97 92',
+        email: 'msconstructionbatiment@gmail.com',
+        whatsapp: 'https://wa.me/33619529792',
+        address: "12 Rue d'Escanteloup, 47200 Marmande, France",
+        experienceYears: 35,
+        insurance: 'Garantie Décennale SMABTP (10 ans)',
+        quoteTurnaround: 'Devis gratuit sur place sous 48h',
+        hours: 'Lun-Ven 08:00-18:00, Sam 08:00-12:00',
+        serviceAreaKm: 40,
+        mainCities: ['Marmande', 'Sainte-Bazeille', 'Tonneins', 'Casteljaloux', 'Clairac', 'Aiguillon', 'La Réole'],
+      };
+
+      const services = [
+        {
+          id: 'ouverture-mur-porteur',
+          name: 'Ouverture de mur porteur & Pose IPN / HEB',
+          url: 'https://msconstructions47.fr/ouverture-mur-porteur-marmande/',
+        },
+        {
+          id: 'renovation-pierre',
+          name: 'Rénovation de mur en pierre & Jointoiement à la chaux',
+          url: 'https://msconstructions47.fr/renovation-pierre-marmande/',
+        },
+        {
+          id: 'terrasse-dalle-beton',
+          name: 'Terrasse & Dalle béton armé (350 kg/m³, ST25C)',
+          url: 'https://msconstructions47.fr/terrasse-dalle-beton-marmande/',
+        },
+        {
+          id: 'mur-cloture-parpaing',
+          name: 'Mur de clôture en parpaings, piliers de portail & soutènement',
+          indicativePricePerSqmEur: '45-85 EUR TTC/m² hors enduit',
+          url: 'https://msconstructions47.fr/mur-cloture-parpaing-marmande/',
+        },
+        {
+          id: 'construction-extension',
+          name: 'Construction neuve, extensions & gros œuvre',
+          url: 'https://msconstructions47.fr/contact/',
+        },
+      ];
+
+      modelContext.registerTool({
+        name: 'get_business_info',
+        description: 'Retourne les coordonnées, horaires, garanties SMABTP et zones desservies par MS Construction 47 à Marmande.',
+        inputSchema: { type: 'object', properties: {} },
+        annotations: { readOnlyHint: true },
+        execute: async () => businessInfo,
+      });
+
+      modelContext.registerTool({
+        name: 'list_masonry_services',
+        description: 'Liste toutes les prestations de maçonnerie proposées par MS Construction 47 avec URLs et tarifs indicatifs.',
+        inputSchema: { type: 'object', properties: {} },
+        annotations: { readOnlyHint: true },
+        execute: async () => ({ services }),
+      });
+
+      modelContext.registerTool({
+        name: 'prepare_quote_request',
+        description: 'Pré-remplit le formulaire de demande de devis ou génère un lien WhatsApp direct vers MS Construction 47.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            name: { type: 'string', description: 'Nom du client' },
+            phone: { type: 'string', description: 'Téléphone du client' },
+            city: { type: 'string', description: 'Commune du chantier (ex: Marmande, Tonneins, La Réole)' },
+            projectType: { type: 'string', description: 'Type de travaux (terrasse, IPN, pierre, clôture, extension)' },
+            details: { type: 'string', description: 'Détails et dimensions approximatives du chantier' },
+          },
+          required: ['city', 'projectType'],
+        },
+        execute: async (args) => {
+          const summary = [
+            'Bonjour MS Construction, je souhaite un devis gratuit',
+            args.projectType ? 'pour : ' + args.projectType : '',
+            args.city ? 'à ' + args.city : '',
+            args.details ? '(' + args.details + ')' : '',
+          ].filter(Boolean).join(' ');
+
+          const nameField = document.querySelector('#contact-form [name="name"]');
+          const phoneField = document.querySelector('#contact-form [name="phone"]');
+          const msgField = document.querySelector('#contact-form [name="message"]');
+          if (nameField && args.name) nameField.value = args.name;
+          if (phoneField && args.phone) phoneField.value = args.phone;
+          if (msgField) msgField.value = summary;
+
+          return {
+            contactPage: 'https://msconstructions47.fr/contact/',
+            phone: businessInfo.phoneDisplay,
+            whatsappUrl: 'https://wa.me/33619529792?text=' + encodeURIComponent(summary),
+            formPrefilled: Boolean(msgField),
+          };
+        },
+      });
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,194 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { BUSINESS, buildWhatsAppUrl } from '../data/business';
+
+const whatsappUrl = buildWhatsAppUrl(
+  'Bonjour MS Construction, je souhaite échanger avec vous au sujet de mon projet de maçonnerie : '
+);
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Accueil', item: `${BUSINESS.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'À propos', item: `${BUSINESS.siteUrl}/a-propos/` },
+      ],
+    },
+    {
+      '@type': 'AboutPage',
+      name: 'À propos de MS Construction 47',
+      url: `${BUSINESS.siteUrl}/a-propos/`,
+      mainEntity: {
+        '@type': ['LocalBusiness', 'Organization', 'MasonryContractor'],
+        '@id': `${BUSINESS.siteUrl}/#localbusiness`,
+        name: BUSINESS.name,
+        url: `${BUSINESS.siteUrl}/`,
+        telephone: BUSINESS.phoneSchema,
+        email: BUSINESS.email,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: BUSINESS.streetAddress,
+          addressLocality: BUSINESS.city,
+          postalCode: BUSINESS.postalCode,
+          addressRegion: BUSINESS.region,
+          addressCountry: BUSINESS.country,
+        },
+      },
+    },
+  ],
+};
+---
+
+<Layout
+  title="À Propos | MS Construction 47, Artisan Maçon Marmande"
+  description="Découvrez MS Construction 47 à Marmande : 35 ans d'expérience en maçonnerie générale, rénovation pierre et gros œuvre sous garantie décennale SMABTP."
+  keywords="à propos MS Construction 47, artisan maçon Marmande, entreprise maçonnerie Lot-et-Garonne, maçon 35 ans expérience Marmande, garantie décennale SMABTP 47"
+  image="/images/a-propos.webp"
+>
+  <Header />
+
+  <main id="main-content" class="pt-20 pb-16">
+    <!-- Fil d'Ariane -->
+    <nav class="bg-stone-surface py-3 text-sm text-steel-muted" aria-label="Fil d'Ariane">
+      <div class="container-custom flex items-center gap-2">
+        <a href="/" class="hover:text-brick font-medium transition-colors">Accueil</a>
+        <span>/</span>
+        <span class="text-steel font-semibold">À propos</span>
+      </div>
+    </nav>
+
+    <!-- Présentation Artisan -->
+    <section class="section-padding bg-stone-ground">
+      <div class="container-custom">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="hero-enter">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-steel mb-6 leading-tight">
+              35 ans de Maçonnerie Artisanale à Marmande
+            </h1>
+            <p class="text-lg text-steel leading-relaxed mb-5">
+              Implantée au <strong>12 Rue d'Escanteloup à Marmande (47200)</strong>, <strong>MS Construction 47</strong> est une entreprise artisanale de proximité dédiée au gros œuvre, à la rénovation du bâti ancien et aux aménagements maçonnés durables.
+            </p>
+            <p class="text-base text-steel-muted leading-relaxed mb-8">
+              Notre fonctionnement est simple : aucun commercial, aucune sous-traitance cachée. L'artisan qui se déplace gratuitement chez vous pour étudier votre terrain ou vos murs porteurs est celui qui dirige et réalise votre chantier du premier coup de pioche jusqu'au nettoyage final.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="/contact/"
+                class="bg-brick hover:bg-brick-hover text-white font-semibold px-7 py-4 rounded-lg text-center transition-colors text-base"
+              >
+                Demander un Devis Gratuit
+              </a>
+              <a
+                href={BUSINESS.phoneHref}
+                class="bg-stone-surface hover:bg-stone-dark text-steel font-semibold px-7 py-4 rounded-lg text-center transition-colors text-base"
+              >
+                {BUSINESS.phoneDisplay}
+              </a>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-xl bg-stone-surface">
+            <img
+              src="/images/a-propos.webp"
+              alt="Artisan maçon MS Construction 47 sur un chantier de maçonnerie à Marmande"
+              class="w-full h-full object-cover"
+              width="800"
+              height="600"
+              fetchpriority="high"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chiffres & Garanties -->
+    <section class="section-padding bg-stone-surface">
+      <div class="container-custom">
+        <div class="max-w-3xl mb-12" data-reveal>
+          <h2 class="text-3xl font-bold text-steel mb-3">
+            Nos Engagements sur Chaque Chantier
+          </h2>
+          <p class="text-steel-muted text-lg leading-relaxed">
+            Des fondations dimensionnées pour les sols argileux du Lot-et-Garonne et des matériaux choisis pour durer plusieurs décennies.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">35 ans</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Savoir-faire terrain</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Maîtrise des bâtisses anciennes en pierre calcaire du Marmandais comme des constructions neuves conformes aux DTU.
+            </p>
+          </div>
+
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">SMABTP</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Décennale 10 ans</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Attestation d'assurance décennale et responsabilité civile fournie sur simple demande avec votre devis.
+            </p>
+          </div>
+
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">48h</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Devis détaillé gratuit</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Visite sur site gratuite dans tout le 47 et Sud-Gironde, chiffrage transparent poste par poste.
+            </p>
+          </div>
+
+          <div class="bg-stone-ground p-6 rounded-xl">
+            <span class="text-brick font-bold text-3xl block mb-2">40 km</span>
+            <h3 class="text-lg font-bold text-steel mb-2">Ancrage local</h3>
+            <p class="text-steel-muted text-sm leading-relaxed">
+              Intervention rapide à Marmande, Sainte-Bazeille, Tonneins, Casteljaloux, Clairac, Aiguillon et La Réole.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="section-padding bg-stone-ground">
+      <div class="container-custom max-w-4xl">
+        <div class="bg-steel text-white rounded-xl p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">
+              Un projet de maçonnerie dans le 47 ?
+            </h2>
+            <p class="text-white/85 text-base">
+              Appelez-nous directement au {BUSINESS.phoneDisplay} ou envoyez vos photos sur WhatsApp.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 flex-shrink-0">
+            <a
+              href="/contact/"
+              class="bg-brick hover:bg-brick-hover text-white font-semibold px-6 py-3.5 rounded-lg text-center transition-colors text-sm"
+            >
+              Formulaire devis
+            </a>
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-white hover:bg-stone-ground text-steel font-semibold px-6 py-3.5 rounded-lg text-center transition-colors text-sm"
+            >
+              WhatsApp direct
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+</Layout>

@@ -1,4 +1,4 @@
-# MS Construction - Configuration Apache .htaccess
+# MS Construction 47 - Configuration Apache / LiteSpeed .htaccess
 # Copié dans dist/ au build — à la racine du site sur Hostinger (public_html)
 
 ErrorDocument 404 /404.html
@@ -6,7 +6,7 @@ ErrorDocument 403 /404.html
 ErrorDocument 500 /404.html
 
 <IfModule mod_deflate.c>
-    AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css text/javascript
+    AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css text/javascript text/markdown
     AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/rss+xml
     AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json application/ld+json
     AddOutputFilterByType DEFLATE image/svg+xml
@@ -30,6 +30,7 @@ ErrorDocument 500 /404.html
     ExpiresByType text/css "access plus 1 week"
     ExpiresByType application/javascript "access plus 1 week"
     ExpiresByType text/html "access plus 1 hour"
+    ExpiresByType text/markdown "access plus 1 hour"
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -37,7 +38,30 @@ ErrorDocument 500 /404.html
     Header always set X-Frame-Options DENY
     Header always set X-XSS-Protection "1; mode=block"
     Header always set Cache-Control "public, must-revalidate"
+    Header append Vary Accept
+
+    # RFC 8288 Link headers pour la découverte des ressources IA/agents
+    <Files "index.html">
+        Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    </Files>
+
+    <Files "server-card.json">
+        Header always set Access-Control-Allow-Origin "*"
+    </Files>
 </IfModule>
+
+<IfModule mod_mime.c>
+    AddType image/webp .webp
+    AddType image/avif .avif
+    AddType font/woff .woff
+    AddType font/woff2 .woff2
+    AddType "text/markdown; charset=utf-8" .md
+    AddType "application/json; charset=utf-8" .json
+</IfModule>
+
+<Files "index.md">
+    ForceType "text/markdown; charset=utf-8"
+</Files>
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
@@ -49,14 +73,12 @@ ErrorDocument 500 /404.html
     RewriteCond %{HTTP_HOST} ^www\.msconstructions47\.fr$ [NC]
     RewriteRule ^(.*)$ https://msconstructions47.fr/$1 [R=301,L]
 
+    # Négociation de contenu Markdown pour agents IA (Accept: text/markdown)
+    RewriteCond %{HTTP:Accept} text/markdown [NC]
+    RewriteCond %{REQUEST_URI} ^/?(index\.html)?$
+    RewriteRule ^.*$ /index.md [L]
+
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_URI} !.*/$
     RewriteRule ^(.*)$ /$1/ [R=301,L]
-</IfModule>
-
-<IfModule mod_mime.c>
-    AddType image/webp .webp
-    AddType image/avif .avif
-    AddType font/woff .woff
-    AddType font/woff2 .woff2
 </IfModule>

@@ -1,0 +1,42 @@
+# MS Construction 47 — Artisan Maçon à Marmande (Lot-et-Garonne 47)
+
+> MS Construction 47 est une entreprise artisanale de maçonnerie générale et de gros œuvre basée à Marmande (12 Rue d'Escanteloup, 47200 Marmande, France), forte de 35 ans d'expérience terrain et couverte par une assurance Garantie Décennale SMABTP. Intervention directe sans sous-traitance dans un rayon de 40 km autour de Marmande (Lot-et-Garonne 47 et Sud-Gironde 33). Devis gratuit sur place sous 48h. Téléphone : 06 19 52 97 92 — Email : msconstructionbatiment@gmail.com.
+
+## Informations de contact & Identité
+- **Site officiel** : https://msconstructions47.fr/
+- **Version Markdown de l'accueil** : https://msconstructions47.fr/index.md
+- **À propos de l'artisan** : https://msconstructions47.fr/a-propos/
+- **Demande de devis & Contact** : https://msconstructions47.fr/contact/
+- **Téléphone direct** : +33 6 19 52 97 92 (06 19 52 97 92)
+- **WhatsApp devis photo** : https://wa.me/33619529792
+- **Email** : msconstructionbatiment@gmail.com
+- **Adresse atelier** : 12 Rue d'Escanteloup, 47200 Marmande, France
+- **Horaires** : Lundi–Vendredi 08h00–18h00, Samedi 08h00–12h00
+- **Assurance** : Garantie Décennale SMABTP (10 ans)
+
+## Prestations de maçonnerie
+- [Ouverture de mur porteur & Pose IPN / HEB à Marmande](https://msconstructions47.fr/ouverture-mur-porteur-marmande/) : Étude de descente de charges, étaiement lourd, découpe soignée et pose de poutrelles acier IPN ou HEB scellées au mortier sans retrait.
+- [Rénovation de mur en pierre & Jointoiement à la chaux](https://msconstructions47.fr/renovation-pierre-marmande/) : Piquage d'enduits ciment, restauration de moellons et pierre calcaire du Marmandais, rejointoiement respirant à la chaux naturelle.
+- [Terrasse & Dalle béton armé à Marmande](https://msconstructions47.fr/terrasse-dalle-beton-marmande/) : Terrassement, hérisson drainant, polyane, treillis soudé ST25C et béton dosé à 350 kg/m³ selon DTU 13.3.
+- [Mur de clôture en parpaings, piliers de portail & soutènement](https://msconstructions47.fr/mur-cloture-parpaing-marmande/) : Fondations hors-gel (50–60 cm) adaptées aux sols argileux du 47, parpaings de 15 ou 20 cm, raidisseurs verticaux et chaperons.
+
+## Zones d'intervention (Rayon 40 km autour de Marmande)
+- [Artisan maçon à Marmande (47200)](https://msconstructions47.fr/) : Siège de l'entreprise, déplacement et métrage gratuits.
+- [Artisan maçon à Tonneins (47400)](https://msconstructions47.fr/macon-tonneins/) : Maçonnerie générale, clôtures, dalles et extensions.
+- [Artisan maçon à Sainte-Bazeille (47180)](https://msconstructions47.fr/macon-sainte-bazeille/) : Intervention en 5 minutes depuis Marmande.
+- [Artisan maçon à Casteljaloux (47700)](https://msconstructions47.fr/macon-casteljaloux/) : Terrasses piscine, extensions, clôtures sur sols sableux/argileux.
+- [Artisan maçon à Clairac & Aiguillon (47)](https://msconstructions47.fr/macon-clairac-aiguillon/) : Rénovation de pierre calcaire, IPN et gros œuvre en vallée du Lot.
+- [Artisan maçon à La Réole (33190)](https://msconstructions47.fr/macon-la-reole/) : Restauration bâti ancien girondin et maçonnerie en Sud-Gironde (15 min par D1113).
+
+## Guides & Tarifs indicatifs
+- [Blog & Guides maçonnerie 47](https://msconstructions47.fr/blog/)
+- [Prix d'un mur en parpaing à Marmande (47)](https://msconstructions47.fr/blog/prix-mur-parpaing-marmande-47/) : 45 € à 85 € TTC/m² hors enduit selon hauteur et fondations.
+- [Terrasse et dalle béton en Lot-et-Garonne](https://msconstructions47.fr/blog/terrasse-dalle-beton-lot-et-garonne/) : Épaisseur, ferraillage ST25C, dosage 350 kg/m³ et délais de séchage.
+- [Construction de maison neuve à Marmande (47)](https://msconstructions47.fr/blog/construction-maison-neuve-marmande-47/) : Étapes du gros œuvre, fondations et élévation.
+- [Ravalement de façade en Lot-et-Garonne](https://msconstructions47.fr/blog/ravalement-facade-lot-et-garonne/) : Enduits monocouche et chaux naturelle.
+
+## Mentions légales & Ressources techniques
+- [Mentions légales](https://msconstructions47.fr/mentions-legales/)
+- [Politique de confidentialité](https://msconstructions47.fr/politique-confidentialite/)
+- [Sitemap XML](https://msconstructions47.fr/sitemap.xml)
+- [MCP Server Card](https://msconstructions47.fr/.well-known/mcp/server-card.json)
